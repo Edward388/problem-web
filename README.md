@@ -115,9 +115,7 @@ How awards are decided, in full: [AWARDS.md](https://github.com/Edward388/proble
 
 ### How to submit
 
-Open a GitHub issue with the submission form: the statement of the conjecture, a link to a dated public record showing that you posed it first (arXiv, a personal site, a GitHub commit, ...), and a contact (your GitHub account is enough); background, evidence and a Lean statement are welcome. Each submission is judged by the same criteria as the engine (evidence, novelty, and resistance to known methods), and the result, and any award, are decided by the importance of the problem.
-
-**[Submit a conjecture →](https://github.com/Edward388/problem-web/issues/new?template=conjecture_submission.yml)**
+**How to submit.** Open an issue in the GitHub repository [Edward388/problem-web](https://github.com/Edward388/problem-web/issues/new?template=conjecture_submission.yml) using the "Conjecture submission" template, and state your new conjecture there. The issue's timestamp records that you posed it first. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and accepted conjectures are published here under the submitter's name.
 
 ## Archive
 
