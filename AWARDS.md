@@ -11,13 +11,9 @@
 
 ## How to submit
 
-Open an issue in this repository ([github.com/Edward388/problem-web/issues](https://github.com/Edward388/problem-web/issues)) titled "Award: <short name of the conjecture>", with:
+Open a GitHub issue with the submission form: the statement of the conjecture, a link to a dated public record showing that you posed it first (arXiv, a personal site, a GitHub commit, ...), and a contact (your GitHub account is enough); background, evidence and a Lean statement are welcome. Each submission is judged by the same criteria as the engine (evidence, novelty, and resistance to known methods), and the result, and any award, are decided by the importance of the problem.
 
-1. **The statement**: the conjecture stated precisely, in words and, if you can, in Lean (Mathlib).
-2. **A public record that you posed it first**: a link to where it was first made public by you, with its date (an arXiv preprint, a paper, a public repository commit, a MathOverflow post, an OEIS entry or comment, or this issue itself, which then serves as the record).
-3. **How to reach you**: a way to contact you about the award (your GitHub account is enough; add another contact if you prefer).
-
-Evidence you have (computations, the range checked, the tools you tried) helps, but it is not required.
+**[Submit a conjecture →](https://github.com/Edward388/problem-web/issues/new?template=conjecture_submission.yml)**
 
 ## How awards are decided
 

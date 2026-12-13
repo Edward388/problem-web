@@ -111,7 +111,13 @@ Second sealed set: 10 to 12 conjectures across number theory, combinatorics, gra
 | Stands (unsolved for years after publication; others begin to work on it) | up to US$100,000 |
 | A major problem (recognised as shaping a field) | up to US$1,000,000 |
 
-How to submit, and how awards are decided: [AWARDS.md](https://github.com/Edward388/problem-web/blob/main/AWARDS.md). The Problem Awards are separate from the prizes of the open collaboration.
+How awards are decided, in full: [AWARDS.md](https://github.com/Edward388/problem-web/blob/main/AWARDS.md). The Problem Awards are separate from the prizes of the open collaboration.
+
+### How to submit
+
+Open a GitHub issue with the submission form: the statement of the conjecture, a link to a dated public record showing that you posed it first (arXiv, a personal site, a GitHub commit, ...), and a contact (your GitHub account is enough); background, evidence and a Lean statement are welcome. Each submission is judged by the same criteria as the engine (evidence, novelty, and resistance to known methods), and the result, and any award, are decided by the importance of the problem.
+
+**[Submit a conjecture →](https://github.com/Edward388/problem-web/issues/new?template=conjecture_submission.yml)**
 
 ## Archive
 
