@@ -1,0 +1,2088 @@
+file	sources	licence
+FormalConjectures/Arxiv/0805.3777/TensorRank.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/0911.2077/Conjecture6_3.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/0912.2382/CurlingNumberConjecture.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/1102.4662/AtiyahSutcliffe.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/1102.5727/CostasArray32.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Arxiv/1104.1579/CunninghamChain.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Arxiv/1207.5099/SubprimeFibonacci.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Arxiv/1308.0994/BoxdotConjecture.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/1405.4535/DisjointGolombRulers.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/1601.03081/UniqueCrystalComponents.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/1602.03722/BinaryGolayLengths.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Arxiv/1609.08688/sIncreasingrTuples.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/1701.04475/CrossingPartitionRank.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/1701.08900/SecondMoment.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/1803.05205/NonrationalFourPolytopes.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/1903.07334/CirculantButson.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/1907.12482/RyserDesign.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2001.02665/RingelConjecture.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2104.00502/BarkerSequence.lean	wikipedia,oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Arxiv/2106.03214/StabilizerRank.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2107.00295/IndependentDomination.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2107.12475/CollatzLike.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2110.04263/MultiplicativePersistence.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2209.04540/SpectralSetsAndWeakTiling.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2210.16661/PeriodicCostas.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2211.10788/LucasFibonacciSumPrimes.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Arxiv/2211.15847/PeriodicTilingConjecture.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2303.01089/FurstenbergTimesPTimesQ.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2303.02349/PerfectPermutationCodes.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2306.13319/KochenSpeckerMinimum.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2312.00464/DittertConjecture.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Arxiv/2312.06629/IteratedPrimeMaps.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2402.04572/ThomassenChord.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2402.13202/CirculantHadamard.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2403.17783/QuasiprimitiveIntersecting.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2404.02329/LeastPrimeInAP.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2405.01530/RepresentationFunctionLimsup.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2406.03497/WolkeConjecture.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2406.10319/StableMatchingHyperbola.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2407.01198/CyclesOfWeightDivisibleByK.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2408.15611/PeriodicGolayPairs.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2412.12041/SupernaturalPrimes.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2501.03234/ArithmeticSumS.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2504.17644/Margulis.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2505.12941/FrameStewart.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2507.17780/1.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2507.17780/2.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2507.17780/3.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2507.17780/4.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2511.02892/HomogeneousColouring.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2511.02892/NonNestedMatching.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2511.02892/StrongColouring.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2602.02349/IntegralBoxUniqueness.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Arxiv/2602.05192/FirstProof4.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2602.05192/FirstProof6.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2604.08040/Conjecture5_5.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2604.22375/VisiblyPushdownGroups.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2605.02731/DeanCycles.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2605.12342/Conjecture1.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2605.14229/LinearMultiplicityRulers.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Arxiv/2605.18081/FisherInformationConvexity.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2606.03696/BondyLongestCycles.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2607.03582/LpRogersShephard.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2607.05349/MicroscopicWeighting.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2607.05739/TanArctanSum.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2607.06396/AlonTarsi.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2607.08366/MinModulus.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2607.08630/BalisterGyoriSchelp.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2607.27197/MaxwellConjecture.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2610.08796/BayesianSecurityGames.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/2611.22656/RealGolombRulers.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Arxiv/math.0110202/BanachMazurRotation.lean	mathoverflow,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Arxiv/math.0301027/FiniteGenerationOfCohomology.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/math.0406252/TriangularPacking.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/math.0608009/DixmierConjecture.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/math.0608009/PoissonConjecture.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/math.0703548/FarrellJonesConsequences.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Arxiv/quant-ph.0209106/CycleMixing.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Books/BorweinSineSeries.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Books/BugeaudDistributionModuloOne/IntDistanceDistribution.lean	-	Apache-2.0 (code)
+FormalConjectures/Books/BugeaudDistributionModuloOne/NormalAndRich.lean	-	Apache-2.0 (code)
+FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_32.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_4.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_5.lean	-	Apache-2.0 (code)
+FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_53.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_6.lean	-	Apache-2.0 (code)
+FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_61.lean	-	Apache-2.0 (code)
+FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_7.lean	-	Apache-2.0 (code)
+FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_8.lean	-	Apache-2.0 (code)
+FormalConjectures/Books/BugeaudDistributionModuloOne/Problem10_9.lean	-	Apache-2.0 (code)
+FormalConjectures/Books/UniformDistributionOfSequences/Equidistribution.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/ErdosProblems/1.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/ErdosProblems/10.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/100.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1000.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1001.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1002.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1003.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1004.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1005.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/1007.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1008.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1009.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/101.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1010.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1011.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/1013.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/1014.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1015.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1017.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/102.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1020.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1021.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1022.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1023.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1024.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1025.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1026.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1027.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1028.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1029.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/103.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1030.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1032.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/1033.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1034.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1035.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1036.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1037.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1038.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/104.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1041.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1042.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/1043.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1044.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1046.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1047.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1048.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1049.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/105.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1050.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1051.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1052.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1053.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1054.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1055.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1056.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1057.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1058.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1059.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1060.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1061.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1062.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1063.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/1064.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1065.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1066.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1067.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1068.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1069.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/107.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/ErdosProblems/1070.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/1071.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1072.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1073.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1074.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1075.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1077.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1079.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/108.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1080.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1081.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1082.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1083.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1084.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1085.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1086.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/1087.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1088.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1089.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/109.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1090.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1092.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1093.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1094.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1095.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1096.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1097.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1098.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1099.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/11.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/110.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/1100.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1101.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1102.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1104.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1105.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1106.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1107.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1108.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1109.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/111.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1110.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1111.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/1113.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1114.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1115.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/1116.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/1118.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/1119.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1121.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1122.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1125.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1126.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1127.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1128.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1129.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/113.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1130.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1132.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/1133.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/1134.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1135.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1136.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1137.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1138.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1139.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/114.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/1140.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1141.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/1142.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/ErdosProblems/1145.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1146.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1147.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1148.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1149.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/115.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1150.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1152.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1154.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1157.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1158.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1159.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/ErdosProblems/116.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1160.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1161.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/1162.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/1164.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/1165.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/1166.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/1167.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1168.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1169.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1171.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1173.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1174.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1175.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1176.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1177.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/1178.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1179.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/118.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1180.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1182.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1183.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1184.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1185.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1186.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/1187.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1188.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1189.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/119.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1190.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1191.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1192.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1193.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1194.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/1195.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1196.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1197.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1198.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1199.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/12.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/120.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1200.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1201.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1202.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1203.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1204.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/1205.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1206.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1207.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/1208.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/1209.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/121.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1210.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1211.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/1212.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1213.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1214.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1217.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1218.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1219.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1220.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/1221.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/123.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/124.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/125.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/126.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/127.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/128.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/13.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/130.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/131.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/133.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/134.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/136.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/137.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/138.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/139.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/14.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/141.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/ErdosProblems/142.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/143.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/145.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/146.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/147.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/148.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/ErdosProblems/15.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/150.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/151.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/152.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/153.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/154.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/155.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/156.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/157.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/158.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/159.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/16.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/160.lean	mathoverflow,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/161.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/162.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/163.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/164.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/165.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/166.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/167.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/168.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/169.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/17.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/170.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/171.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/172.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/173.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/174.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/175.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/178.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/18.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/180.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/181.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/183.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/184.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/185.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/186.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/188.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/189.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/19.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/190.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/191.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/192.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/193.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/194.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/195.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/196.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/197.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/198.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/199.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/2.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/20.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/ErdosProblems/200.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/202.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/203.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/204.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/205.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/206.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/207.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/208.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/209.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/21.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/210.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/211.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/212.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/213.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/214.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/215.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/217.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/218.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/219.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/22.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/220.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/221.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/224.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/225.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/226.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/228.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/229.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/23.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/230.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/231.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/232.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/233.lean	wikipedia,oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/ErdosProblems/234.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/235.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/236.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/237.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/238.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/239.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/24.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/240.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/241.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/242.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/243.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/244.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/245.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/246.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/247.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/248.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/249.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/25.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/250.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/251.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/252.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/253.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/254.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/257.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/258.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/259.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/26.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/260.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/261.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/263.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/264.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/266.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/267.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/268.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/269.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/270.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/272.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/273.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/274.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/275.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/276.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/277.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/279.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/28.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/280.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/281.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/282.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/283.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/284.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/285.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/286.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/287.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/288.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/289.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/29.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/290.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/291.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/292.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/293.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/294.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/295.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/296.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/297.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/298.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/299.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/3.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/30.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/300.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/302.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/303.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/304.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/305.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/306.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/307.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/308.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/309.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/31.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/310.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/311.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/312.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/313.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/ErdosProblems/314.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/315.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/316.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/317.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/318.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/319.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/32.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/321.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/322.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/323.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/324.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/325.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/326.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/327.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/328.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/329.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/33.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/330.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/331.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/332.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/333.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/337.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/338.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/34.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/340.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/341.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/342.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/ErdosProblems/344.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/345.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/346.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/347.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/348.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/349.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/35.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/350.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/351.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/352.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/353.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/354.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/355.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/357.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/358.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/359.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/36.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/360.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/361.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/362.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/363.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/364.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/365.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/366.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/367.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/368.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/369.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/370.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/371.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/372.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/373.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/375.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/376.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/377.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/379.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/38.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/382.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/383.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/384.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/385.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/386.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/387.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/388.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/389.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/39.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/390.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/391.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/392.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/393.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/394.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/395.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/396.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/397.lean	mathoverflow	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/ErdosProblems/398.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/ErdosProblems/399.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/4.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/40.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/400.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/401.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/402.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/403.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/404.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/405.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/406.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/407.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/408.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/409.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/ErdosProblems/41.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/410.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/411.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/ErdosProblems/412.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/413.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/414.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/416.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/417.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/418.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/ErdosProblems/419.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/42.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/420.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/421.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/422.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/ErdosProblems/423.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/ErdosProblems/424.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/425.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/426.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/427.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/428.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/429.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/43.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/430.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/431.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/432.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/433.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/434.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/435.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/436.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/437.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/438.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/44.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/440.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/441.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/442.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/443.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/444.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/445.lean	mathoverflow	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/ErdosProblems/446.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/ErdosProblems/447.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/448.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/ErdosProblems/45.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/450.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/451.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/452.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/453.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/454.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/455.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/456.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/457.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/458.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/459.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/ErdosProblems/46.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/460.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/461.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/462.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/463.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/464.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/466.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/467.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/468.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/469.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/47.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/470.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/471.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/472.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/473.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/475.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/476.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/477.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/478.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/479.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/48.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/480.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/481.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/482.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/483.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/484.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/485.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/486.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/487.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/488.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/489.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/49.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/490.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/491.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/493.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/494.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/495.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/497.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/498.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/499.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/5.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/50.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/500.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/501.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/502.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/503.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/504.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/505.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/506.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/507.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/508.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/509.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/51.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/510.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/512.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/513.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/514.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/516.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/517.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/519.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/52.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/520.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/521.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/522.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/524.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/525.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/53.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/530.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/532.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/533.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/534.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/535.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/536.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/537.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/538.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/539.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/540.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/541.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/542.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/544.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/545.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/546.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/547.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/548.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/549.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/550.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/551.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/552.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/554.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/555.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/556.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/557.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/558.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/559.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/56.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/560.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/561.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/ErdosProblems/562.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/563.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/564.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/566.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/567.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/568.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/569.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/57.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/570.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/571.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/572.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/573.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/575.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/576.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/577.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/578.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/579.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/58.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/581.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/582.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/583.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/585.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/586.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/587.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/588.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/589.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/59.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/590.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/591.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/592.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/593.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/594.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/595.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/596.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/597.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/598.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/599.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/6.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/60.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/600.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/601.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/602.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/603.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/604.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/609.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/61.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/611.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/613.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/614.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/615.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/616.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/617.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/618.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/619.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/62.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/620.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/621.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/623.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/624.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/625.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/626.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/627.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/628.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/629.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/63.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/633.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/634.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/636.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/639.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/64.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/640.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/641.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/642.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/643.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/644.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/645.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/646.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/647.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/648.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/649.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/65.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/650.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/651.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/652.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/653.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/654.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/655.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/656.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/657.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/658.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/659.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/66.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/660.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/661.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/663.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/664.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/665.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/666.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/667.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/668.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/ErdosProblems/669.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/67.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/670.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/672.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/673.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/674.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/675.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/676.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/677.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/678.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/679.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/68.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/680.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/681.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/682.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/683.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/684.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/685.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/686.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/687.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/688.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/689.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/69.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/690.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/691.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/692.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/693.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/694.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/695.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/696.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/697.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/698.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/699.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/7.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/70.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/700.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/ErdosProblems/701.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/702.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/703.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/704.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/705.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/706.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/707.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/709.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/71.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/710.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/711.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/712.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/713.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/714.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/716.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/717.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/719.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/ErdosProblems/72.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/720.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/721.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/722.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/723.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/724.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/ErdosProblems/725.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/726.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/727.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/728.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/729.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/73.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/730.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/ErdosProblems/731.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/732.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/733.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/734.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/735.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/737.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/738.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/739.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/74.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/740.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/741.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/742.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/743.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/745.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/747.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/748.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/749.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/75.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/750.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/751.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/753.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/755.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/756.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/757.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/760.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/761.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/762.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/763.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/764.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/765.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/766.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/767.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/768.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/769.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/77.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/770.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/771.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/772.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/773.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/774.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/775.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/777.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/778.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/779.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/78.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/780.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/781.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/782.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/785.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/786.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/787.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/789.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/79.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/790.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/792.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/793.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/794.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/796.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/798.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/80.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/800.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/801.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/802.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/803.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/804.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/805.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/806.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/808.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/809.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/81.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/810.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/812.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/813.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/814.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/816.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/817.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/818.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/819.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/82.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/820.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/ErdosProblems/821.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/822.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/823.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/824.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/825.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/826.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/827.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/828.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/829.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/83.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/830.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/831.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/832.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/833.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/834.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/835.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/836.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/837.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/838.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/839.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/840.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/841.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/842.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/844.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/845.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/846.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/847.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/848.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/849.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/85.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/850.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/851.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/852.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/ErdosProblems/853.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/854.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/ErdosProblems/855.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/856.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/857.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/858.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/859.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/86.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/860.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/862.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/864.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/ErdosProblems/865.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/867.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/868.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/869.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/87.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/871.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/872.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/873.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/875.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/876.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/877.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/878.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/88.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/881.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/882.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/883.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/884.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/885.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/886.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/887.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/888.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/889.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/89.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/890.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/891.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/ErdosProblems/893.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/894.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/895.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/897.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/898.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/ErdosProblems/899.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/9.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/90.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/900.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/901.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/902.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/903.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/904.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/905.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/906.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/907.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/91.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/910.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/911.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/912.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/913.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/914.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/915.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/917.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/918.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/919.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/92.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/920.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/921.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/922.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/923.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/926.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/927.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/929.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/93.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/930.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/931.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/932.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/933.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/934.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/935.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/936.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/937.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/938.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/939.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/94.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/940.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/942.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/943.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/944.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/945.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/946.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/947.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/948.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/949.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/95.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/950.lean	mathoverflow	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/ErdosProblems/951.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/952.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/ErdosProblems/954.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/955.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/957.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/958.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/959.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/96.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/961.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/962.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/963.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/964.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/965.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/966.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/967.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/968.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/969.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/97.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/970.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/971.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/972.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/973.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/974.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/975.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/976.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/977.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/978.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/979.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/98.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/980.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/981.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/982.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/983.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/985.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/986.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/987.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/99.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/990.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/994.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/995.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/996.lean	-	Apache-2.0 (code)
+FormalConjectures/ErdosProblems/997.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/ErdosProblems/999.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/1.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/GreensOpenProblems/100.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/GreensOpenProblems/12.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/13.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/GreensOpenProblems/14.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/15.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/16.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/17.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/GreensOpenProblems/18.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/19.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/2.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/21.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/22.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/23.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/24.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/25.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/26.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/27.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/28.lean	mathoverflow	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/GreensOpenProblems/29.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/GreensOpenProblems/3.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/GreensOpenProblems/31.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/GreensOpenProblems/32.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/33.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/35.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/GreensOpenProblems/36.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/37.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/GreensOpenProblems/38.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/39.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/4.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/GreensOpenProblems/40.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/41.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/42.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/43.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/44.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/45.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/46.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/47.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/49.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/5.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/50.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/51.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/52.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/53.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/54.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/GreensOpenProblems/55.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/GreensOpenProblems/56.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/GreensOpenProblems/57.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/58.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/59.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/GreensOpenProblems/60.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/61.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/62.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/63.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/64.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/65.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/GreensOpenProblems/66.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/68.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/GreensOpenProblems/69.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/GreensOpenProblems/7.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/70.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/GreensOpenProblems/72.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/GreensOpenProblems/73.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/GreensOpenProblems/74.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/75.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/GreensOpenProblems/76.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/GreensOpenProblems/77.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/78.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/GreensOpenProblems/81.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/82.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/GreensOpenProblems/84.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/GreensOpenProblems/85.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/86.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/87.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/88.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/GreensOpenProblems/9.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/91.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/GreensOpenProblems/92.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/GreensOpenProblems/93.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/GreensOpenProblems/94.lean	-	Apache-2.0 (code)
+FormalConjectures/GreensOpenProblems/95.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/GreensOpenProblems/97.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/GreensOpenProblems/98.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/HilbertProblems/17.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/HilbertProblems/5.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Kourovka/19_25.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Kourovka/1_20.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Kourovka/1_35c.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Kourovka/1_40.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Kourovka/1_74.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Kourovka/20_37.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Kourovka/20_49.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Kourovka/20_51.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Kourovka/20_52.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Kourovka/20_76.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Kourovka/21_149.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Kourovka/8_8.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/LittProblems/1.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Mathoverflow/10799.lean	mathoverflow,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Mathoverflow/17560.lean	mathoverflow	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Mathoverflow/1973.lean	mathoverflow	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Mathoverflow/21003.lean	mathoverflow	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Mathoverflow/210811.lean	mathoverflow,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Mathoverflow/235893.lean	mathoverflow	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Mathoverflow/31809.lean	mathoverflow,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Mathoverflow/339137.lean	mathoverflow	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Mathoverflow/34145.lean	mathoverflow	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Mathoverflow/347178.lean	mathoverflow	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Mathoverflow/434111.lean	mathoverflow,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Mathoverflow/486451.lean	mathoverflow	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Mathoverflow/507128.lean	mathoverflow	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Mathoverflow/508539.lean	mathoverflow,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Mathoverflow/518307.lean	mathoverflow	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Mathoverflow/75792.lean	wikipedia,mathoverflow,oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Millennium/BSD.lean	-	Apache-2.0 (code)
+FormalConjectures/Millennium/NavierStokes.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Millennium/Poincare.lean	mathoverflow	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Millennium/PvsNP.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Millennium/RiemannHypothesis.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/100434.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/100474.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/100475.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/100478.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/100800.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/101779.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/102371.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/102722.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/102847.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/103151.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/103311.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/103425.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/103662.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/103885.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/104320.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/105020.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/105033.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/105210.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/105565.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/105720.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/105751.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/105801.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/107247.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/108.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/108081.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/108129.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/108211.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/108301.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/108306.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/108569.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/108864.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/108866.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/109074.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/109227.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/109671.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/109845.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/109905.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/109908.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/109909.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/110475.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/110566.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/110835.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/110854.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/111114.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/111291.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/112521.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/112970.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/113010.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/113019.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/113213.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/113250.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/113252.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/113254.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/113255.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/113257.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/113258.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/113271.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/113609.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/114137.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/114216.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/114362.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/1146.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/114831.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/115257.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/115366.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/11545.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/1157.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/116150.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/117027.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/117531.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/117545.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/119563.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/119591.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/120424.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/1223.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/129365.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/130911.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/134876.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/135508.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/1359.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/141057.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/145355.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/153330.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/157225.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/157237.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/158110.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/159829.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/1599.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/160324.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/166.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/166944.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/167604.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/167918.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/175386.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/176477.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/17666.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/179524.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/179537.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/180017.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/181076.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/181078.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/181082.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/181084.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/181391.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/181546.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/1818.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/182126.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/182510.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/183128.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/183129.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/185150.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/185895.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/187759.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/189286.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/189409.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/190363.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/190969.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/191004.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/193279.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/194806.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/195441.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/196697.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/196698.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/197630.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/2.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/206911.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/208425.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/210186.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/211417.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/211420.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/212334.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/212496.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/212844.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/214497.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/214560.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/215926.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/216265.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/217317.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/217703.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/217785.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/218585.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/218656.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/219023.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/219055.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/219791.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/219838.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/220119.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/22030.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/223086.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/224.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/224515.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/226163.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/227582.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/227923.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/228143.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/228304.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/228425.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/228552.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/228591.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/228623.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/228624.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/228828.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/229232.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/229969.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/230241.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/230507.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/230718.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/231201.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/231577.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/231830.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/232174.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/232194.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/2326.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/232616.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/233544.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/233549.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/233566.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/233864.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/234246.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/234360.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/234642.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/234694.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/234809.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/236097.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/236511.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/236566.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/236998.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/237271.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/237348.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/237413.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/237578.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/237720.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/238224.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/238281.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/238568.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/238585.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/238902.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/239957.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/240088.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/2407.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/241898.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/242174.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/2426.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/242775.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/243106.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/243512.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/24356.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/245211.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/245212.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/2454.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/247824.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/248123.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/248802.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/249609.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/250131.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/251758.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/253187.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/255916.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/256012.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/256544.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/258667.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/259667.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/260194.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/261307.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/261627.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/261680.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/261876.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/262.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/262403.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/262446.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/262781.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/262813.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/262824.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/262880.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/265100.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/267581.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/271591.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/278070.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/280831.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/280864.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/281976.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/282355.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/282779.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/287616.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/28859.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/289411.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/2897.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/300997.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/3022.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/303639.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/303656.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/306424.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/306477.lean	mathoverflow,oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/307865.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/308734.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/309132.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/3161.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/3162.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/317940.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/323557.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/325046.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/326097.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/331631.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/340737.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/341254.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/34693.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/34694.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/350877.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/354846.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/354971.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/355175.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/355326.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/357513.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/358684.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/361033.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/3625.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/363102.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/363347.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/364111.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/368626.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/368628.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/368629.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/368630.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/368633.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/368634.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/368635.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/368692.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/37274.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/372761.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/375439.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/38098.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/38107.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/381355.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/382590.lean	mathoverflow,oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/384222.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/38552.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/38771.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/391791.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/396843.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/397588.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/397619.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/399658.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/399995.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/399998.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/40.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/400194.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/400895.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/401006.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/401368.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/402155.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/402556.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/41.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/4290.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/46969.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/48153.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/49473.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/51293.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/5132.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/5153.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/51903.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/5258.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/52709.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/53000.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/53067.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/53175.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/54767.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/5479.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/55487.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/56777.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/60841.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/60957.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/62567.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/63880.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/64169.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/64313.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/6697.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/67599.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/67720.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/67836.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/67857.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/69004.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/69191.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/69922.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/69923.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/7013.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/70518.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/70823.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/71524.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/71532.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/72200.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/7406.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/7468.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/76141.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/76495.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/77408.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/78590.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/78680.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/78729.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/7908.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/7918.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/79727.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/80101.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/80170.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/80326.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/81091.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/82579.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/83753.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/84046.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/8578.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/86766.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/87207.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/87455.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/87571.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/87719.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/89026.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/91591.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/91669.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/92243.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/93456.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/93818.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/945.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OEIS/95017.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/96535.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/98275.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/OEIS/98550.lean	oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/OpenQuantumProblems/13.lean	-	Apache-2.0 (code)
+FormalConjectures/OpenQuantumProblems/14.lean	-	Apache-2.0 (code)
+FormalConjectures/OpenQuantumProblems/15.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/OpenQuantumProblems/23.lean	-	Apache-2.0 (code)
+FormalConjectures/OpenQuantumProblems/35.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/OpenQuantumProblems/36.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/OpenQuantumProblems/4.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/OpenQuantumProblems/40.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/OptimizationConstants/14.lean	bbchallenge,arxiv	Apache-2.0 (code); bbchallenge material CC-BY 4.0; arXiv material under the paper's licence
+FormalConjectures/OptimizationConstants/1a.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/OptimizationConstants/6a.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/OptimizationConstants/7a.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/OptimizationConstants/7b.lean	-	Apache-2.0 (code)
+FormalConjectures/Other/BeaverMathOlympiad.lean	bbchallenge	Apache-2.0 (code); bbchallenge material CC-BY 4.0
+FormalConjectures/Other/EquationalTheories_677_255.lean	equational	Apache-2.0 (code)
+FormalConjectures/Other/GerstenhaberThreeMatrices.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Other/HyperbolicGroupsResiduallyFinite.lean	-	Apache-2.0 (code)
+FormalConjectures/Other/Rule30.lean	wikipedia,oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Other/SchurTruncatedExponential.lean	mathoverflow	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Other/SmarandacheWellinPrime.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Other/SuffixPrefixAvoidance.lean	mathoverflow,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Other/SymbolLengthMilnorKTheory.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Other/VCDimConvex.lean	-	Apache-2.0 (code)
+FormalConjectures/Paper/ApproximatelyStableMatching.lean	-	Apache-2.0 (code)
+FormalConjectures/Paper/AuslanderReiten.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Paper/BollobasEldridgeCatlinConjecture.lean	-	Apache-2.0 (code)
+FormalConjectures/Paper/BranchingVAS.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Paper/BurningNumberConjecture.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Paper/CardinalityLindelof.lean	-	Apache-2.0 (code)
+FormalConjectures/Paper/CasasAlvero.lean	mathoverflow,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Paper/CatchUpConjecture.lean	-	Apache-2.0 (code)
+FormalConjectures/Paper/Chvatal.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Paper/ClaudesCycles.lean	-	Apache-2.0 (code)
+FormalConjectures/Paper/ConjugacyClassSizes.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Paper/CourtadeKumar.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Paper/CubicalGridTriangles.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Paper/DeGiorgi.lean	-	Apache-2.0 (code)
+FormalConjectures/Paper/DegreeSequencesTriangleFree.lean	-	Apache-2.0 (code)
+FormalConjectures/Paper/DisjointNPPairs.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Paper/Dubner.lean	-	Apache-2.0 (code)
+FormalConjectures/Paper/EisenbudGreenHarris.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Paper/EnergyIndependence.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Paper/EuclideanRamseyCircle.lean	-	Apache-2.0 (code)
+FormalConjectures/Paper/FiniteLocallyFreeGroupSchemeExponent.lean	-	Apache-2.0 (code)
+FormalConjectures/Paper/FusibleNumber.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Paper/GiugaSequences.lean	-	Apache-2.0 (code)
+FormalConjectures/Paper/Gourevitch.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Paper/HallRatioConjecture.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Paper/HartshorneConjecture.lean	mathoverflow	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Paper/Homogenous.lean	-	Apache-2.0 (code)
+FormalConjectures/Paper/IrvingLeatherStableMatchings.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Paper/KaplanskyUInvariant.lean	-	Apache-2.0 (code)
+FormalConjectures/Paper/KnuthStableMarriage.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Paper/KotzigConjecture.lean	-	Apache-2.0 (code)
+FormalConjectures/Paper/Kurepa.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Paper/LagariasOdlyzko.lean	-	Apache-2.0 (code)
+FormalConjectures/Paper/LatinSquare.lean	wikipedia,oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Paper/LatinTableau.lean	-	Apache-2.0 (code)
+FormalConjectures/Paper/LennonPittelStableMatchings.lean	-	Apache-2.0 (code)
+FormalConjectures/Paper/ManickamMiklosSinghiConjecture.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Paper/MonochromaticQuantumGraph.lean	mathoverflow,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Paper/NLSCritical.lean	-	Apache-2.0 (code)
+FormalConjectures/Paper/OneTwoThreeConjecture.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Paper/PartitionParity.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Paper/PfisterPythagorasNumber.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Paper/PrimeTuples.lean	-	Apache-2.0 (code)
+FormalConjectures/Paper/PudlakFiniteDomainConjectures.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Paper/ReedOmegaDeltaChi.lean	mathoverflow	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Paper/RiemannHypothesisEquivalents.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Paper/RiemannZetaMoments.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Paper/RiemannZetaZeros.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Paper/RingelConjecture.lean	-	Apache-2.0 (code)
+FormalConjectures/Paper/Rupert.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Paper/SerreUniformity.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Paper/ShelahSpencerZeroOneLaw.lean	-	Apache-2.0 (code)
+FormalConjectures/Paper/SizeOrderConnectedDomination.lean	-	Apache-2.0 (code)
+FormalConjectures/Paper/StrongSensitivityConjecture.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Paper/TuDengConjecture.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Paper/UnitaryOrbitAmplification.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Paper/VoronovskajaTypeFormula.lean	-	Apache-2.0 (code)
+FormalConjectures/Paper/WeakTiling.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Paper/WeaklyFirstCountable.lean	-	Apache-2.0 (code)
+FormalConjectures/Paper/ZagierMZV.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Randomstrasse/KLS.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/Subsets/FC100OpenSet1.lean	-	Apache-2.0 (code)
+FormalConjectures/Subsets/FC100OpenSet2.lean	-	Apache-2.0 (code)
+FormalConjectures/Subsets/FC100SolvedSet1.lean	-	Apache-2.0 (code)
+FormalConjectures/Subsets/FC100SolvedSet2.lean	-	Apache-2.0 (code)
+FormalConjectures/Wikipedia/ABC.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/AgohGiuga.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/Agrawal.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/AlbertCyclicityProblem.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/AlgebraicNormality.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/AlmostPerfectNumbers.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/AlonSaksSeymourConjecture.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/AlspachConjecture.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/AmicableNumbers.lean	wikipedia,oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/AndrewsCurtis.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/Andrica.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean	wikipedia,oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/ArtinTitsGroup.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/BalancedPrimes.lean	wikipedia,oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/BatemanHornConjecture.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/BealConjecture.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/BeckFialaConjecture.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/BergeFulkersonConjecture.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/BetrothedNumbers.lean	wikipedia,oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/BingBorsuk.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/Bloch.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/BochnerRieszConjecture.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/BooneHigmanConjecture.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/BorsukConjecture.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/BoundedBurnsideProblem.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/BrauerKBConjecture.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/Brennanconjecture.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/BrocardConjecture.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/BrocardProblem.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/Buchi.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/Bunyakovsky.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/BusyBeaver.lean	bbchallenge,wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; bbchallenge material CC-BY 4.0
+FormalConjectures/Wikipedia/ButsonHadamardMatrix.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/CarmichaelTotient.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/Catalan.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/CernyConjecture.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/ChebyshevBias.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/ClassNumberProblem.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/CohenLenstraHeuristics.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/CollatzConjecture.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/ColossallyAbundantNumber.lean	wikipedia,oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/ComplexityClasses.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/CongruentNumber.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/Conway99Graph.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/CramerConjecture.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/DedekindNumber.lean	wikipedia,oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/DensityHypothesis.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/DescartesNumber.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/DeterminantalConjecture.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/DiameterSimpleFiniteGroups.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/Dickson.lean	wikipedia,oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/DiophantineTuple.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/DirichletDivisorProblem.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/DiscreteLogarithm.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/ElliottHalberstamConjecture.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/EllipticCurveRank.lean	wikipedia,mathoverflow,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/EllipticDivisibilitySequence.lean	wikipedia,oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/Emirp.lean	wikipedia,oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/ErdosMoser.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/ErdosRadoSunflowerConjecture.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/ErdosUlamProblem.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/EswarathasanLevineConjecture.lean	wikipedia,oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/Euclid.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/EulerBrick.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/EulerSumOfPowers.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/Exponentials.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/FactorialPrime.lean	wikipedia,oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/Falconer.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/FeitThompsonPrimeConjecture.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/Fermat.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/FermatCatalanConjecture.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/FibonacciPrimes.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/FiniteLatticeRepresentationProblem.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/Firoozbakht.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/FlintCooksonHills.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/FortuneConjecture.lean	wikipedia,oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/FrobergConjecture.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/Fuglede.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/GapConjecture.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/GaussCircleProblem.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/Gilbreath.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/GoldbachConjecture.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/GoodmanConjecture.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/Goormaghtigh.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/GracefulLabeling.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/GraphIsomorphism.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/Grimm.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/GromovPolynomialGrowth.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/GyarfasSumnerConjecture.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/Hadamard.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/HadwigerNelson.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/HajosConjecture.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/Hall.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/HappyEndingProblem.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/HardyLittlewood.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/HasseWeil.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/HedetniemiConjecture.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/HerzogSchonheimConjecture.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/HilbertFifthProblem.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/HyperperfectNumber.lean	wikipedia,oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/IdonealCompleteness.lean	wikipedia,oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/InscribedSquare.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/IntegerFactorization.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/InverseGalois.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/Irrational.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/JacobianConjecture.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/Jacobson.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/JugglerConjecture.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/Kakeya.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/Kaplansky.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/KeithNumber.lean	wikipedia,oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/Koethe.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/KomlosConjecture.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/KummerVandiver.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/LanderParkinAndSelfridgeConjecture.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/LegendreConjecture.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/LehmerMahlerMeasureProblem.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/LehmerTotient.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/LeinsterGroup.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/Lemoine.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/LinearArboricityConjecture.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/LittlewoodConjecture.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/LocalUniformization.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/LogRankConjecture.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/LovaszConjecture.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/LovaszPlummerConjecture.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/LychrelNumbers.lean	wikipedia,oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/MagicSquares.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/Mahler32.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/Mandelbrot.lean	wikipedia,mathoverflow,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/MarkovNumbers.lean	wikipedia,oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/MaximalPrimeGap.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/MeanValueProblem.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/Mersenne.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/MeynielConjecture.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/Mills.lean	wikipedia,oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/MinimalOverlapProblem.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/MinimalPrime.lean	wikipedia,oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/ModularityConjecture.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/MontgomeryPairCorrelationConjecture.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/MoserWorm.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/MovingSofa.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/MultivariableMahlerMeasure.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/NakaiConjecture.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/NiemenmaaConjecture.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/NoThreeInLineProblem.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/NoetherProblem.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/NonInnerAutomorphism.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/NormalityOfPi.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/OddWeirdNumber.lean	wikipedia,oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/OhbaConjecture.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/Oppermann.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/PalindromicPrime.lean	wikipedia,oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/PebblingNumberConjecture.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/Pell.lean	wikipedia,oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/PerfectNumbers.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/PetersenColoringConjecture.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/PierceBirkhoff.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/PierpontPrime.lean	wikipedia,oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/PollocksConjecture.lean	wikipedia,oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/PompeiuProblem.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/PostCorrespondenceProblem.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/PowerfulNumbersDensity.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/PrimeTriplets.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/PrimesAndPerfectSquares.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/PrimorialPrime.lean	wikipedia,oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/ProthPrime.lean	wikipedia,oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/QuasiperfectNumbers.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/RamanujanTau.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/RamseyNumbers.lean	wikipedia,oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/RationalDistanceProblem.lean	wikipedia,mathoverflow	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/ReconstructionConjecture.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/RefactorableNumber.lean	wikipedia,oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/RegularPrimes.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/ReinhardtConjecture.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/RepunitPrime.lean	wikipedia,oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/ResolutionOfSingularities.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/RiemannZetaValues.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/RotaBasisConjecture.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/RowlandSequence.lean	wikipedia,oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/RudinsConjecture.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/SatoTateConjecture.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/Schanuel.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/Schinzel.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/ScholzConjecture.lean	wikipedia,oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/Selfridge.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/Sendov.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/SerreMultiplicityConjectures.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/SeymourSecondNeighborhoodConjecture.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/ShubSmaleTauConjecture.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/SidorenkoConjecture.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/SierpinskiEgyptianFractionConjecture.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/SierpinskiNumber.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/Singmaster.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/SixStandardDeviations.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/SkewesNumber.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/SmallCohenMacaulayModules.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/SmithNumber.lean	wikipedia,oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/SnakeInTheBox.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/SolitaryNumber.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/SparseRuler.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/SquarePacking.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/SquareRootSum.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/StableFieldConjecture.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/SteinerSystem.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/SternPrime.lean	wikipedia,oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/SumOfThreeCubes.lean	wikipedia,mathoverflow	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/SumnerUniversalTournamentConjecture.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/Superperfectnumbers.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/SurjunctiveGroup.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/TarskiExponentialFunctionProblem.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/Taxicab.lean	wikipedia,oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/ThabitNumber.lean	wikipedia,oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/TightClosure.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/Toronto.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/TotalColoringConjecture.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/Transcendental.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/TuzaConjecture.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/TwinPrimes.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/UnionClosed.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/UntouchableNumber.lean	wikipedia,oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/VaughtConjecture.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/VizingConjecture.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/WallSunSun.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/WeighingMatrix.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/WhiteheadGroup.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/WieferichMirimanoffPrime.lean	wikipedia,oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/WieferichPrime.lean	wikipedia,oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/WilfNumericalSemigroupConjecture.lean	wikipedia,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/WilsonPrime.lean	wikipedia,oeis,arxiv	Apache-2.0 (code); text from CC-BY-SA 4.0 sources; arXiv material under the paper's licence
+FormalConjectures/Wikipedia/WolstenholmePrime.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/WoodalPrimes.lean	wikipedia,oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/Wikipedia/conjecture_1_3_to_2_3.lean	wikipedia	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/WrittenOnTheWallII/160.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture1.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture100.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture101.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/WrittenOnTheWallII/GraphConjecture103.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture109.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture111.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture13.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture133.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/WrittenOnTheWallII/GraphConjecture137.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture141.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture142.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture143.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture144.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture145.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture146.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture154.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture155.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture157.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture16.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture162.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture165.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture166.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture169.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture17.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture171.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture172.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture176.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture177.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture18.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture180.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture181.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture183.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture189.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/WrittenOnTheWallII/GraphConjecture19.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture190.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture194.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture198a.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture199.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture2.lean	arxiv	Apache-2.0 (code); arXiv material under the paper's licence
+FormalConjectures/WrittenOnTheWallII/GraphConjecture20.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture200.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture208.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture213.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture217.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture23.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture24.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture25.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture255.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture269.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture291.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture298.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture3.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture309.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture31.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture310.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture314.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture315.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture316.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture32.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture322.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture327.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture33.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture34.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture356.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture36.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture372.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture377.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture380.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture384b.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture389a.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture392b.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture392e.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture392f.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture394.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture395a.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture399b.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture399c.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture4.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture40.lean	oeis	Apache-2.0 (code); text from CC-BY-SA 4.0 sources
+FormalConjectures/WrittenOnTheWallII/GraphConjecture401a.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture402.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture418b.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture422a.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture422c.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture422d.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture426.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture427.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture430a.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture434d.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture434e.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture438b.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture5.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture58.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture59.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture6.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture61.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture63.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture64.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture65.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture7.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture72.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture84.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture85.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture91.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/GraphConjecture96.lean	-	Apache-2.0 (code)
+FormalConjectures/WrittenOnTheWallII/Test.lean	-	Apache-2.0 (code)

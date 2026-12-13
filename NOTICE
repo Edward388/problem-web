@@ -1,0 +1,18 @@
+problem-web
+Copyright 2026 Yoonsu Lee
+
+Conjecture Engine: the open conjectures mathematics already has (collected/) and new candidate conjectures made by
+the engine (engine/, candidates/). Our own files are licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This repository includes, unchanged, the repository Formal Conjectures
+(https://github.com/google-deepmind/formal-conjectures, commit 81d5b5bf297e57ff74092ef558d6667814c5809c) in
+collected/formal-conjectures/:
+  Copyright 2025 The Formal Conjectures Authors (see collected/formal-conjectures/AUTHORS).
+  Software licensed under the Apache License, Version 2.0 (collected/formal-conjectures/LICENSE); all other
+  materials under the Creative Commons Attribution 4.0 International License (CC-BY 4.0). Third-party content keeps
+  its own licence: material from Wikipedia, MathOverflow and the OEIS under CC-BY-SA 4.0; material from
+  bbchallenge.org under CC-BY 4.0; material from the Equational Theories Project under Apache-2.0; material from arXiv
+  under the licence of the paper named in the source file. Per-file marks: collected/FC_LICENCES.tsv.
+  Files changed by this project are listed in collected/CHANGED.md and carry a header line saying so (none so far).
+
+The earlier open-problem web (graph data and list) is kept in archive/.
