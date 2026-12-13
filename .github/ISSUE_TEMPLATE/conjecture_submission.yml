@@ -1,12 +1,12 @@
-name: Conjecture submission (Problem Awards)
+name: Conjecture submission
 description: Submit a new conjecture for the Problem Awards.
-title: "Award: "
+title: "Conjecture: "
 labels: ["award-submission"]
 body:
   - type: markdown
     attributes:
       value: |
-        Each submission is judged by the same criteria as the Conjecture Engine (evidence, novelty, and resistance to known methods); the result, and any award, are decided by the importance of the problem. See [AWARDS.md](https://github.com/Edward388/problem-web/blob/main/AWARDS.md).
+        The issue's timestamp records that you posed the conjecture first. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and accepted conjectures are published under the submitter's name.
   - type: textarea
     id: statement
     attributes:
@@ -15,10 +15,10 @@ body:
     validations:
       required: true
   - type: input
-    id: record
+    id: name
     attributes:
-      label: Public record with the date you first posed it
-      description: A link to where you first made it public, with its date (arXiv, a personal site, a GitHub commit, ...).
+      label: Name or pseudonym
+      description: The name under which the conjecture is published if accepted.
     validations:
       required: true
   - type: textarea
@@ -36,10 +36,3 @@ body:
       render: lean
     validations:
       required: false
-  - type: input
-    id: contact
-    attributes:
-      label: Contact
-      description: How to reach you about the award (your GitHub account is enough).
-    validations:
-      required: true
