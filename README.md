@@ -72,12 +72,16 @@ candidate later refuted is not deleted: its status becomes **refuted** and the c
 
 Great conjectures follow a power law. Most candidates will turn out minor; a few may shape a century, and no one can tell which at birth. So the engine works like a venture fund and an incubator: it keeps every candidate that clears the floor, sets aside a share of wildcards, and lets conjectures grow as they resist new tools and gain new connections.
 
+Many candidates have no Lean statement because their objects are not yet in Mathlib; where Lean is not available, each candidate gives a precise statement, its definitions, and scripts that reproduce the evidence.
+
 The score never discards a candidate. A candidate is kept and published, whatever its score, when it clears the floor, which has four conditions:
 
 1. its statement is precise: where the objects exist in Mathlib, the Lean statement elaborates and agrees with small cases;
 2. it is not vacuous and not mistranslated: the hypotheses are satisfiable, the conclusion does not follow at once from them, and small cases agree with the computation;
 3. it is new: not in the literature or in Formal Conjectures (a statement found there is listed as *collected*, with its source);
 4. no elementary argument (parity, small factors, residues, a known theorem, a short induction) and no automatic tactic settles it at once.
+
+Every candidate in the Top place or among the Wildcards is of at least one of three kinds, marked on its page: **C** (connection: the same number, structure or law in objects of two fields not linked before, and the question why), **Q** (deep question: a known phenomenon or a vague question turned into a short, precise, strong statement) or **D** (discovery: a regularity first seen in computation or data, such as a classification, a boundary or an exact value, and the question why it holds). A candidate of none of these kinds is kept in the Full store only.
 
 Published candidates appear in three places:
 
@@ -87,7 +91,7 @@ Published candidates appear in three places:
 
 Candidates that do not clear the floor are not published, but they are kept in the record with the reason they failed. When a filter changes, they are taken out again and re-checked.
 
-Every published candidate keeps a history: each later resistance attempt (tool, version, time, result), each new connection found, and whether it has been refuted. A refuted candidate is never deleted: its status becomes *refuted* and the counterexample is recorded. The grade is recomputed at each update, because big conjectures reveal themselves by surviving more than at birth.
+Every published candidate keeps a history: each later resistance attempt (tool, version, time, result), each new connection found, and whether it has been refuted. A refuted candidate is never deleted: its status becomes *refuted* and the counterexample is recorded. Every candidate, clause or wording that is refuted, found in the literature, settled by a short argument, revised or regraded is listed under *Refuted and withdrawn* (date, cause, reason, evidence) and entered in the Log of the same update. The grade is recomputed at each update, because big conjectures reveal themselves by surviving more than at birth.
 
 The birth-time score uses only what can be seen when a candidate is new: statement length, the areas it links, the amount of evidence, a toolless signal (known methods fail for a structural reason), the route it came from, and the known theorems and patterns it unifies or explains. Signals that accumulate later (years open, fame, proposer, citations) are not used.
 
@@ -101,7 +105,37 @@ Candidates may come from templates proposed by a language model or from mechanic
 
 First sealed set, 6 conjectures, frozen engine `engine-freeze-blind1`: **0 of 6 rediscovered**; 1 similar (a square-root bound for the least primitive root with a weaker constant, from a template, not counted). Four statement shapes were missing from the engine: relations between f(n+h) and f(n); sums of elements of two different sets; the distance from the terms of a sequence to a set; bounds that hold after a last exception. They have been added in general form, with no particular function or constant.
 
-Second sealed set: 10 to 12 conjectures across number theory, combinatorics, graphs and polynomials, run on a newly frozen engine (`engine-freeze-blind2`); in progress. The first sealed set is kept as reference only and is not counted again.
+Second sealed set, 10 conjectures across number theory, combinatorics, graphs and polynomials, newly frozen engine `engine-freeze-blind2`: **1 of 10 rediscovered mechanically**, 0 similar, 9 not found. The one found is Chen's conjecture (2008) that the distribution of the longest increasing subsequence over permutations of size n is log-concave; a generic family that tests every permutation statistic for log-concavity produced it. Caveat: that family and its list of statistics were written after the test was announced, while the sealed set was being chosen without its statements being seen. Shapes still missing: values pairwise distinct, primitive prime divisors, sums of four elements from two sets, one sequence dividing another and its neighbours, invariants of extremal graphs, structure of all solutions under a move. The first sealed set is kept as reference only and is not counted again.
+
+**First experiment.** One pass of the pipeline, no learning: 1,981 candidates generated (pattern 1,860, analogy 45, coincidence 76), grouped into 387 families; 330 passed the evidence check, 176 the non-vacuous check, 152 were not explained by known methods, 124 were new, 103 got a Lean statement, 84 survived the Lean gatekeeper (10 tactics and `plausible`). A hand review of the top candidates found most of them elementary (settled by parity, small prime factors or square avoidance) or of a known type. After an elementary-argument check was added to the floor, 17 remained, all small variants of Legendre- or Goldbach-type statements. **Verdict: the first experiment produced no candidate of the depth the engine looks for.** Its results are not published as candidates. The engine now works field by field, like a mathematician: frontier first, then a few deep candidates per field, with the mass pipeline used as an evidence tool. The 17 that remained were then given to the public prover STP (Lean v4.9.0-rc1), 64 samples each for the statement and for its negation, 2,176 attempts in all: it settled none of them.
+
+**Log.** Dated entries, oldest first. Past entries are not edited; a later finding is entered as a correction under its own date.
+
+**2026-12-13.** Rediscovery test on the frozen engine `engine-freeze-blind1`: 2 of 21 rediscovered mechanically (Goldbach, Ramanujan's partition congruences). First sealed set (6 conjectures), same engine: 0 of 6; four missing statement shapes recorded.
+
+**2026-12-13.** Engine refrozen as `engine-freeze-blind2` with the four shapes in general form. Second sealed set (10 conjectures): 1 of 10 rediscovered mechanically (Chen's log-concavity conjecture), with the caveat stated above.
+
+**2026-12-13.** First experiment run through the floor: 1,981 candidates, 387 families, 84 past the Lean gatekeeper; hand review: no candidate of the depth looked for. Floor strengthened: an elementary-argument check (parity, small prime factors, residues, known interval theorems, short induction) added for every candidate; 17 remained.
+
+**2026-12-13.** STP on the 17: 2,176 attempts (64 samples, statement and negation), none succeeded.
+
+**2026-12-13.** Bar for the Top place raised: after the floor and the provers, a candidate needs an explanation of why known methods fail (marked *barrier*, *pushable* or *new barrier*) and must survive an attack by 4–8 agents for a fixed time.
+
+**2026-12-13.** Round 1 begun, field by field: analytic number theory, low-dimensional topology, algebraic geometry and representation theory, nonlinear PDE. Withdrawn or regraded during the round: the Coxeter-label candidate's two-sided "sharp boundary" wording was withdrawn (groups with labels 5 or 6 that stay log-concave were found) and it was rewritten one way; for PDE-D2 the general law "cusp exponent + dissipation threshold = 1" was withdrawn because scaling forces it (a definition, not a test; the cusp half is already in Eggers–Fontelos 2020), leaving only the value conjecture, regraded 3 → 4; PDE-N1 was found partly known (Wang–Lai–Gómez-Serrano–Buckmaster 2022) and regraded 1 → 3; the three number theory candidates were graded 3.
+
+**2026-12-14.** AG-D4 agent attack: 6 agents, about 2 h each, failed (neither proved nor refuted). The attack refuted the first-failure-length clause (for rank-3 groups with no label 2 and m ≥ 13 the first failure is at length m+4, not m+5); the clause was removed from the statement and kept as an observation. The switch at m = 13 was explained by a finite computation (AG-D4s, grade 4) and folded into AG-D4.
+
+**2026-12-14.** Round 1 grades (candidate registry): grade 1: 3 (AG-D4, AG-D4+, AG-D2); grade 2: 2 (PDE-N2, KNOT-C1); grade 3: 14; grade 4: 6. Published: Top 0 (AG-D4 and PDE-N2 under review), Wildcards 2, Full store 8. Lean statement available for 0 of the 10 published: their objects (Kazhdan–Lusztig polynomials, self-similar blow-up profiles, knot Floer invariants) are not in Mathlib, so the provers do not apply; each candidate instead publishes scripts that reproduce its evidence. Elementary-argument check on the 10: none settled; 4 partly settled (AG-D2: the converse direction is immediate, statement reduced to one direction; KNOT-C1: zero on quasi-alternating knots, essential case the thick part, definition of inj fixed; PDE-N2: vanishing-order clauses follow from the exponent clauses and were removed, a_c defined; PDE-D2: reduced to the convergence question that Castro–Enciso–Fernández leave open).
+
+**2026-12-14.** Final novelty search for PDE-N2: partly known. Known, with sources: dβ0/da = 4 ln 2 − 4 at a = 0 (Elgindi–Jeong 2017, Remark 1.2), earlier listed here as a new check; vanishing-order profiles for a > 0 (Huang–Tong–Wang 2026). Two clauses were removed from the statement: the a > 0 clause (monotone and unbounded exponent map), which does not fit Huang–Tong–Wang's data, and the a < 0 oscillation clause (several smooth profiles), which may conflict with Conjecture 3.12 of Huang–Qin–Wang–Wei. What remains: the exponent map as the organising object, a = 0 as its boundary, k_max(a) < 2 with k_max(a) → 2 at the rate 2 − k_max(a) ≈ 4|a| log(1/|a|). PDE-N2 left the Top review; it stays in the Full store, statement under revision.
+
+**2026-12-14.** Final novelty search for AG-D4, AG-D4+ and AG-C1: nothing found that states, tests, proves or refutes them. AG-D4 and AG-D4+: new (partial search). AG-C1: partly known (unimodality from hard Lefschetz; on rationally smooth v it is Brenti's open Conjecture 2.11), new for other v. Still blocked: Semantic Scholar keyword search (HTTP 429), Dyer's "Rank two detection of singularities of Schubert varieties" (closed access). AG-D4 moved to the Top place.
+
+**2026-12-14.** Candidate kinds introduced (C connection, Q deep question, D discovery) and assigned to the round-1 candidates: of the 10 published, C 1 (KNOT-C1), Q 3 (PDE-N2, AG-D2, AG-C1), D 4 (AG-D4, AG-1G, PDE-N1, PDE-D1), none 2 (PDE-D2, KNOT-C2; Full store only). Novelty of the 10: new (partial search) 7, partly known 3; PDE-N1 and PDE-N2 started next to recent papers and KNOT-C2 strengthens a known bound, while AG-D4 came from a combination no one had paired.
+
+**2026-12-14.** Correction to 2026-12-14 (deployed list): the round-1 candidates were labelled *mechanical*; their statements were written by field agents (language models) from computed data, so they are *model-proposed*. Their evidence is computed; no round-1 candidate counts toward the engine's measured skill.
+
+**2026-12-14.** New section *Refuted and withdrawn* under the Full store, with a matching row on each candidate page; the list now states that any candidate, the Top included, can be removed at any time. Filled with the round-1 removals and revisions dated above: 13 entries (refuted by counterexample 2: the AG-1G sharp-boundary wording, the AG-D4 first-failure-length clause; found in the literature 4: PDE-N1, the PDE-D2 law (also a scaling identity), PDE-N2's dβ0/da value and its a > 0 clause; elementary argument 4: the rewritten parts of AG-D2, KNOT-C1, PDE-N2, PDE-D2; statement revised 1: PDE-N2's a < 0 clause; regraded 2: AG-D4s folded into AG-D4, PDE-N2 grade 1 → 2). From now on this section and the Log are updated in the same deployment.
 
 ## Problem Awards
 
