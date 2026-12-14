@@ -3,7 +3,7 @@
 If AI is the solver, we are the maker.
 This is where we look for where the next century of mathematics will go.
 
-This project collects the open conjectures mathematics already has, and builds an engine that discovers new ones: hard conjectures at the level of the next Millennium Problems. Each candidate is published with its Lean statement, the evidence behind it, and the record of every tool that failed to prove it. In the spirit of Hilbert's 1900 list, its job is to pose problems, not to solve them.
+This project collects the open conjectures mathematics already has, and builds an engine that discovers new ones: hard conjectures at the level of the next Millennium Problems. Each candidate is published with a precise statement, the evidence behind it, and the record of every tool that tried it; a Lean statement is included where the objects exist in Mathlib. In the spirit of Hilbert's 1900 list, its job is to pose problems, not to solve them.
 
 Problems are inexhaustible. Let AI solve them all. For every problem solved, the engine hands over the next.
 
@@ -60,9 +60,12 @@ every known tool fails on, and that reach widely.
 
 ### Publishing format
 
-Every survivor is a **candidate conjecture**, published with two Lean statements (on The Totality Theorem's chain, and
-on Mathlib through the totality-bridge correspondence of definitions) and: statement, route and starting point,
-evidence range, resistance record (tools, time), breadth (areas reached, existing conjectures touched), grade. A
+Every survivor is a **candidate conjecture**, published with: a precise statement and its definitions, route and
+starting point, evidence range, resistance record (tools, time, and an agent attack for the Top place), how to reproduce
+the computation, breadth (areas reached, existing conjectures touched), grade. A Lean statement is included where the
+objects exist in Mathlib (checked against small cases, and run through the provers); where we write a definition
+ourselves it is marked "definitions are ours, not Mathlib; sanity checks included"; otherwise the page says
+"Lean: not available (objects not in Mathlib)" with the reason. A
 candidate later refuted is not deleted: its status becomes **refuted** and the counterexample is recorded.
 
 ## How candidates are kept
@@ -71,10 +74,10 @@ Great conjectures follow a power law. Most candidates will turn out minor; a few
 
 The score never discards a candidate. A candidate is kept and published, whatever its score, when it clears the floor, which has four conditions:
 
-1. its statement is well formed: the Lean statement elaborates;
+1. its statement is precise: where the objects exist in Mathlib, the Lean statement elaborates and agrees with small cases;
 2. it is not vacuous and not mistranslated: the hypotheses are satisfiable, the conclusion does not follow at once from them, and small cases agree with the computation;
 3. it is new: not in the literature or in Formal Conjectures (a statement found there is listed as *collected*, with its source);
-4. automatic tactics neither prove nor refute it at once.
+4. no elementary argument (parity, small factors, residues, a known theorem, a short induction) and no automatic tactic settles it at once.
 
 Published candidates appear in three places:
 
