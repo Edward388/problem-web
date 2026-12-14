@@ -119,6 +119,7 @@ Every problem on this page carries an origin label. **New**: first found or pose
 | C29 | A finite group whose Sylow 2-subgroup and Sylow 3-subgroup are each trivial or non-cyclic admits strong complete mappings. | [Evans, "The existence of strong complete mappings", Electron. J. Combin. 19 (2012) #P34, Conjecture 5 (opened).](https://www.combinatorics.org/ojs/index.php/eljc/article/view/v19i1p34) | open | round 3 new routes (group theory, what-if-not around Hall–Paige) |
 | C30 | The chromatic number of the Cayley table (Latin square graph) of a group of order n with a non-trivial cyclic Sylow 2-subgroup equals n+2. | [Goddyn, Halasz, Mahmoodian, "The chromatic number of finite group Cayley tables", arXiv:1805.06979 (opened), after Besharati et al.; known for abelian groups and odd dihedral groups (Shokri–Akbari, arXiv:2611.13274).](https://arxiv.org/abs/1805.06979) | open | round 3 new routes (group theory, what-if-not around Hall–Paige) |
 | C31 | The exponential growth rate of the maximum number of evolutionarily stable strategies (ESS) of an n×n symmetric game is strictly less than 2. | Posed in Broom (2000) ("may be anywhere between sqrt 2 and 2"); stated as expected in Bomze, Schachinger, Ullrich (2018), Sec. 1.2; open per Bishop–Broom–Southwell (2019) and Hong–Pego (2021). As recorded by our deepening search; Broom 2000 not opened by us. | open | round 3 science route (biology), N-BIO-2b |
+| C32 | Points–lines–planes conjecture: W_2² ≥ W_1·W_3 for the Whitney numbers of the second kind of every matroid. | [As recorded by our search 2 (r3/NR_W1_HARD.md); proof claimed by Dong, Liu, Mao, arXiv:2610.29893.](https://arxiv.org/abs/2610.29893) | claimed solved (Dong–Liu–Mao, arXiv:2610.29893, 30 Nov 2026; not yet verified) | round 3 new route W (NR-W1) |
 
 ## Refutations
 
@@ -216,6 +217,8 @@ Second sealed set, 10 conjectures across number theory, combinatorics, graphs an
 **2026-12-14.** After the late T1-a counterexample, the AG-D4 page now gives the length checked for each group near the boundary (labels 5 and 6 on the predicted log-concave side: from 13 to 33) and says that late failures are not excluded beyond; a longer re-test of these groups is queued.
 
 **2026-12-14.** Round 2 closed. 26 starting points on the old routes, 10 past the first search; new routes R 2 candidates, M, L, E none; theory route 0 theories. New grade-1/2 candidates: 0; Top unchanged; 5 refuted or withdrawn. What we changed for the next round: starting points checked against the dropped list and the other routes first; a one-line reduction check (parabolic subgroup, shift, scaling, smallest case) before searching and computing; cluster jobs of at most 32 CPUs; every holding-side verdict states its checked range, and groups near a boundary are re-tested with long structured words after the late T1-a counterexample.
+
+**2026-12-14.** A weakening of Mason's log-concavity for Whitney numbers (only the lower half i ≤ r/2), proposed by the engine after Larson's counterexample, is false: repeated q-lifts keep a failure at a fixed index while the rank grows, giving a failure at i = r/2 in rank 148. Entered under *Refuted and withdrawn*. The points–lines–planes conjecture was added to *Collected* as claimed solved.
 
 ## Problem Awards
 
