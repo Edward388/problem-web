@@ -80,6 +80,16 @@ ourselves it is marked "definitions are ours, not Mathlib; sanity checks include
 "Lean: not available (objects not in Mathlib)" with the reason. A
 candidate later refuted is not deleted: its status becomes **refuted** and the counterexample is recorded.
 
+## Refutations
+
+If you find an error in a candidate, or a proof or counterexample that settles it, please tell us: open an issue on GitHub ([Edward388/problem-web](https://github.com/Edward388/problem-web/issues/new?template=refutation.yml), label `refutation`) or email yoonlee9302@gmail.com, with the candidate's name and your evidence (proof, counterexample, or reference). We check every submission; if it holds, the candidate moves to *Refuted and withdrawn* with your evidence.
+
+Every confirmed refutation is recorded in *Refuted and withdrawn* under the name of the person who found it (or anonymously, if they ask).
+
+Refutations are valuable to us. When a refutation is itself significant — when it has wide impact, reveals something new, or connects to another conjecture or area — we offer a modest honorarium. Whether and how much depends on the importance of the refutation. Awards for new conjectures are described under [Problem Awards](#problem-awards).
+
+We expect most candidates here to fail — to be refuted, found in the literature, or settled by a short argument. Only a few should survive. That is how the list is meant to work.
+
 ## How candidates are kept
 
 Great conjectures follow a power law. Most candidates will turn out minor; a few may shape a century, and no one can tell which at birth. So the engine works like a venture fund and an incubator: it keeps every candidate that clears the floor, sets aside a share of wildcards, and lets conjectures grow as they resist new tools and gain new connections.
@@ -149,6 +159,10 @@ Second sealed set, 10 conjectures across number theory, combinatorics, graphs an
 
 **2026-12-14.** New section *Refuted and withdrawn* under the Full store, with a matching row on each candidate page; the list now states that any candidate, the Top included, can be removed at any time. Filled with the round-1 removals and revisions dated above: 13 entries (refuted by counterexample 2: the AG-1G sharp-boundary wording, the AG-D4 first-failure-length clause; found in the literature 4: PDE-N1, the PDE-D2 law (also a scaling identity), PDE-N2's dβ0/da value and its a > 0 clause; elementary argument 4: the rewritten parts of AG-D2, KNOT-C1, PDE-N2, PDE-D2; statement revised 1: PDE-N2's a < 0 clause; regraded 2: AG-D4s folded into AG-D4, PDE-N2 grade 1 → 2). From now on this section and the Log are updated in the same deployment.
 
+**2026-12-14.** Theory route T on AG-D4: Brenti's Z replaced by the symmetric Kazhdan–Lusztig–Stanley Z-function (Proudfoot, [arXiv:1712.01250](https://arxiv.org/abs/1712.01250); intersection cohomology of Richardson varieties in Weyl type). At the ideal where Brenti's Z first fails, the symmetric Z is log-concave in all 251 failing rank-3 triangle groups without a label 2, and fails, at u = e, in the 57 with a label 2 and in H3. Added to the AG-D4 page as a related observation; AG-D4 stays in the Top place, novelty *new (partial search)*. The literal statement "the symmetric Z is log-concave on every interval of every Coxeter group" is false by the same data (u = e); its corrected form (u ≠ e, no H3 parabolic) is being tested as a new candidate. Starting points found already known or settled at the novelty check in the other groups: 1-D1 (settled by computation: μ ∈ {0,1} only for A3, B3, Ã2), PR-1 (Choe–Wagner 2006), PDE-1 (Bérard–Helffer 2016), PR-2, DG-2 (Cushing–Stone 2024), AGv-2 for M̄_{0,n} (Aluffi–Chen–Marcolli conjecture, proved by Bérczi–Kiem 2026), CG-1 (Oda's question), 3-D1 (Champanerkar–Kofman–Purcell, [arXiv:1411.7915](https://arxiv.org/abs/1411.7915), Conj. 1.14), 5-D1 (only c = 0, −2 deviate at first order), GT-1 (our sign rule refuted by A6). Refutations section added under the candidate list; each entry of *Refuted and withdrawn* now says who refuted it.
+
+**2026-12-14.** Round 2 begun (all fields, boundary hunting, internet novelty check before any computation). Starting points dropped at the novelty check, logic and complexity group, no computation run: **LG-1** (finite-basis status of every 3-element groupoid): partly known: the question is an announced expert project (McNulty–Willard, *The Chautauqua Problem, Tarski's Finite Basis Problem, and residual bounds for 3-element algebras*, listed as in progress on [McNulty's publication page](https://people.math.sc.edu/mcnulty/pubs/index.html)); examples and tools are in Ježek (1985), Berman–Burris's [computer study of 3-element groupoids](https://www.math.uwaterloo.ca/~snburris/htdocs/gpd.html) and Drensky's [2026 survey](https://arxiv.org/abs/2602.18805). **ST-1** (first-row periods of Laver tables): known: the period-statistics question and the period = 2^popcount rule are in Biane, [arXiv:1810.00548](https://arxiv.org/abs/1810.00548); further rules in [OEIS A401963](https://oeis.org/A401963) and Qi, [arXiv:2501.06733](https://arxiv.org/abs/2501.06733). **MT-1** (first-order sentences on G(n, n^−α)): known: the boundary has a name, the *spectrum* of a sentence (Shelah–Spencer; Matushkin–Zhukovskii, [arXiv:1701.06517](https://arxiv.org/abs/1701.06517)). **CC-1** (exact circuit size of symmetric Boolean functions): known up to 5 inputs (Knuth) and out of reach beyond with SAT methods (Kulikov–Pechenev–Slezkin, [arXiv:2102.12579](https://arxiv.org/abs/2102.12579)). These four are kept on the engine's list of dropped starting points, checked first when later rounds choose theirs.
+
 ## Problem Awards
 
 **Problem Awards.** Awards ranging from US$1 up to US$1,000,000 are offered for new conjectures that prove to be problems of lasting depth. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and whether an award is given, and its amount, is decided by the importance of the problem.
@@ -160,7 +174,7 @@ Second sealed set, 10 conjectures across number theory, combinatorics, graphs an
 | Stands (unsolved for years after publication; others begin to work on it) | up to US$100,000 |
 | A major problem (recognised as shaping a field) | up to US$1,000,000 |
 
-How awards are decided, in full: [AWARDS.md](https://github.com/Edward388/problem-web/blob/main/AWARDS.md). The Problem Awards are separate from the prizes of the open collaboration.
+How awards are decided, in full: [AWARDS.md](https://github.com/Edward388/problem-web/blob/main/AWARDS.md). The Problem Awards are separate from the prizes of the open collaboration. Refutations of candidates are welcome too: see [Refutations](#refutations).
 
 ### How to submit
 

@@ -1,0 +1,47 @@
+name: Refutation of a candidate
+description: Report an error in a candidate conjecture, or a proof, counterexample or reference that settles it. (For new conjectures and the Problem Awards, use "Conjecture submission".)
+title: "Refutation: "
+labels: ["refutation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. We check every submission (reproducing computations, reading references, checking proofs) and reply in this issue. If it holds, the candidate moves to "Refuted and withdrawn" with your evidence. Every confirmed refutation is recorded under the name of the person who found it, or anonymously if you leave the name field empty. Problem Awards for new conjectures are a separate track: see the "Conjecture submission" template.
+  - type: input
+    id: candidate
+    attributes:
+      label: Candidate name
+      description: As shown on the /conjectures page (for example AG-D4).
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong
+      description: Which statement, clause or claim fails, or is already known or settled.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: A proof, a counterexample (with enough detail to reproduce it), or a reference (author, title, link, the exact place).
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Name to publish (leave empty to stay anonymous)
+      description: The name under which the refutation is recorded if it is confirmed.
+    validations:
+      required: false
+  - type: dropdown
+    id: honorarium
+    attributes:
+      label: Would you like the refutation to be considered for an honorarium?
+      description: A modest honorarium is offered when a refutation is itself significant (wide impact, reveals something new, or connects to another conjecture or area).
+      options:
+        - "Yes"
+        - "No"
+    validations:
+      required: false
