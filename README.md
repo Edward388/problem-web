@@ -50,13 +50,25 @@ Provers with Iterative Conjecturing and Proving*, Proceedings of the 42nd Intern
 | material | seed theorems | the whole chain + computed data + analogies between areas |
 | conjecturer | variations of a seed | pattern, analogy, coincidence |
 | evidence | none | counterexample search over a large range |
-| prover | a student trained alongside | a gatekeeper: several provers, all must fail |
+| prover | a student trained alongside | a gatekeeper: STP, Goedel-Prover-V3 and DaVinci-Prover-9B; all must fail (only where the statement stands in Mathlib) |
 | criterion | barely provable (pass rate in (0, 1/4]) | true on the evidence + every tool fails + reaches widely |
 | meaning, brevity | none | areas reached, existing conjectures implied or unified, statement length |
 | output | used for training | stored by grade |
 
 STP picks the exercises its own prover can barely solve; we pick conjectures that the evidence says are true, that
 every known tool fails on, and that reach widely.
+
+### Provers used as gatekeepers
+
+Where a candidate's statement can be written with Mathlib definitions alone, three open-weight Lean 4 provers try to prove it and to prove its negation, one after another on one GPU. The candidate passes the prover gate only if all three fail. Where the objects are not in Mathlib, each prover is marked *not applicable*, which counts neither as a pass nor as a failure. The resistance record gives one line per prover: *failed*, *proved*, *disproved*, *version mismatch* (the statement does not elaborate in that prover's Lean version, so it was not tried) or *not applicable*.
+
+| Prover | Source | Lean (training and verification) | Licence | Our setting |
+|---|---|---|---|---|
+| **STP** ([kfdong/STP_model_Lean_0320](https://huggingface.co/kfdong/STP_model_Lean_0320)) | Kefan Dong and Tengyu Ma, *STP: Self-play LLM Theorem Provers with Iterative Conjecturing and Proving*, ICML 2025; [arXiv:2502.00212](https://arxiv.org/abs/2502.00212) | Lean v4.9.0-rc1, Mathlib fork xinhjBrant/mathlib4 at `2f65ba7f` | MIT (model card) | whole-proof sampling, 64 samples for the statement and 64 for its negation, one GPU |
+| **Goedel-Prover-V3** ([PrincetonPLI/Goedel-Prover-V3-FP8](https://huggingface.co/PrincetonPLI/Goedel-Prover-V3-FP8)) | Simon Park, Tomas Ortega, Rodrigo Porto, Jui-Hui Chung, Yoonsang Lee, Yikai Wu, Qishuo Yin, Ayush Khaitan, Alex Kontorovich, Sanjeev Arora, Danqi Chen and Liam Fowl, *Goedel-Prover-V3: A Frontier Lean Agent for Research-level Mathematics on a Single GPU*, 2026, [project page](https://princeton-pli.github.io/Goedel-Prover-V3) (the model card gives no arXiv number); agent interface from mini-Lean-agent, Ortega et al., [arXiv:2610.17331](https://arxiv.org/abs/2610.17331) | Lean v4.34.0, Mathlib v4.34.0 (`5ed29652`) | Apache-2.0 (model card) | FP8 weights, agent with one bash tool; 16 samples for the statement and 16 for its negation, at most 16 turns each, temperature 0.7; one H100 GPU (vLLM 0.19.0) |
+| **DaVinci-Prover-9B** ([davinci-prover/davinci-prover-9B-midtrain-SFT](https://huggingface.co/davinci-prover/davinci-prover-9B-midtrain-SFT)) | model card (it cites no paper); its harness is described in Wenhong Zhu, Xuefeng Li, Jiashuo Zhang, Yu Chen, Tiantian Mi, Qipeng Guo and Pengfei Liu, *daVinci-Prover: Agent-Native Mid-Training for Formal Theorem Proving*, [arXiv:2611.16433](https://arxiv.org/abs/2611.16433) (linked from the harness README) | Lean 4.35.0, Mathlib `56a00585` | Apache-2.0 (model card); harness MIT | bf16 weights, the harness's tools without retrieval and Python; same samples and turns as Goedel-Prover-V3, temperature 1.0; the same GPU, after Goedel-Prover-V3 |
+
+Smoke test (6 easy and 2 hard statements, 16 samples each): Goedel-Prover-V3 and DaVinci-Prover-9B each solved 5 of the 5 easy statements that elaborate in their Lean version, and neither hard one. STP on the 17 statements left by the first experiment: 2,176 attempts, none settled. Goedel-Prover-V3 and DaVinci-Prover-9B on the same 17: running (2026-12-14); results go into the Log. None of the 10 round-1 candidates can be stated with Mathlib alone, so for them every prover is *not applicable*.
 
 ### Publishing format
 
