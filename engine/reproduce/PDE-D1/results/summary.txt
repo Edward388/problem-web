@@ -1,0 +1,35 @@
+# PDE-D1: every k = 1 crossing after P_0 for a < 0 (beta_1(a) is the first; n = 2, 3 at a = -1.5 are not resolved). One header line per crossing.
+# from ../../PDE-N2/results/summary_kmax_crossings_spectra.txt
+
+bc_a-0.500_N6144_L30_40.jsonl: a=-0.5 N=6144: reliable beta in [1.0777, 1.5927] (104/122 points); k_max on it = 1.284229 at beta = 1.2327
+    k = 1 crossing n=?: beta = 1.0867902101, tails not recorded
+bc_a-1.000_N6144_L30_40.jsonl: a=-1.0 N=6144: reliable beta in [1.5458, 2.1758] (127/141 points); k_max on it = 1.197398 at beta = 1.8258
+    k = 1 crossing n=?: beta = 1.6057337012, tails not recorded
+bc_a-1.500_N6144_L30_40.jsonl: a=-1.5 N=6144: reliable beta in [2.0037, 2.7537] (151/177 points); k_max on it = 1.158704 at beta = 2.3987
+    k = 1 crossing n=?: beta = 2.1261621475, tails not recorded
+bc_a-1.500_N6144_L30_40.jsonl: a=-1.5 N=6144: reliable beta in [2.0037, 2.7537] (151/177 points); k_max on it = 1.158704 at beta = 2.3987
+    k = 1 crossing n=?: beta = 1.9533349801, tails not recorded
+bc_a-1.500_N6144_L30_40.jsonl: a=-1.5 N=6144: reliable beta in [2.0037, 2.7537] (151/177 points); k_max on it = 1.158704 at beta = 2.3987
+    k = 1 crossing n=?: beta = 1.9168064700, tails not recorded
+bc_a-0.250_N4096_L25_30.jsonl: a=-0.25 N=4096: reliable beta in [0.8380, 1.2980] (116/123 points); k_max on it = 1.392942 at beta = 0.9140
+    k = 1 crossing n=1: beta = 0.8287310504, tails 6.2e-04  (not resolved: tails above 1e-6)
+bc_a-0.250_N6144_L25_30.jsonl: a=-0.25 N=6144: reliable beta in [0.8300, 1.2980] (118/123 points); k_max on it = 1.392942 at beta = 0.9140
+    k = 1 crossing n=1: beta = 0.8287310172, tails 1.1e-05  (not resolved: tails above 1e-6)
+bc_a-0.500_N4096_L30_40.jsonl: a=-0.5 N=4096: reliable beta in [1.0927, 1.5927] (101/127 points); k_max on it = 1.284229 at beta = 1.2327
+    k = 1 crossing n=1: beta = 1.0867902100, tails 1.7e-06  (not resolved: tails above 1e-6)
+bc_a-1.000_N4096_L30_40.jsonl: a=-1.0 N=4096: reliable beta in [1.5658, 2.1758] (123/141 points); k_max on it = 1.197398 at beta = 1.8258
+    k = 1 crossing n=1: beta = 1.6057337012, tails 2.5e-11
+bc_a-1.000_N6144_L30_40.jsonl: a=-1.0 N=6144: reliable beta in [1.5458, 2.1758] (127/143 points); k_max on it = 1.197398 at beta = 1.8258
+    k = 1 crossing n=1: beta = 1.6057337012, tails 2.2e-11
+bc_a-1.500_N4096_L30_40.jsonl: a=-1.5 N=4096: reliable beta in [2.0287, 2.7537] (146/179 points); k_max on it = 1.158704 at beta = 2.3987
+    k = 1 crossing n=1: beta = 2.1261621475, tails 6.9e-09
+bc_a-1.500_N4096_L30_40.jsonl: a=-1.5 N=4096: reliable beta in [2.0287, 2.7537] (146/179 points); k_max on it = 1.158704 at beta = 2.3987
+    k = 1 crossing n=2: beta = 1.9499604608, tails 1.9e-02  (not resolved: tails above 1e-6)
+bc_a-1.500_N4096_L30_40.jsonl: a=-1.5 N=4096: reliable beta in [2.0287, 2.7537] (146/179 points); k_max on it = 1.158704 at beta = 2.3987
+    k = 1 crossing n=3: beta = 1.9332149052, tails 4.0e-02  (not resolved: tails above 1e-6)
+bc_a-1.500_N6144_L30_40.jsonl: a=-1.5 N=6144: reliable beta in [2.0037, 2.7537] (151/181 points); k_max on it = 1.158704 at beta = 2.3987
+    k = 1 crossing n=1: beta = 2.1261621475, tails 7.0e-09
+bc_a-1.500_N6144_L30_40.jsonl: a=-1.5 N=6144: reliable beta in [2.0037, 2.7537] (151/181 points); k_max on it = 1.158704 at beta = 2.3987
+    k = 1 crossing n=2: beta = 1.9533349801, tails 4.4e-03  (not resolved: tails above 1e-6)
+bc_a-1.500_N6144_L30_40.jsonl: a=-1.5 N=6144: reliable beta in [2.0037, 2.7537] (151/181 points); k_max on it = 1.158704 at beta = 2.3987
+    k = 1 crossing n=3: beta = 1.9168064700, tails 4.9e-02  (not resolved: tails above 1e-6)

@@ -1,0 +1,426 @@
+R3ALL/R_10_10_10.txt|BOUND 13 elements 24442|9506857|0|none
+R3ALL/R_10_10_11.txt|BOUND 13 elements 24470|9509371|0|none
+R3ALL/R_10_10_12.txt|BOUND 13 elements 24481|9509995|0|none
+R3ALL/R_10_10_inf.txt|BOUND 13 elements 24486|9510167|0|none
+R3ALL/R_10_11_11.txt|BOUND 13 elements 24498|9511885|0|none
+R3ALL/R_10_11_12.txt|BOUND 13 elements 24509|9512509|0|none
+R3ALL/R_10_11_inf.txt|BOUND 13 elements 24514|9512681|0|none
+R3ALL/R_10_12_12.txt|BOUND 13 elements 24520|9513133|0|none
+R3ALL/R_10_12_inf.txt|BOUND 13 elements 24525|9513305|0|none
+R3ALL/R_10_inf_inf.txt|BOUND 13 elements 24530|9513477|0|none
+R3ALL/R_11_11_11.txt|BOUND 13 elements 24526|9514399|0|none
+R3ALL/R_11_11_12.txt|BOUND 13 elements 24537|9515023|0|none
+R3ALL/R_11_11_inf.txt|BOUND 13 elements 24542|9515195|0|none
+R3ALL/R_11_12_12.txt|BOUND 13 elements 24548|9515647|0|none
+R3ALL/R_11_12_inf.txt|BOUND 13 elements 24553|9515819|0|none
+R3ALL/R_11_inf_inf.txt|BOUND 13 elements 24558|9515991|0|none
+R3ALL/R_12_12_12.txt|BOUND 13 elements 24559|9516271|0|none
+R3ALL/R_12_12_inf.txt|BOUND 13 elements 24564|9516443|0|none
+R3ALL/R_12_inf_inf.txt|BOUND 13 elements 24569|9516615|0|none
+R3ALL/R_2_10_10.txt|BOUND 18 elements 26901|22016377|1940|l(v)=14 L=7 u=[1,3,1,3,1,3,1] v=[3,1,3,1,3,2,1,3,1,3,1,3,1,3] Z 1 5 10 10 7 5 3 1
+R3ALL/R_2_10_11.txt|BOUND 18 elements 27300|22231457|1901|l(v)=14 L=7 u=[1,3,1,3,1,3,1] v=[3,1,3,1,3,1,3,2,1,3,1,3,1,3] Z 1 5 10 10 7 5 3 1
+R3ALL/R_2_10_12.txt|BOUND 18 elements 27522|22327731|1735|l(v)=14 L=7 u=[1,3,1,3,1,3,1] v=[3,1,3,1,3,2,1,3,1,3,1,3,1,3] Z 1 5 10 10 7 5 3 1
+R3ALL/R_2_10_inf.txt|BOUND 18 elements 27777|22393053|970|l(v)=14 L=7 u=[1,3,1,3,1,3,1] v=[3,1,3,1,3,2,1,3,1,3,1,3,1,3] Z 1 5 10 10 7 5 3 1
+R3ALL/R_2_11_11.txt|BOUND 18 elements 27699|22446537|1862|l(v)=15 L=7 u=[3,2,3,2,3,2,3,2] v=[2,3,2,3,2,3,2,1,3,2,3,2,3,2,3] Z 1 5 10 10 7 5 3 1
+R3ALL/R_2_11_12.txt|BOUND 18 elements 27921|22542811|1696|l(v)=15 L=7 u=[3,1,3,1,3,1,3,1] v=[1,3,1,3,2,1,3,1,3,1,3,1,3,1,3] Z 1 5 10 10 7 5 3 1
+R3ALL/R_2_11_inf.txt|BOUND 18 elements 28176|22608133|931|l(v)=15 L=7 u=[3,1,3,1,3,1,3,1] v=[1,3,1,3,2,1,3,1,3,1,3,1,3,1,3] Z 1 5 10 10 7 5 3 1
+R3ALL/R_2_12_12.txt|BOUND 18 elements 28143|22639085|1530|l(v)=16 L=7 u=[2,3,2,3,2,3,2,3,2] v=[3,2,3,2,3,2,1,3,2,3,2,3,2,3,2,3] Z 1 5 10 10 7 5 3 1
+R3ALL/R_2_12_inf.txt|BOUND 18 elements 28398|22704407|765|l(v)=16 L=7 u=[1,3,1,3,1,3,1,3,1] v=[3,1,3,1,3,2,1,3,1,3,1,3,1,3,1,3] Z 1 5 10 10 7 5 3 1
+R3ALL/R_2_2_10.txt|BOUND 200 elements 40|603|0|none
+R3ALL/R_2_2_11.txt|BOUND 200 elements 44|729|0|none
+R3ALL/R_2_2_12.txt|BOUND 200 elements 48|867|0|none
+R3ALL/R_2_2_2.txt|BOUND 200 elements 8|27|0|none
+R3ALL/R_2_2_3.txt|BOUND 200 elements 12|57|0|none
+R3ALL/R_2_2_4.txt|BOUND 200 elements 16|99|0|none
+R3ALL/R_2_2_5.txt|BOUND 200 elements 20|153|0|none
+R3ALL/R_2_2_6.txt|BOUND 200 elements 24|219|0|none
+R3ALL/R_2_2_7.txt|BOUND 200 elements 28|297|0|none
+R3ALL/R_2_2_8.txt|BOUND 200 elements 32|387|0|none
+R3ALL/R_2_2_9.txt|BOUND 200 elements 36|489|0|none
+R3ALL/R_2_2_inf.txt|BOUND 200 elements 800|||
+R3ALL/R_2_3_10.txt|BOUND 31 elements 38784|140769337|6383|l(v)=14 L=7 u=[2,3,2,3,2,3,2] v=[2,3,2,3,2,3,2,1,3,2,3,2,3,2] Z 1 6 11 10 7 5 3 1
+R3ALL/R_2_3_11.txt|BOUND 30 elements 36787|116610497|10196|l(v)=15 L=7 u=[3,2,3,2,3,2,3,2] v=[2,3,2,3,2,1,3,2,3,2,3,2,3,2,3] Z 1 5 10 10 7 5 3 1
+R3ALL/R_2_3_12.txt|BOUND 29 elements 32130|85746275|16002|l(v)=16 L=7 u=[2,3,2,3,2,3,2,3,2] v=[3,2,3,2,3,2,3,2,3,2,1,3,2,3,2,3] Z 1 5 10 10 7 5 3 1
+R3ALL/R_2_3_3.txt|BOUND 200 elements 24|213|0|none
+R3ALL/R_2_3_4.txt|BOUND 200 elements 48|847|0|none
+R3ALL/R_2_3_5.txt|BOUND 200 elements 120|5491|42|l(v)=13 L=11 u=[1,3] v=[2,1,3,2,1,3,2,1,3,2,1,3,2] Z 1 3 5 9 13 14 14 12 8 5 3 1
+R3ALL/R_2_3_6.txt|BOUND 182 elements 39969|||
+R3ALL/R_2_3_7.txt|BOUND 41 elements 35912|235851401|265|l(v)=11 L=7 u=[3,2,3,2] v=[3,2,3,2,3,2,1,3,2,3,2] Z 1 5 10 10 7 5 3 1
+R3ALL/R_2_3_8.txt|BOUND 35 elements 38919|197279035|4025|l(v)=12 L=7 u=[2,3,2,3,2] v=[3,2,3,2,3,2,1,3,2,3,2,3] Z 1 5 10 10 7 5 3 1
+R3ALL/R_2_3_9.txt|BOUND 32 elements 35648|138000931|4854|l(v)=13 L=7 u=[3,2,3,2,3,2] v=[2,3,2,3,2,3,2,1,3,2,3,2,3] Z 1 5 10 10 7 5 3 1
+R3ALL/R_2_3_inf.txt|BOUND 28 elements 31560|69300775|0|none
+R3ALL/R_2_4_10.txt|BOUND 22 elements 31455|53170465|2568|l(v)=14 L=7 u=[2,3,2,3,2,3,2] v=[3,2,3,2,3,2,1,3,2,3,2,3,2,3] Z 1 5 10 10 7 5 3 1
+R3ALL/R_2_4_11.txt|BOUND 22 elements 33098|55892527|4982|l(v)=15 L=7 u=[3,2,3,2,3,2,3,2] v=[3,2,3,2,3,2,3,2,3,2,1,3,2,3,2] Z 1 5 10 10 7 5 3 1
+R3ALL/R_2_4_12.txt|BOUND 22 elements 34142|57465115|6577|l(v)=16 L=7 u=[2,3,2,3,2,3,2,3,2] v=[3,2,3,2,3,2,1,3,2,3,2,3,2,3,2,3] Z 1 5 10 10 7 5 3 1
+R3ALL/R_2_4_4.txt|BOUND 172 elements 39676|||
+R3ALL/R_2_4_5.txt|BOUND 30 elements 38601|175088653|0|none
+R3ALL/R_2_4_6.txt|BOUND 25 elements 31796|86755355|7|l(v)=10 L=7 u=[2,3,2] v=[2,3,2,3,2,1,3,2,3,2] Z 1 4 9 10 7 5 3 1
+R3ALL/R_2_4_7.txt|BOUND 24 elements 38607|99941149|31|l(v)=11 L=7 u=[3,2,3,2] v=[2,3,2,3,2,1,3,2,3,2,3] Z 1 5 10 10 7 5 3 1
+R3ALL/R_2_4_8.txt|BOUND 23 elements 35775|76654345|232|l(v)=12 L=7 u=[2,3,2,3,2] v=[2,3,2,3,2,1,3,2,3,2,3,2] Z 1 5 10 10 7 5 3 1
+R3ALL/R_2_4_9.txt|BOUND 22 elements 28915|48603673|885|l(v)=13 L=7 u=[3,2,3,2,3,2] v=[2,3,2,3,2,1,3,2,3,2,3,2,3] Z 1 5 10 10 7 5 3 1
+R3ALL/R_2_4_inf.txt|BOUND 22 elements 35834|59278465|0|none
+R3ALL/R_2_5_10.txt|BOUND 20 elements 32351|43148781|1818|l(v)=14 L=7 u=[2,3,2,3,2,3,2] v=[3,2,3,2,3,2,1,3,2,3,2,3,2,3] Z 1 5 10 10 7 5 3 1
+R3ALL/R_2_5_11.txt|BOUND 20 elements 33297|44168691|2720|l(v)=15 L=7 u=[3,2,3,2,3,2,3,2] v=[2,3,2,3,2,3,2,1,3,2,3,2,3,2,3] Z 1 5 10 10 7 5 3 1
+R3ALL/R_2_5_12.txt|BOUND 20 elements 33861|44690031|2755|l(v)=16 L=7 u=[2,3,2,3,2,3,2,3,2] v=[3,2,3,2,3,2,1,3,2,3,2,3,2,3,2,3] Z 1 5 10 10 7 5 3 1
+R3ALL/R_2_5_5.txt|BOUND 23 elements 29043|64537865|0|none
+R3ALL/R_2_5_6.txt|BOUND 22 elements 38795|83483623|7|l(v)=10 L=7 u=[2,3,2] v=[2,3,2,3,2,1,3,2,3,2] Z 1 4 9 10 7 5 3 1
+R3ALL/R_2_5_7.txt|BOUND 21 elements 36025|63111415|31|l(v)=11 L=7 u=[3,2,3,2] v=[2,3,2,3,2,1,3,2,3,2,3] Z 1 5 10 10 7 5 3 1
+R3ALL/R_2_5_8.txt|BOUND 20 elements 28224|37723761|199|l(v)=12 L=7 u=[2,3,2,3,2] v=[2,3,2,3,2,1,3,2,3,2,3,2] Z 1 5 10 10 7 5 3 1
+R3ALL/R_2_5_9.txt|BOUND 20 elements 30781|41222671|782|l(v)=13 L=7 u=[3,2,3,2,3,2] v=[2,3,2,3,2,1,3,2,3,2,3,2,3] Z 1 5 10 10 7 5 3 1
+R3ALL/R_2_5_inf.txt|BOUND 20 elements 34631|45136173|0|none
+R3ALL/R_2_6_10.txt|BOUND 19 elements 30132|32923121|1430|l(v)=10 L=7 u=[1,3,1] v=[1,3,1,3,2,1,3,1,3,1] Z 1 4 9 10 7 5 3 1
+R3ALL/R_2_6_11.txt|BOUND 19 elements 30776|33429293|1723|l(v)=10 L=7 u=[1,3,1] v=[1,3,1,3,2,1,3,1,3,1] Z 1 4 9 10 7 5 3 1
+R3ALL/R_2_6_12.txt|BOUND 19 elements 31147|33670085|1444|l(v)=10 L=7 u=[1,3,1] v=[1,3,1,3,2,1,3,1,3,1] Z 1 4 9 10 7 5 3 1
+R3ALL/R_2_6_6.txt|BOUND 20 elements 29041|41013159|14|l(v)=10 L=7 u=[2,3,2] v=[2,3,2,3,2,1,3,2,3,2] Z 1 4 9 10 7 5 3 1
+R3ALL/R_2_6_7.txt|BOUND 20 elements 36911|54614831|38|l(v)=10 L=7 u=[1,3,1] v=[1,3,1,3,2,1,3,1,3,1] Z 1 4 9 10 7 5 3 1
+R3ALL/R_2_6_8.txt|BOUND 19 elements 27158|29943019|205|l(v)=10 L=7 u=[1,3,1] v=[1,3,1,3,2,1,3,1,3,1] Z 1 4 9 10 7 5 3 1
+R3ALL/R_2_6_9.txt|BOUND 19 elements 29026|31904587|694|l(v)=10 L=7 u=[1,3,1] v=[1,3,1,3,2,1,3,1,3,1] Z 1 4 9 10 7 5 3 1
+R3ALL/R_2_6_inf.txt|BOUND 19 elements 31612|33850801|7|l(v)=10 L=7 u=[1,3,1] v=[1,3,1,3,2,1,3,1,3,1] Z 1 4 9 10 7 5 3 1
+R3ALL/R_2_7_10.txt|BOUND 19 elements 36104|40612321|1462|l(v)=11 L=7 u=[3,1,3,1] v=[1,3,1,3,2,1,3,1,3,1,3] Z 1 5 10 10 7 5 3 1
+R3ALL/R_2_7_11.txt|BOUND 19 elements 36786|41145625|1747|l(v)=11 L=7 u=[3,1,3,1] v=[1,3,1,3,2,1,3,1,3,1,3] Z 1 5 10 10 7 5 3 1
+R3ALL/R_2_7_12.txt|BOUND 19 elements 37175|41395247|1468|l(v)=11 L=7 u=[3,1,3,1] v=[1,3,1,3,2,1,3,1,3,1,3] Z 1 5 10 10 7 5 3 1
+R3ALL/R_2_7_7.txt|BOUND 19 elements 29496|33344379|62|l(v)=11 L=7 u=[3,2,3,2] v=[2,3,2,3,2,1,3,2,3,2,3] Z 1 5 10 10 7 5 3 1
+R3ALL/R_2_7_8.txt|BOUND 19 elements 32888|37374367|243|l(v)=11 L=7 u=[3,1,3,1] v=[1,3,1,3,2,1,3,1,3,1,3] Z 1 5 10 10 7 5 3 1
+R3ALL/R_2_7_9.txt|BOUND 19 elements 34918|39519737|734|l(v)=11 L=7 u=[3,1,3,1] v=[1,3,1,3,2,1,3,1,3,1,3] Z 1 5 10 10 7 5 3 1
+R3ALL/R_2_7_inf.txt|BOUND 19 elements 37651|41581513|31|l(v)=11 L=7 u=[3,1,3,1] v=[3,1,3,1,3,2,1,3,1,3,1] Z 1 5 10 10 7 5 3 1
+R3ALL/R_2_8_10.txt|BOUND 19 elements 39776|44931773|1651|l(v)=12 L=7 u=[1,3,1,3,1] v=[1,3,1,3,2,1,3,1,3,1,3,1] Z 1 5 10 10 7 5 3 1
+R3ALL/R_2_8_11.txt|BOUND 18 elements 25343|20841163|1105|l(v)=12 L=7 u=[1,3,1,3,1] v=[1,3,1,3,2,1,3,1,3,1,3,1] Z 1 5 10 10 7 5 3 1
+R3ALL/R_2_8_12.txt|BOUND 18 elements 25565|20937437|939|l(v)=12 L=7 u=[1,3,1,3,1] v=[3,1,3,1,3,2,1,3,1,3,1,3] Z 1 5 10 10 7 5 3 1
+R3ALL/R_2_8_8.txt|BOUND 19 elements 36442|41590679|436|l(v)=12 L=7 u=[2,3,2,3,2] v=[2,3,2,3,2,3,2,1,3,2,3,2] Z 1 5 10 10 7 5 3 1
+R3ALL/R_2_8_9.txt|BOUND 19 elements 38552|43811545|927|l(v)=12 L=7 u=[1,3,1,3,1] v=[3,1,3,1,3,2,1,3,1,3,1,3] Z 1 5 10 10 7 5 3 1
+R3ALL/R_2_8_inf.txt|BOUND 18 elements 25820|21002759|174|l(v)=12 L=7 u=[1,3,1,3,1] v=[1,3,1,3,2,1,3,1,3,1,3,1] Z 1 5 10 10 7 5 3 1
+R3ALL/R_2_9_10.txt|BOUND 18 elements 26191|21558501|1523|l(v)=13 L=7 u=[3,1,3,1,3,1] v=[1,3,1,3,2,1,3,1,3,1,3,1,3] Z 1 5 10 10 7 5 3 1
+R3ALL/R_2_9_11.txt|BOUND 18 elements 26590|21773581|1484|l(v)=13 L=7 u=[3,1,3,1,3,1] v=[1,3,1,3,2,1,3,1,3,1,3,1,3] Z 1 5 10 10 7 5 3 1
+R3ALL/R_2_9_12.txt|BOUND 18 elements 26812|21869855|1318|l(v)=13 L=7 u=[3,1,3,1,3,1] v=[1,3,1,3,1,3,2,1,3,1,3,1,3] Z 1 5 10 10 7 5 3 1
+R3ALL/R_2_9_9.txt|BOUND 18 elements 25483|21101057|1106|l(v)=13 L=7 u=[3,1,3,1,3,1] v=[1,3,1,3,2,1,3,1,3,1,3,1,3] Z 1 5 10 10 7 5 3 1
+R3ALL/R_2_9_inf.txt|BOUND 18 elements 27067|21935177|553|l(v)=13 L=7 u=[3,1,3,1,3,1] v=[1,3,1,3,1,3,2,1,3,1,3,1,3] Z 1 5 10 10 7 5 3 1
+R3ALL/R_2_inf_inf.txt|BOUND 18 elements 28653|22769729|0|none
+R3ALL/R_3_10_10.txt|BOUND 15 elements 35435|24346893|40|l(v)=15 L=11 u=[2,3,2,3] v=[2,3,2,3,2,1,3,2,3,2,3,2,3,2,3] Z 1 8 19 24 25 27 23 17 12 8 4 1
+R3ALL/R_3_10_11.txt|BOUND 15 elements 35561|24380851|20|l(v)=15 L=11 u=[3,1,3,1] v=[3,1,3,1,3,2,1,3,1,3,1,3,1,3,1] Z 1 8 19 24 25 27 23 17 12 8 4 1
+R3ALL/R_3_10_12.txt|BOUND 15 elements 35619|24391163|20|l(v)=15 L=11 u=[1,3,1,3] v=[1,3,1,3,1,2,3,1,3,1,3,1,3,1,3] Z 1 8 19 24 25 27 23 17 12 8 4 1
+R3ALL/R_3_10_inf.txt|BOUND 15 elements 35661|24394935|20|l(v)=15 L=11 u=[1,3,1,3] v=[1,3,1,3,1,2,3,1,3,1,3,1,3,1,3] Z 1 8 19 24 25 27 23 17 12 8 4 1
+R3ALL/R_3_11_11.txt|BOUND 15 elements 35687|24414809|0|none
+R3ALL/R_3_11_12.txt|BOUND 15 elements 35745|24425121|0|none
+R3ALL/R_3_11_inf.txt|BOUND 15 elements 35787|24428893|0|none
+R3ALL/R_3_12_12.txt|BOUND 15 elements 35803|24435433|0|none
+R3ALL/R_3_12_inf.txt|BOUND 15 elements 35845|24439205|0|none
+R3ALL/R_3_3_10.txt|BOUND 18 elements 34176|41171809|690|l(v)=15 L=11 u=[2,3,2,3] v=[2,3,2,3,2,3,2,3,2,1,3,2,3,2,3] Z 1 8 19 24 25 27 23 17 12 8 4 1
+R3ALL/R_3_3_11.txt|BOUND 18 elements 34748|41722175|564|l(v)=16 L=11 u=[3,2,3,2,3] v=[3,2,3,2,3,2,1,3,2,3,2,3,2,3,2,3] Z 1 9 22 28 29 31 24 17 12 8 4 1
+R3ALL/R_3_3_12.txt|BOUND 18 elements 35064|41974689|352|l(v)=17 L=11 u=[2,3,2,3,2,3] v=[2,3,2,3,2,1,3,2,3,2,3,2,3,2,3,2,3] Z 1 9 20 24 25 27 23 17 12 8 4 1
+R3ALL/R_3_3_3.txt|BOUND 162 elements 39610|||
+R3ALL/R_3_3_4.txt|BOUND 23 elements 34240|82532439|0|none
+R3ALL/R_3_3_5.txt|BOUND 20 elements 34992|63190571|0|none
+R3ALL/R_3_3_6.txt|BOUND 19 elements 35938|56045011|0|none
+R3ALL/R_3_3_7.txt|BOUND 18 elements 28226|33631547|8|l(v)=15 L=8 u=[1,2,3,2,3,2,1] v=[1,2,3,2,3,2,3,1,2,3,2,3,2,3,1] Z 1 11 27 29 24 20 14 6 1
+R3ALL/R_3_3_8.txt|BOUND 18 elements 31343|37822597|158|l(v)=13 L=12 u=[2] v=[2,3,2,3,2,3,1,2,3,2,3,2,3] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_3_3_9.txt|BOUND 18 elements 33152|40043279|504|l(v)=14 L=13 u=[2] v=[2,3,2,3,2,3,2,1,3,2,3,2,3,2] Z 1 5 11 16 21 28 34 31 24 17 12 8 4 1
+R3ALL/R_3_3_inf.txt|BOUND 18 elements 35416|42134335|0|none
+R3ALL/R_3_4_10.txt|BOUND 16 elements 32814|29370145|88|l(v)=15 L=11 u=[2,3,2,3] v=[2,3,2,3,2,1,3,2,3,2,3,2,3,2,3] Z 1 8 19 24 25 27 23 17 12 8 4 1
+R3ALL/R_3_4_11.txt|BOUND 16 elements 33047|29477929|48|l(v)=16 L=11 u=[3,2,3,2,3] v=[3,2,3,2,3,1,2,3,2,3,2,3,2,3,2,3] Z 1 9 20 24 25 27 23 17 12 8 4 1
+R3ALL/R_3_4_12.txt|BOUND 16 elements 33163|29515127|0|none
+R3ALL/R_3_4_4.txt|BOUND 18 elements 30958|42946131|0|none
+R3ALL/R_3_4_5.txt|BOUND 17 elements 34735|42167055|0|none
+R3ALL/R_3_4_6.txt|BOUND 16 elements 26558|23854193|0|none
+R3ALL/R_3_4_7.txt|BOUND 16 elements 29746|26954401|8|l(v)=15 L=8 u=[1,2,3,2,3,2,1] v=[1,2,3,2,3,2,3,1,2,3,2,3,2,3,1] Z 1 11 27 29 24 20 14 6 1
+R3ALL/R_3_4_8.txt|BOUND 16 elements 31459|28429099|60|l(v)=13 L=12 u=[2] v=[2,3,2,3,2,3,1,2,3,2,3,2,3] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_3_4_9.txt|BOUND 16 elements 32354|29091231|80|l(v)=14 L=13 u=[2] v=[3,2,3,2,3,2,1,3,2,3,2,3,2,3] Z 1 5 11 16 21 28 33 31 24 17 12 8 4 1
+R3ALL/R_3_4_inf.txt|BOUND 16 elements 33261|29530535|0|none
+R3ALL/R_3_5_10.txt|BOUND 15 elements 26754|18264063|20|l(v)=15 L=11 u=[2,3,2,3] v=[2,3,2,3,2,3,2,3,2,1,3,2,3,2,3] Z 1 8 19 24 25 27 23 17 12 8 4 1
+R3ALL/R_3_5_11.txt|BOUND 15 elements 26878|18297739|0|none
+R3ALL/R_3_5_12.txt|BOUND 15 elements 26936|18308051|0|none
+R3ALL/R_3_5_5.txt|BOUND 16 elements 32837|31956633|0|none
+R3ALL/R_3_5_6.txt|BOUND 15 elements 22886|15853807|0|none
+R3ALL/R_3_5_7.txt|BOUND 15 elements 24930|17281779|8|l(v)=15 L=8 u=[1,2,3,2,3,2,1] v=[1,2,3,2,3,2,3,1,2,3,2,3,2,3,1] Z 1 11 27 29 24 20 14 6 1
+R3ALL/R_3_5_8.txt|BOUND 15 elements 25975|17908339|10|l(v)=13 L=12 u=[2] v=[2,3,2,3,2,3,1,2,3,2,3,2,3] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_3_5_9.txt|BOUND 15 elements 26497|18166133|32|l(v)=14 L=13 u=[2] v=[3,2,3,2,3,2,3,1,2,3,2,3,2,3] Z 1 5 11 16 21 28 33 31 24 17 12 8 4 1
+R3ALL/R_3_5_inf.txt|BOUND 15 elements 26978|18311823|0|none
+R3ALL/R_3_6_10.txt|BOUND 15 elements 31179|21719461|20|l(v)=15 L=11 u=[2,3,2,3] v=[2,3,2,3,2,3,2,3,2,1,3,2,3,2,3] Z 1 8 19 24 25 27 23 17 12 8 4 1
+R3ALL/R_3_6_11.txt|BOUND 15 elements 31305|21753419|0|none
+R3ALL/R_3_6_12.txt|BOUND 15 elements 31363|21763731|0|none
+R3ALL/R_3_6_6.txt|BOUND 15 elements 27065|19153301|0|none
+R3ALL/R_3_6_7.txt|BOUND 15 elements 29261|20691791|8|l(v)=15 L=8 u=[1,2,3,2,3,2,1] v=[1,2,3,2,3,2,3,1,3,2,3,2,3,2,1] Z 1 11 28 29 24 20 14 6 1
+R3ALL/R_3_6_8.txt|BOUND 15 elements 30368|21352633|10|l(v)=13 L=12 u=[2] v=[2,3,2,3,2,3,1,2,3,2,3,2,3] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_3_6_9.txt|BOUND 15 elements 30914|21619627|32|l(v)=14 L=13 u=[2] v=[3,2,3,2,3,2,1,3,2,3,2,3,2,3] Z 1 5 11 16 21 28 33 31 24 17 12 8 4 1
+R3ALL/R_3_6_inf.txt|BOUND 15 elements 31405|21767503|0|none
+R3ALL/R_3_7_10.txt|BOUND 15 elements 33471|23304839|28|l(v)=15 L=8 u=[2,1,3,1,3,1,2] v=[2,3,1,3,1,3,1,2,1,3,1,3,1,3,2] Z 1 11 26 29 24 20 14 6 1
+R3ALL/R_3_7_11.txt|BOUND 15 elements 33597|23338797|8|l(v)=15 L=8 u=[2,1,3,1,3,1,2] v=[2,1,3,1,3,1,3,2,1,3,1,3,1,3,2] Z 1 11 27 29 24 20 14 6 1
+R3ALL/R_3_7_12.txt|BOUND 15 elements 33655|23349109|8|l(v)=15 L=8 u=[2,1,3,1,3,1,2] v=[2,1,3,1,3,1,3,2,1,3,1,3,1,3,2] Z 1 11 27 29 24 20 14 6 1
+R3ALL/R_3_7_7.txt|BOUND 15 elements 31519|22265413|16|l(v)=15 L=8 u=[2,1,3,1,3,1,2] v=[2,3,1,3,1,3,1,2,1,3,1,3,1,3,2] Z 1 11 26 29 24 20 14 6 1
+R3ALL/R_3_7_8.txt|BOUND 15 elements 32650|22935725|18|l(v)=13 L=12 u=[2] v=[2,3,2,3,2,3,1,2,3,2,3,2,3] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_3_7_9.txt|BOUND 15 elements 33204|23204707|40|l(v)=14 L=13 u=[2] v=[2,3,2,3,2,3,1,2,3,2,3,2,3,2] Z 1 5 11 16 21 28 34 31 24 17 12 8 4 1
+R3ALL/R_3_7_inf.txt|BOUND 15 elements 33697|23352881|8|l(v)=15 L=8 u=[2,1,3,1,3,1,2] v=[2,1,3,1,3,1,3,2,1,3,1,3,1,3,2] Z 1 11 27 29 24 20 14 6 1
+R3ALL/R_3_8_10.txt|BOUND 15 elements 34612|23977473|30|l(v)=13 L=12 u=[1] v=[1,3,1,3,1,3,2,1,3,1,3,1,3] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_3_8_11.txt|BOUND 15 elements 34738|24011431|10|l(v)=13 L=12 u=[1] v=[3,1,3,1,3,1,2,3,1,3,1,3,1] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_3_8_12.txt|BOUND 15 elements 34796|24021743|10|l(v)=13 L=12 u=[1] v=[3,1,3,1,3,1,2,3,1,3,1,3,1] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_3_8_8.txt|BOUND 15 elements 33789|23608053|20|l(v)=13 L=12 u=[2] v=[2,3,2,3,2,3,1,2,3,2,3,2,3] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_3_8_9.txt|BOUND 15 elements 34345|23877341|42|l(v)=13 L=12 u=[1] v=[1,3,1,3,1,3,2,1,3,1,3,1,3] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_3_8_inf.txt|BOUND 15 elements 34838|24025515|10|l(v)=13 L=12 u=[1] v=[3,1,3,1,3,1,2,3,1,3,1,3,1] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_3_9_10.txt|BOUND 15 elements 35168|24246761|52|l(v)=14 L=13 u=[1] v=[3,1,3,1,3,1,3,2,1,3,1,3,1,3] Z 1 5 11 16 21 28 33 31 24 17 12 8 4 1
+R3ALL/R_3_9_11.txt|BOUND 15 elements 35294|24280719|32|l(v)=14 L=13 u=[1] v=[1,3,1,3,1,3,1,2,3,1,3,1,3,1] Z 1 5 11 16 21 28 34 31 24 17 12 8 4 1
+R3ALL/R_3_9_12.txt|BOUND 15 elements 35352|24291031|32|l(v)=14 L=13 u=[1] v=[1,3,1,3,1,3,1,2,3,1,3,1,3,1] Z 1 5 11 16 21 28 34 31 24 17 12 8 4 1
+R3ALL/R_3_9_9.txt|BOUND 15 elements 34901|24146629|64|l(v)=14 L=13 u=[2] v=[3,2,3,2,3,2,1,3,2,3,2,3,2,3] Z 1 5 11 16 21 28 33 31 24 17 12 8 4 1
+R3ALL/R_3_9_inf.txt|BOUND 15 elements 35394|24294803|32|l(v)=14 L=13 u=[1] v=[3,1,3,1,3,1,2,3,1,3,1,3,1,3] Z 1 5 11 16 21 28 33 31 24 17 12 8 4 1
+R3ALL/R_3_inf_inf.txt|BOUND 15 elements 35887|24442977|0|none
+R3ALL/R_4_10_10.txt|BOUND 14 elements 33457|18944475|0|none
+R3ALL/R_4_10_11.txt|BOUND 14 elements 33523|18954981|0|none
+R3ALL/R_4_10_12.txt|BOUND 14 elements 33551|18957767|0|none
+R3ALL/R_4_10_inf.txt|BOUND 14 elements 33567|18958633|0|none
+R3ALL/R_4_11_11.txt|BOUND 14 elements 33589|18965487|0|none
+R3ALL/R_4_11_12.txt|BOUND 14 elements 33617|18968273|0|none
+R3ALL/R_4_11_inf.txt|BOUND 14 elements 33633|18969139|0|none
+R3ALL/R_4_12_12.txt|BOUND 14 elements 33645|18971059|0|none
+R3ALL/R_4_12_inf.txt|BOUND 14 elements 33661|18971925|0|none
+R3ALL/R_4_4_10.txt|BOUND 15 elements 38774|30976089|20|l(v)=15 L=11 u=[3,2,3,2] v=[3,2,3,2,3,1,2,3,2,3,2,3,2,3,2] Z 1 8 19 24 25 27 23 17 12 8 4 1
+R3ALL/R_4_4_11.txt|BOUND 15 elements 38914|31016123|0|none
+R3ALL/R_4_4_12.txt|BOUND 15 elements 38978|31027733|0|none
+R3ALL/R_4_4_4.txt|BOUND 16 elements 34342|36280345|0|none
+R3ALL/R_4_4_5.txt|BOUND 15 elements 28868|23065503|0|none
+R3ALL/R_4_4_6.txt|BOUND 15 elements 33936|27593287|0|none
+R3ALL/R_4_4_7.txt|BOUND 15 elements 36551|29649769|8|l(v)=15 L=8 u=[1,2,3,2,3,2,1] v=[1,2,3,2,3,2,3,1,2,3,2,3,2,3,1] Z 1 13 28 29 24 20 14 6 1
+R3ALL/R_4_4_8.txt|BOUND 15 elements 37846|30513537|10|l(v)=13 L=12 u=[2] v=[2,3,2,3,2,3,1,2,3,2,3,2,3] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_4_4_9.txt|BOUND 15 elements 38474|30853091|32|l(v)=14 L=13 u=[2] v=[3,2,3,2,3,2,1,3,2,3,2,3,2,3] Z 1 5 11 16 21 28 33 31 24 17 12 8 4 1
+R3ALL/R_4_4_inf.txt|BOUND 15 elements 39022|31031731|0|none
+R3ALL/R_4_5_10.txt|BOUND 14 elements 27421|15682309|0|none
+R3ALL/R_4_5_11.txt|BOUND 14 elements 27487|15692815|0|none
+R3ALL/R_4_5_12.txt|BOUND 14 elements 27515|15695601|0|none
+R3ALL/R_4_5_5.txt|BOUND 14 elements 21811|12624471|0|none
+R3ALL/R_4_5_6.txt|BOUND 14 elements 24789|14459961|0|none
+R3ALL/R_4_5_7.txt|BOUND 14 elements 26253|15234861|0|none
+R3ALL/R_4_5_8.txt|BOUND 14 elements 26949|15537403|4|l(v)=13 L=12 u=[2] v=[2,3,2,3,2,3,1,2,3,2,3,2,3] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_4_5_9.txt|BOUND 14 elements 27273|15646561|8|l(v)=14 L=13 u=[2] v=[2,3,2,3,2,3,1,2,3,2,3,2,3,2] Z 1 5 11 16 21 28 34 31 24 17 12 8 4 1
+R3ALL/R_4_5_inf.txt|BOUND 14 elements 27531|15696467|0|none
+R3ALL/R_4_6_10.txt|BOUND 14 elements 30677|17667187|0|none
+R3ALL/R_4_6_11.txt|BOUND 14 elements 30743|17677693|0|none
+R3ALL/R_4_6_12.txt|BOUND 14 elements 30771|17680479|0|none
+R3ALL/R_4_6_6.txt|BOUND 14 elements 27943|16402487|0|none
+R3ALL/R_4_6_7.txt|BOUND 14 elements 29475|17209629|0|none
+R3ALL/R_4_6_8.txt|BOUND 14 elements 30195|17520347|4|l(v)=13 L=12 u=[2] v=[2,3,2,3,2,3,1,2,3,2,3,2,3] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_4_6_9.txt|BOUND 14 elements 30527|17631183|8|l(v)=14 L=13 u=[2] v=[3,2,3,2,3,2,3,1,2,3,2,3,2,3] Z 1 5 11 16 21 28 33 31 24 17 12 8 4 1
+R3ALL/R_4_6_inf.txt|BOUND 14 elements 30787|17681345|0|none
+R3ALL/R_4_7_10.txt|BOUND 14 elements 32243|18484643|0|none
+R3ALL/R_4_7_11.txt|BOUND 14 elements 32309|18495149|0|none
+R3ALL/R_4_7_12.txt|BOUND 14 elements 32337|18497935|0|none
+R3ALL/R_4_7_7.txt|BOUND 14 elements 31031|18025083|0|none
+R3ALL/R_4_7_8.txt|BOUND 14 elements 31759|18337535|4|l(v)=13 L=12 u=[2] v=[2,3,2,3,2,3,1,2,3,2,3,2,3] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_4_7_9.txt|BOUND 14 elements 32093|18448639|8|l(v)=14 L=13 u=[2] v=[3,2,3,2,3,2,1,3,2,3,2,3,2,3] Z 1 5 11 16 21 28 33 31 24 17 12 8 4 1
+R3ALL/R_4_7_inf.txt|BOUND 14 elements 32353|18498801|0|none
+R3ALL/R_4_8_10.txt|BOUND 14 elements 32973|18797367|4|l(v)=13 L=12 u=[1] v=[1,3,1,3,1,3,2,1,3,1,3,1,3] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_4_8_11.txt|BOUND 14 elements 33039|18807873|4|l(v)=13 L=12 u=[1] v=[1,3,1,3,1,3,2,1,3,1,3,1,3] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_4_8_12.txt|BOUND 14 elements 33067|18810659|4|l(v)=13 L=12 u=[1] v=[1,3,1,3,1,3,2,1,3,1,3,1,3] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_4_8_8.txt|BOUND 14 elements 32489|18650259|8|l(v)=13 L=12 u=[2] v=[2,3,2,3,2,3,1,2,3,2,3,2,3] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_4_8_9.txt|BOUND 14 elements 32823|18761363|12|l(v)=13 L=12 u=[1] v=[3,1,3,1,3,1,2,3,1,3,1,3,1] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_4_8_inf.txt|BOUND 14 elements 33083|18811525|4|l(v)=13 L=12 u=[1] v=[3,1,3,1,3,1,2,3,1,3,1,3,1] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_4_9_10.txt|BOUND 14 elements 33307|18908471|8|l(v)=14 L=13 u=[1] v=[3,1,3,1,3,1,2,3,1,3,1,3,1,3] Z 1 5 11 16 21 28 33 31 24 17 12 8 4 1
+R3ALL/R_4_9_11.txt|BOUND 14 elements 33373|18918977|8|l(v)=14 L=13 u=[1] v=[3,1,3,1,3,1,2,3,1,3,1,3,1,3] Z 1 5 11 16 21 28 33 31 24 17 12 8 4 1
+R3ALL/R_4_9_12.txt|BOUND 14 elements 33401|18921763|8|l(v)=14 L=13 u=[1] v=[3,1,3,1,3,1,2,3,1,3,1,3,1,3] Z 1 5 11 16 21 28 33 31 24 17 12 8 4 1
+R3ALL/R_4_9_9.txt|BOUND 14 elements 33157|18872467|16|l(v)=14 L=13 u=[2] v=[3,2,3,2,3,2,1,3,2,3,2,3,2,3] Z 1 5 11 16 21 28 33 31 24 17 12 8 4 1
+R3ALL/R_4_9_inf.txt|BOUND 14 elements 33417|18922629|8|l(v)=14 L=13 u=[1] v=[3,1,3,1,3,1,2,3,1,3,1,3,1,3] Z 1 5 11 16 21 28 33 31 24 17 12 8 4 1
+R3ALL/R_4_inf_inf.txt|BOUND 14 elements 33677|18972791|0|none
+R3ALL/R_5_10_10.txt|BOUND 13 elements 21188|8342203|0|none
+R3ALL/R_5_10_11.txt|BOUND 13 elements 21216|8344717|0|none
+R3ALL/R_5_10_12.txt|BOUND 13 elements 21227|8345341|0|none
+R3ALL/R_5_10_inf.txt|BOUND 13 elements 21232|8345513|0|none
+R3ALL/R_5_11_11.txt|BOUND 13 elements 21244|8347231|0|none
+R3ALL/R_5_11_12.txt|BOUND 13 elements 21255|8347855|0|none
+R3ALL/R_5_11_inf.txt|BOUND 13 elements 21260|8348027|0|none
+R3ALL/R_5_12_12.txt|BOUND 13 elements 21266|8348479|0|none
+R3ALL/R_5_12_inf.txt|BOUND 13 elements 21271|8348651|0|none
+R3ALL/R_5_5_10.txt|BOUND 14 elements 34830|20854785|0|none
+R3ALL/R_5_5_11.txt|BOUND 14 elements 34898|20865527|0|none
+R3ALL/R_5_5_12.txt|BOUND 14 elements 34926|20868313|0|none
+R3ALL/R_5_5_5.txt|BOUND 14 elements 28486|17317147|0|none
+R3ALL/R_5_5_6.txt|BOUND 14 elements 31917|19483545|0|none
+R3ALL/R_5_5_7.txt|BOUND 14 elements 33562|20366647|0|none
+R3ALL/R_5_5_8.txt|BOUND 14 elements 34326|20700557|4|l(v)=13 L=12 u=[2] v=[2,3,2,3,2,3,1,2,3,2,3,2,3] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_5_5_9.txt|BOUND 14 elements 34674|20817471|8|l(v)=14 L=13 u=[2] v=[3,2,3,2,3,2,1,3,2,3,2,3,2,3] Z 1 5 11 16 21 28 33 31 24 17 12 8 4 1
+R3ALL/R_5_5_inf.txt|BOUND 14 elements 34942|20869179|0|none
+R3ALL/R_5_6_10.txt|BOUND 14 elements 38545|23174691|0|none
+R3ALL/R_5_6_11.txt|BOUND 14 elements 38613|23185433|0|none
+R3ALL/R_5_6_12.txt|BOUND 14 elements 38641|23188219|0|none
+R3ALL/R_5_6_6.txt|BOUND 14 elements 35530|21760879|0|none
+R3ALL/R_5_6_7.txt|BOUND 14 elements 37243|22676455|0|none
+R3ALL/R_5_6_8.txt|BOUND 14 elements 38031|23018529|4|l(v)=13 L=12 u=[2] v=[3,2,3,2,3,2,1,3,2,3,2,3,2] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_5_6_9.txt|BOUND 14 elements 38387|23137121|8|l(v)=14 L=13 u=[2] v=[3,2,3,2,3,2,1,3,2,3,2,3,2,3] Z 1 5 11 16 21 28 33 31 24 17 12 8 4 1
+R3ALL/R_5_6_inf.txt|BOUND 14 elements 38657|23189085|0|none
+R3ALL/R_5_7_10.txt|BOUND 13 elements 20604|8203349|0|none
+R3ALL/R_5_7_11.txt|BOUND 13 elements 20632|8205863|0|none
+R3ALL/R_5_7_12.txt|BOUND 13 elements 20643|8206487|0|none
+R3ALL/R_5_7_7.txt|BOUND 14 elements 38980|23600331|0|none
+R3ALL/R_5_7_8.txt|BOUND 14 elements 39776|23944139|4|l(v)=13 L=12 u=[2] v=[2,3,2,3,2,3,1,2,3,2,3,2,3] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_5_7_9.txt|BOUND 13 elements 20536|8193923|0|none
+R3ALL/R_5_7_inf.txt|BOUND 13 elements 20648|8206659|0|none
+R3ALL/R_5_8_10.txt|BOUND 13 elements 20962|8300897|4|l(v)=13 L=12 u=[1] v=[1,3,1,3,1,3,2,1,3,1,3,1,3] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_5_8_11.txt|BOUND 13 elements 20990|8303411|4|l(v)=13 L=12 u=[1] v=[1,3,1,3,1,3,2,1,3,1,3,1,3] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_5_8_12.txt|BOUND 13 elements 21001|8304035|4|l(v)=13 L=12 u=[1] v=[1,3,1,3,1,3,2,1,3,1,3,1,3] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_5_8_8.txt|BOUND 13 elements 20736|8259591|8|l(v)=13 L=12 u=[2] v=[2,3,2,3,2,3,1,2,3,2,3,2,3] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_5_8_9.txt|BOUND 13 elements 20894|8291471|4|l(v)=13 L=12 u=[1] v=[1,3,1,3,1,3,2,1,3,1,3,1,3] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_5_8_inf.txt|BOUND 13 elements 21006|8304207|4|l(v)=13 L=12 u=[1] v=[3,1,3,1,3,1,2,3,1,3,1,3,1] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_5_9_10.txt|BOUND 13 elements 21120|8332777|0|none
+R3ALL/R_5_9_11.txt|BOUND 13 elements 21148|8335291|0|none
+R3ALL/R_5_9_12.txt|BOUND 13 elements 21159|8335915|0|none
+R3ALL/R_5_9_9.txt|BOUND 13 elements 21052|8323351|0|none
+R3ALL/R_5_9_inf.txt|BOUND 13 elements 21164|8336087|0|none
+R3ALL/R_5_inf_inf.txt|BOUND 13 elements 21276|8348823|0|none
+R3ALL/R_6_10_10.txt|BOUND 13 elements 23015|9083997|0|none
+R3ALL/R_6_10_11.txt|BOUND 13 elements 23043|9086511|0|none
+R3ALL/R_6_10_12.txt|BOUND 13 elements 23054|9087135|0|none
+R3ALL/R_6_10_inf.txt|BOUND 13 elements 23059|9087307|0|none
+R3ALL/R_6_11_11.txt|BOUND 13 elements 23071|9089025|0|none
+R3ALL/R_6_11_12.txt|BOUND 13 elements 23082|9089649|0|none
+R3ALL/R_6_11_inf.txt|BOUND 13 elements 23087|9089821|0|none
+R3ALL/R_6_12_12.txt|BOUND 13 elements 23093|9090273|0|none
+R3ALL/R_6_12_inf.txt|BOUND 13 elements 23098|9090445|0|none
+R3ALL/R_6_6_10.txt|BOUND 13 elements 21600|8663109|0|none
+R3ALL/R_6_6_11.txt|BOUND 13 elements 21628|8665623|0|none
+R3ALL/R_6_6_12.txt|BOUND 13 elements 21639|8666247|0|none
+R3ALL/R_6_6_6.txt|BOUND 14 elements 39325|24149485|0|none
+R3ALL/R_6_6_7.txt|BOUND 13 elements 21008|8522795|0|none
+R3ALL/R_6_6_8.txt|BOUND 13 elements 21372|8621573|4|l(v)=13 L=12 u=[2] v=[2,3,2,3,2,3,1,2,3,2,3,2,3] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_6_6_9.txt|BOUND 13 elements 21532|8653683|0|none
+R3ALL/R_6_6_inf.txt|BOUND 13 elements 21644|8666419|0|none
+R3ALL/R_6_7_10.txt|BOUND 13 elements 22421|8943445|0|none
+R3ALL/R_6_7_11.txt|BOUND 13 elements 22449|8945959|0|none
+R3ALL/R_6_7_12.txt|BOUND 13 elements 22460|8946583|0|none
+R3ALL/R_6_7_7.txt|BOUND 13 elements 21827|8802893|0|none
+R3ALL/R_6_7_8.txt|BOUND 13 elements 22193|8901909|4|l(v)=13 L=12 u=[2] v=[3,2,3,2,3,2,1,3,2,3,2,3,2] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_6_7_9.txt|BOUND 13 elements 22353|8934019|0|none
+R3ALL/R_6_7_inf.txt|BOUND 13 elements 22465|8946755|0|none
+R3ALL/R_6_8_10.txt|BOUND 13 elements 22787|9042461|4|l(v)=13 L=12 u=[1] v=[1,3,1,3,1,3,2,1,3,1,3,1,3] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_6_8_11.txt|BOUND 13 elements 22815|9044975|4|l(v)=13 L=12 u=[1] v=[3,1,3,1,3,1,2,3,1,3,1,3,1] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_6_8_12.txt|BOUND 13 elements 22826|9045599|4|l(v)=13 L=12 u=[1] v=[1,3,1,3,1,3,2,1,3,1,3,1,3] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_6_8_8.txt|BOUND 13 elements 22559|9000925|8|l(v)=13 L=12 u=[2] v=[2,3,2,3,2,3,1,2,3,2,3,2,3] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_6_8_9.txt|BOUND 13 elements 22719|9033035|4|l(v)=13 L=12 u=[1] v=[3,1,3,1,3,1,2,3,1,3,1,3,1] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_6_8_inf.txt|BOUND 13 elements 22831|9045771|4|l(v)=13 L=12 u=[1] v=[1,3,1,3,1,3,2,1,3,1,3,1,3] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_6_9_10.txt|BOUND 13 elements 22947|9074571|0|none
+R3ALL/R_6_9_11.txt|BOUND 13 elements 22975|9077085|0|none
+R3ALL/R_6_9_12.txt|BOUND 13 elements 22986|9077709|0|none
+R3ALL/R_6_9_9.txt|BOUND 13 elements 22879|9065145|0|none
+R3ALL/R_6_9_inf.txt|BOUND 13 elements 22991|9077881|0|none
+R3ALL/R_6_inf_inf.txt|BOUND 13 elements 23103|9090617|0|none
+R3ALL/R_7_10_10.txt|BOUND 13 elements 23846|9366067|0|none
+R3ALL/R_7_10_11.txt|BOUND 13 elements 23874|9368581|0|none
+R3ALL/R_7_10_12.txt|BOUND 13 elements 23885|9369205|0|none
+R3ALL/R_7_10_inf.txt|BOUND 13 elements 23890|9369377|0|none
+R3ALL/R_7_11_11.txt|BOUND 13 elements 23902|9371095|0|none
+R3ALL/R_7_11_12.txt|BOUND 13 elements 23913|9371719|0|none
+R3ALL/R_7_11_inf.txt|BOUND 13 elements 23918|9371891|0|none
+R3ALL/R_7_12_12.txt|BOUND 13 elements 23924|9372343|0|none
+R3ALL/R_7_12_inf.txt|BOUND 13 elements 23929|9372515|0|none
+R3ALL/R_7_7_10.txt|BOUND 13 elements 23250|9225277|0|none
+R3ALL/R_7_7_11.txt|BOUND 13 elements 23278|9227791|0|none
+R3ALL/R_7_7_12.txt|BOUND 13 elements 23289|9228415|0|none
+R3ALL/R_7_7_7.txt|BOUND 13 elements 22654|9084487|0|none
+R3ALL/R_7_7_8.txt|BOUND 13 elements 23022|9183741|4|l(v)=13 L=12 u=[2] v=[2,3,2,3,2,3,1,2,3,2,3,2,3] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_7_7_9.txt|BOUND 13 elements 23182|9215851|0|none
+R3ALL/R_7_7_inf.txt|BOUND 13 elements 23294|9228587|0|none
+R3ALL/R_7_8_10.txt|BOUND 13 elements 23618|9324531|4|l(v)=13 L=12 u=[1] v=[1,3,1,3,1,3,2,1,3,1,3,1,3] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_7_8_11.txt|BOUND 13 elements 23646|9327045|4|l(v)=13 L=12 u=[1] v=[1,3,1,3,1,3,2,1,3,1,3,1,3] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_7_8_12.txt|BOUND 13 elements 23657|9327669|4|l(v)=13 L=12 u=[1] v=[1,3,1,3,1,3,2,1,3,1,3,1,3] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_7_8_8.txt|BOUND 13 elements 23390|9282995|8|l(v)=13 L=12 u=[1] v=[3,1,3,1,3,1,2,3,1,3,1,3,1] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_7_8_9.txt|BOUND 13 elements 23550|9315105|4|l(v)=13 L=12 u=[1] v=[1,3,1,3,1,3,2,1,3,1,3,1,3] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_7_8_inf.txt|BOUND 13 elements 23662|9327841|4|l(v)=13 L=12 u=[1] v=[1,3,1,3,1,3,2,1,3,1,3,1,3] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_7_9_10.txt|BOUND 13 elements 23778|9356641|0|none
+R3ALL/R_7_9_11.txt|BOUND 13 elements 23806|9359155|0|none
+R3ALL/R_7_9_12.txt|BOUND 13 elements 23817|9359779|0|none
+R3ALL/R_7_9_9.txt|BOUND 13 elements 23710|9347215|0|none
+R3ALL/R_7_9_inf.txt|BOUND 13 elements 23822|9359951|0|none
+R3ALL/R_7_inf_inf.txt|BOUND 13 elements 23934|9372687|0|none
+R3ALL/R_8_10_10.txt|BOUND 13 elements 24214|9465321|4|l(v)=13 L=12 u=[1] v=[1,2,1,2,1,2,3,1,2,1,2,1,2] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_8_10_11.txt|BOUND 13 elements 24242|9467835|4|l(v)=13 L=12 u=[1] v=[1,2,1,2,1,2,3,1,2,1,2,1,2] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_8_10_12.txt|BOUND 13 elements 24253|9468459|4|l(v)=13 L=12 u=[1] v=[1,2,1,2,1,2,3,1,2,1,2,1,2] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_8_10_inf.txt|BOUND 13 elements 24258|9468631|4|l(v)=13 L=12 u=[1] v=[1,2,1,2,1,2,3,1,2,1,2,1,2] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_8_11_11.txt|BOUND 13 elements 24270|9470349|4|l(v)=13 L=12 u=[1] v=[1,2,1,2,1,2,3,1,2,1,2,1,2] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_8_11_12.txt|BOUND 13 elements 24281|9470973|4|l(v)=13 L=12 u=[1] v=[1,2,1,2,1,2,3,1,2,1,2,1,2] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_8_11_inf.txt|BOUND 13 elements 24286|9471145|4|l(v)=13 L=12 u=[1] v=[1,2,1,2,1,2,3,1,2,1,2,1,2] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_8_12_12.txt|BOUND 13 elements 24292|9471597|4|l(v)=13 L=12 u=[1] v=[1,2,1,2,1,2,3,1,2,1,2,1,2] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_8_12_inf.txt|BOUND 13 elements 24297|9471769|4|l(v)=13 L=12 u=[1] v=[1,2,1,2,1,2,3,1,2,1,2,1,2] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_8_8_10.txt|BOUND 13 elements 23986|9423785|8|l(v)=13 L=12 u=[1] v=[1,3,1,3,1,3,2,1,3,1,3,1,3] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_8_8_11.txt|BOUND 13 elements 24014|9426299|8|l(v)=13 L=12 u=[1] v=[2,1,2,1,2,1,3,2,1,2,1,2,1] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_8_8_12.txt|BOUND 13 elements 24025|9426923|8|l(v)=13 L=12 u=[1] v=[1,3,1,3,1,3,2,1,3,1,3,1,3] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_8_8_8.txt|BOUND 13 elements 23758|9382249|12|l(v)=13 L=12 u=[2] v=[2,3,2,3,2,3,1,2,3,2,3,2,3] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_8_8_9.txt|BOUND 13 elements 23918|9414359|8|l(v)=13 L=12 u=[1] v=[1,3,1,3,1,3,2,1,3,1,3,1,3] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_8_8_inf.txt|BOUND 13 elements 24030|9427095|8|l(v)=13 L=12 u=[1] v=[1,3,1,3,1,3,2,1,3,1,3,1,3] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_8_9_10.txt|BOUND 13 elements 24146|9455895|4|l(v)=13 L=12 u=[1] v=[1,2,1,2,1,2,3,1,2,1,2,1,2] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_8_9_11.txt|BOUND 13 elements 24174|9458409|4|l(v)=13 L=12 u=[1] v=[1,2,1,2,1,2,3,1,2,1,2,1,2] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_8_9_12.txt|BOUND 13 elements 24185|9459033|4|l(v)=13 L=12 u=[1] v=[1,2,1,2,1,2,3,1,2,1,2,1,2] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_8_9_9.txt|BOUND 13 elements 24078|9445334|5|l(v)=13 L=12 u=[1] v=[1,2,1,2,1,2,3,1,2,1,2,1,2] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_8_9_inf.txt|BOUND 13 elements 24190|9459205|4|l(v)=13 L=12 u=[1] v=[1,2,1,2,1,2,3,1,2,1,2,1,2] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_8_inf_inf.txt|BOUND 13 elements 24302|9471941|4|l(v)=13 L=12 u=[1] v=[1,2,1,2,1,2,3,1,2,1,2,1,2] Z 1 5 11 16 21 28 30 24 17 12 8 4 1
+R3ALL/R_9_10_10.txt|BOUND 13 elements 24374|9497431|0|none
+R3ALL/R_9_10_11.txt|BOUND 13 elements 24402|9499945|0|none
+R3ALL/R_9_10_12.txt|BOUND 13 elements 24413|9500569|0|none
+R3ALL/R_9_10_inf.txt|BOUND 13 elements 24418|9500741|0|none
+R3ALL/R_9_11_11.txt|BOUND 13 elements 24430|9502459|0|none
+R3ALL/R_9_11_12.txt|BOUND 13 elements 24441|9503083|0|none
+R3ALL/R_9_11_inf.txt|BOUND 13 elements 24446|9498196|75|l(v)=12 L=3 u=[1,3,1,2,3,1,2,3,1] v=[1,3,1,2,3,1,2,3,1,2,3,2] Z 1 2 1 1
+R3ALL/R_9_12_12.txt|BOUND 13 elements 24452|9503707|0|none
+R3ALL/R_9_12_inf.txt|BOUND 13 elements 24457|9503879|0|none
+R3ALL/R_9_9_10.txt|BOUND 13 elements 24306|9488005|0|none
+R3ALL/R_9_9_11.txt|BOUND 13 elements 24334|9490519|0|none
+R3ALL/R_9_9_12.txt|BOUND 13 elements 24345|9491143|0|none
+R3ALL/R_9_9_9.txt|BOUND 13 elements 24238|9478579|0|none
+R3ALL/R_9_9_inf.txt|BOUND 13 elements 24350|9491315|0|none
+R3ALL/R_9_inf_inf.txt|BOUND 13 elements 24462|9504051|0|none
+R3ALL/R_inf_inf_inf.txt|BOUND 13 elements 24574|9516787|0|none
+R3B/T2_3_12.txt|BOUND 32 elements 70992|350293891|30411|
+R3B/T2_3_20.txt|BOUND 31 elements 72227|299754661|95189|
+R3B/T2_4_10.txt|BOUND 24 elements 66003|191756205|4062|
+R3B/T2_4_7.txt|BOUND 26 elements 75826|328631625|31|
+R3B/T2_4_8.txt|BOUND 25 elements 72661|264555575|346|
+R3B/T2_4_inf.txt|BOUND 24 elements 76977|219526119|0|
+R3B/T2_5_10.txt|BOUND 22 elements 75058|180889867|3219|
+R3B/T2_5_6.txt|BOUND 23 elements 56569|161231335|7|
+R3B/T2_5_7.txt|BOUND 23 elements 79841|249573603|31|
+R3B/T2_6_7.txt|BOUND 21 elements 56563|113175839|38|
+R3B/T2_6_inf.txt|BOUND 21 elements 77944|153677387|7|
+R3B/T2_7_7.txt|BOUND 21 elements 71429|149182243|62|
+R3B/T2_8_8.txt|BOUND 20 elements 57669|89798903|570|
+R3B/T2_inf_inf.txt|BOUND 20 elements 75021|111021667|0|
+R3B/T3_3_10.txt|BOUND 19 elements 55044|91959097|1390|
+R3B/T3_3_7.txt|BOUND 20 elements 70690|160228027|8|
+R3B/T3_6_6.txt|BOUND 16 elements 48225|49718353|0|
+R3B/T4_6_6.txt|BOUND 15 elements 52627|46036195|0|
+R3B/T6_6_6.txt|BOUND 15 elements 76564|70666063|0|
+D2/T245.txt|BOUND 33 elements 81117|677667849|0|
+D2/T255.txt|BOUND 26 elements 79945|388603083|0|
+D2/T25i.txt|BOUND 22 elements 81518|191936077|0|
+D2/T335.txt|BOUND 22 elements 79396|260015031|0|
+D2/T336.txt|BOUND 21 elements 87031|254393179|0|
+D2/T345.txt|BOUND 19 elements 95433|232511123|0|
+D2/T346.txt|BOUND 18 elements 76183|139739371|0|
+D2/T355.txt|BOUND 18 elements 97396|196610483|0|
+D2/T356.txt|BOUND 17 elements 70350|102392861|0|
+D2/T445.txt|BOUND 17 elements 91649|157083221|0|
+D2/T446.txt|BOUND 16 elements 61422|73495359|0|
+D2/T555.txt|BOUND 15 elements 53650|48706171|0|
+RUNNING R_2_2_inf.txt
+group R_2_2_inf matrix 1,2,2/2,1,0/2,0,1 BOUND 200 elements 800
+Bruhat pairs 239603
+triples u<=y<=v: 4.2509e+07
+KL and R~ done; distinct polys 400
+negative KL coefficients: 0
+KL/R identity check: 1204 bad of 3000
+RUNNING R_2_3_6.txt
+element cap reached: truncated to length <= 182
+group R_2_3_6 matrix 1,2,3/2,1,6/3,6,1 BOUND 182 elements 39969
+Bruhat pairs 705133431
+triples u<=y<=v: 7.3467e+12
+KL and R~ done; distinct polys 41904267
+negative KL coefficients: 0
+KL/R identity check: 1085 bad of 3000
+RUNNING R_2_4_4.txt
+element cap reached: truncated to length <= 172
+group R_2_4_4 matrix 1,2,4/2,1,4/4,4,1 BOUND 172 elements 39676
+Bruhat pairs 621297529
+triples u<=y<=v: 5.2513e+12
+KL and R~ done; distinct polys 3144474
+negative KL coefficients: 0
+KL/R identity check: 1101 bad of 3000
+RUNNING R_3_3_3.txt
+element cap reached: truncated to length <= 162
+group R_3_3_3 matrix 1,3,3/3,1,3/3,3,1 BOUND 162 elements 39610
+Bruhat pairs 516639871
+triples u<=y<=v: 3.2394e+12
+KL and R~ done; distinct polys 32916
+negative KL coefficients: 0
+KL/R identity check: 1200 bad of 3000

@@ -1,0 +1,25 @@
+=== 1. klz.c, all intervals (Z = IC open-piece polynomial) ===
+$ klz A4 1 1 1
+KL/R identity check: 0 bad of 3000
+RESULT type A4 frac 1 intervals tested 3781 (nonpalindromic Z: 394)
+  test Z(IC open)             failures 0  min ratio 1.210000 at u=[] v=[1,2,3,4,1,2,3,1,2,1]
+$ klz A5 1 1 1
+KL/R identity check: 0 bad of 3000
+RESULT type A5 frac 1 intervals tested 98407 (nonpalindromic Z: 22152)
+  test Z(IC open)             failures 0  min ratio 1.122222 at u=[] v=[1,2,3,4,5,1,2,3,4,1,2,3,1,2,1]
+$ klz B4 1 1 1
+KL/R identity check: 0 bad of 3000
+RESULT type B4 frac 1 intervals tested 40249 (nonpalindromic Z: 13476)
+  test Z(IC open)             failures 0  min ratio 1.000000 at u=[2,3,4,1,2,3,4,2,3,1,2,1] v=[4,3,4,2,3,4,1,2,3,4,1,2,3,1,2,1]
+$ klz D4 1 1 1
+KL/R identity check: 0 bad of 3000
+RESULT type D4 frac 1 intervals tested 9817 (nonpalindromic Z: 1842)
+  test Z(IC open)             failures 0  min ratio 1.136232 at u=[] v=[4,2,3,1,2,4,1,2,3,1,2,1]
+$ klz F4 1 1 1
+KL/R identity check: 0 bad of 3000
+RESULT type F4 frac 1 intervals tested 396809 (nonpalindromic Z: 231036)
+  test Z(IC open)             failures 0  min ratio 1.000000 at u=[4,3,2,3,1,2,3,4,3,2,3,1,2,3,4,1,2,3,2,1] v=[4,3,2,3,1,2,3,4,3,2,3,1,2,3,4,3,2,3,1,2,3,1,2,1]
+
+=== 2. gzint.c against klz.c, every interval of S5 and S6 ===
+S5: gzint 3781 intervals, klz 3781 intervals, lines that differ: 0
+S6: gzint 98407 intervals, klz 98407 intervals, lines that differ: 0

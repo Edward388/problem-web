@@ -1,0 +1,110 @@
+=== (a) H3 = W(2,3,5) counterexample (matrix: m12=2, m13=3, m23=5) ===
+$ klzg H3all 1,2,3/2,1,5/3,5,1 200
+(2,3,5): length bound 200, elements built 120, intervals tested 5491, Z failures 42
+  KL/R identity check: 0 bad of 3000  (OK)
+  minimal failure: l(v) = 13, l(u,v) = 11
+    u = [1,3]
+    v = [2,1,3,2,1,3,2,1,3,2,1,3,2]
+    Z = 1,3,5,9,13,14,14,12,8,5,3,1
+    first non-log-concave index i = 2: 5^2 = 25 < 3*9 = 27
+  agrees with R1 (predicted failure found, at the predicted length 13)
+
+$ klzg H3_l13 1,2,3/2,1,5/3,5,1 13
+(2,3,5): length bound 13, elements built 116, intervals tested 5031, Z failures 2
+  KL/R identity check: 0 bad of 3000  (OK)
+  minimal failure: l(v) = 13, l(u,v) = 11
+    u = [1,3]
+    v = [2,1,3,2,1,3,2,1,3,2,1,3,2]
+    Z = 1,3,5,9,13,14,14,12,8,5,3,1
+    first non-log-concave index i = 2: 5^2 = 25 < 3*9 = 27
+  agrees with R1 (predicted failure found, at the predicted length 13)
+
+=== (b) KL/R identity check, per run (copied from the klzg output above and below) ===
+build/run_H3all.txt:KL/R identity check: 0 bad of 3000
+build/run_H3_l13.txt:KL/R identity check: 0 bad of 3000
+
+=== (c) rule check: triangles on both sides of the rule (small length bounds) ===
+$ klzg T237 1,2,3/2,1,7/3,7,1 12
+(2,3,7): length bound 12, elements built 246, intervals tested 16173, Z failures 29
+  KL/R identity check: 0 bad of 3000  (OK)
+  minimal failure: l(v) = 11, l(u,v) = 7
+    u = [3,2,3,2]
+    v = [2,3,2,3,2,1,3,2,3,2,3]
+    Z = 1,5,10,10,7,5,3,1
+    first non-log-concave index i = 4: 7^2 = 49 < 10*5 = 50
+  agrees with R1 (predicted failure found, at the predicted length 11)
+
+$ klzg T245 1,2,4/2,1,5/4,5,1 16
+(2,4,5): length bound 16, elements built 1171, intervals tested 279899, Z failures 0
+  KL/R identity check: 0 bad of 3000  (OK)
+  no failure up to l(v) <= 16
+  agrees with R1 (predicted log-concave; checked only up to the bound)
+
+$ klzg T337 1,3,3/3,1,7/3,7,1 15
+(3,3,7): length bound 15, elements built 7117, intervals tested 3208905, Z failures 8
+  KL/R identity check: 0 bad of 3000  (OK)
+  minimal failure: l(v) = 15, l(u,v) = 8
+    u = [1,2,3,2,3,2,1]
+    v = [1,2,3,2,3,2,3,1,2,3,2,3,2,3,1]
+    Z = 1,11,27,29,24,20,14,6,1
+    first non-log-concave index i = 4: 24^2 = 576 < 29*20 = 580
+  agrees with R1 (predicted failure found, at the predicted length 15)
+
+$ klzg T366 1,3,6/3,1,6/6,6,1 13
+(3,6,6): length bound 13, elements built 8522, intervals tested 2831107, Z failures 0
+  KL/R identity check: 0 bad of 3000  (OK)
+  no failure up to l(v) <= 13
+  agrees with R1 (predicted log-concave; checked only up to the bound)
+
+$ klzg T236_affineG2 1,2,3/2,1,6/3,6,1 11
+(2,3,6): length bound 11, elements built 160, intervals tested 7749, Z failures 7
+  KL/R identity check: 0 bad of 3000  (OK)
+  minimal failure: l(v) = 10, l(u,v) = 7
+    u = [2,3,2]
+    v = [2,3,2,3,2,1,3,2,3,2]
+    Z = 1,4,9,10,7,5,3,1
+    first non-log-concave index i = 4: 7^2 = 49 < 10*5 = 50
+  agrees with R1 (predicted failure found, at the predicted length 10)
+
+$ klzg T255 1,2,5/2,1,5/5,5,1 16
+(2,5,5): length bound 16, elements built 2720, intervals tested 945149, Z failures 0
+  KL/R identity check: 0 bad of 3000  (OK)
+  no failure up to l(v) <= 16
+  agrees with R1 (predicted log-concave; checked only up to the bound)
+
+--- corrected first-failure length, no label 2 and m >= 13: (3,3,13) fails at l(v) = m+4 = 17 (lower ideal [e,v] only) ---
+$ IDEAL=2,3,2,3,2,3,1,2,3,2,3,2,3,2,3,2,3 klzg T3313 1,3,3/3,1,13/3,13,1 60
+(3,3,13): length bound 17, elements built 266, intervals tested 18619, Z failures 2
+  KL/R identity check: 0 bad of 3000  (OK)
+  minimal failure: l(v) = 17, l(u,v) = 12
+    u = [2,3,2,3,2]
+    v = [2,3,2,3,2,3,1,2,3,2,3,2,3,2,3,2,3]
+    Z = 1,9,22,29,32,36,35,28,20,13,8,4,1
+    first non-log-concave index i = 4: 32^2 = 1024 < 29*36 = 1044
+  agrees with R1 (predicted failure found, at the predicted length 17)
+
+=== (d) exact checker (integers only; independent of klzg.c) ===
+F1(m=7) in W(2,3,7)
+  u = s,t,s,t  length 4
+  v = s,t,s,t,s,r,t,s,t,s,t  length 11  |[e,v]| = 74
+  Z_{u,v} = [1, 5, 10, 10, 7, 5, 3, 1]
+  Z equals rank-generating function of [u,v]: True
+  log-concave: False ; first failure at index 4: 7^2 = 49 < 10*5 = 50
+  P_{e,v} = [1, 0, 0, 0, 1]
+  time 0.0s
+F1(m=6) in W(2,3,6)
+  u = s,t,s  length 3
+  v = s,t,s,t,s,r,t,s,t,s  length 10  |[e,v]| = 62
+  Z_{u,v} = [1, 4, 9, 10, 7, 5, 3, 1]
+  Z equals rank-generating function of [u,v]: True
+  log-concave: False ; first failure at index 4: 7^2 = 49 < 10*5 = 50
+  P_{e,v} = [1, 0, 0, 0, 1]
+  time 0.0s
+H3 = W(2,3,5)
+  u = 1,3  length 2
+  v = 2,1,3,2,1,3,2,1,3,2,1,3,2  length 13  |[e,v]| = 100
+  Z_{u,v} = [1, 3, 5, 9, 13, 14, 14, 12, 8, 5, 3, 1]
+  Z equals rank-generating function of [u,v]: False
+  log-concave: False ; first failure at index 2: 5^2 = 25 < 3*9 = 27
+  P_{e,v} = [1, 0, 0, 1]
+  time 0.0s

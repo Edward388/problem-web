@@ -1,0 +1,85 @@
+# Output of: python3 src/summarize.py <files>  (run on the raw files in raw_continuation.tar.gz and raw_attack_bc_spec.tar.gz)
+# Reliability rule: a point counts only if both far-field tails are below 1e-6 and the residual below 1e-10;
+# a value counts as evidence only if two resolutions agree (compare the N = 4096 / 6144 / 8192 lines).
+
+## betacont.py (job a6_pdeb): beta-continuation, N = 6144 / 8192
+bc_a-0.500_N6144_L30_40.jsonl: a=-0.5 N=6144: reliable beta in [1.0777, 1.5927] (104/122 points); k_max on it = 1.284229 at beta = 1.2327
+    k = 1 crossing n=?: beta = 1.0867902101, tails not recorded
+bc_a-1.000_N6144_L30_40.jsonl: a=-1.0 N=6144: reliable beta in [1.5458, 2.1758] (127/141 points); k_max on it = 1.197398 at beta = 1.8258
+    k = 1 crossing n=?: beta = 1.6057337012, tails not recorded
+bc_a-1.000_N8192_L30_40.jsonl: a=-1.0 N=8192: reliable beta in [1.6508, 2.1758] (106/106 points); k_max on it = 1.197398 at beta = 1.8258
+bc_a-1.500_N6144_L30_40.jsonl: a=-1.5 N=6144: reliable beta in [2.0037, 2.7537] (151/177 points); k_max on it = 1.158704 at beta = 2.3987
+    k = 1 crossing n=?: beta = 2.1261621475, tails not recorded
+    k = 1 crossing n=?: beta = 1.9533349801, tails not recorded
+    k = 1 crossing n=?: beta = 1.9168064700, tails not recorded
+
+## hires.py arc (jobs a6_pdeh, a6_pdeh2): pseudo-arclength in (beta, k), N = 3072 / 4096
+arc_a-0.250_N4096.jsonl: a=-0.25 N=4096: reliable beta in [0.8771, 1.2807] (15/15 points); k_max on it = 1.392371 at beta = 0.9090
+arc_a-0.500_N4096.jsonl: a=-0.5 N=4096: reliable beta in [1.1353, 1.5745] (13/16 points); k_max on it = 1.279524 at beta = 1.2091
+arc_a-1.000_N4096.jsonl: a=-1.0 N=4096: reliable beta in [1.6448, 2.1533] (14/16 points); k_max on it = 1.195872 at beta = 1.8484
+arc_a+0.000_N4096.jsonl: a=0.0 N=4096: reliable beta in [0.2955, 0.9804] (52/52 points); k_max on it = 3.383632 at beta = 0.2955 (at the end of the reliable range)
+arc_a+0.100_N3072.jsonl: a=0.1 N=3072: reliable beta in [0.4462, 0.8570] (21/25 points); k_max on it = 1.868638 at beta = 0.4462 (at the end of the reliable range)
+arc_a+0.100_N4096.jsonl: a=0.1 N=4096: reliable beta in [0.4149, 0.8570] (24/26 points); k_max on it = 2.015342 at beta = 0.4149 (at the end of the reliable range)
+arc_a+0.200_N4096.jsonl: a=0.2 N=4096: reliable beta in [0.1721, 0.7305] (34/37 points); k_max on it = 2.502076 at beta = 0.1721 (at the end of the reliable range)
+arc_a+0.250_N4096.jsonl: a=0.25 N=4096: reliable beta in [0.0119, 0.6656] (39/43 points); k_max on it = 2.734340 at beta = 0.0119 (at the end of the reliable range)
+
+## bc.py (attack job a6_attP1): beta-continuation with extrema and refined crossings, N = 4096 / 6144
+bc_a-0.050_N4096_L25_30.jsonl: a=-0.05 N=4096: reliable beta in [0.6011, 1.0591] (230/234 points); k_max on it = 1.666861 at beta = 0.6151
+    extremum (max): beta = 0.6151, k = 1.66686
+bc_a-0.100_N4096_L25_30.jsonl: a=-0.1 N=4096: reliable beta in [0.6688, 1.1188] (151/157 points); k_max on it = 1.551953 at beta = 0.6988
+    extremum (max): beta = 0.6988, k = 1.55195
+bc_a-0.100_N6144_L25_30.jsonl: a=-0.1 N=6144: reliable beta in [0.6646, 1.1188] (154/157 points); k_max on it = 1.551953 at beta = 0.6988
+    extremum (max): beta = 0.6988, k = 1.55195
+bc_a-0.250_N4096_L25_30.jsonl: a=-0.25 N=4096: reliable beta in [0.8380, 1.2980] (116/123 points); k_max on it = 1.392942 at beta = 0.9140
+    k = 1 crossing n=1: beta = 0.8287310504, tails 6.2e-04  (not resolved: tails above 1e-6)
+    extremum (max): beta = 0.9140, k = 1.39294
+bc_a-0.250_N6144_L25_30.jsonl: a=-0.25 N=6144: reliable beta in [0.8300, 1.2980] (118/123 points); k_max on it = 1.392942 at beta = 0.9140
+    k = 1 crossing n=1: beta = 0.8287310172, tails 1.1e-05  (not resolved: tails above 1e-6)
+    extremum (max): beta = 0.9140, k = 1.39294
+bc_a-0.500_N4096_L30_40.jsonl: a=-0.5 N=4096: reliable beta in [1.0927, 1.5927] (101/127 points); k_max on it = 1.284229 at beta = 1.2327
+    k = 1 crossing n=1: beta = 1.0867902100, tails 1.7e-06  (not resolved: tails above 1e-6)
+    extremum (max): beta = 1.2327, k = 1.28423
+bc_a-1.000_N4096_L30_40.jsonl: a=-1.0 N=4096: reliable beta in [1.5658, 2.1758] (123/141 points); k_max on it = 1.197398 at beta = 1.8258
+    k = 1 crossing n=1: beta = 1.6057337012, tails 2.5e-11
+    extremum (max): beta = 1.8258, k = 1.19740
+    extremum (min): beta = 1.5308, k = 0.92581
+    extremum (max): beta = 1.5108, k = 0.93027
+bc_a-1.000_N6144_L30_40.jsonl: a=-1.0 N=6144: reliable beta in [1.5458, 2.1758] (127/143 points); k_max on it = 1.197398 at beta = 1.8258
+    k = 1 crossing n=1: beta = 1.6057337012, tails 2.2e-11
+    extremum (max): beta = 1.8258, k = 1.19740
+    extremum (min): beta = 1.5308, k = 0.92582
+    extremum (max): beta = 1.4958, k = 0.94974
+bc_a-1.500_N4096_L30_40.jsonl: a=-1.5 N=4096: reliable beta in [2.0287, 2.7537] (146/179 points); k_max on it = 1.158704 at beta = 2.3987
+    k = 1 crossing n=1: beta = 2.1261621475, tails 6.9e-09
+    k = 1 crossing n=2: beta = 1.9499604608, tails 1.9e-02  (not resolved: tails above 1e-6)
+    k = 1 crossing n=3: beta = 1.9332149052, tails 4.0e-02  (not resolved: tails above 1e-6)
+    extremum (max): beta = 2.3987, k = 1.15870
+    extremum (min): beta = 2.0387, k = 0.95595
+    extremum (max): beta = 1.9437, k = 1.00163
+bc_a-1.500_N6144_L30_40.jsonl: a=-1.5 N=6144: reliable beta in [2.0037, 2.7537] (151/181 points); k_max on it = 1.158704 at beta = 2.3987
+    k = 1 crossing n=1: beta = 2.1261621475, tails 7.0e-09
+    k = 1 crossing n=2: beta = 1.9533349801, tails 4.4e-03  (not resolved: tails above 1e-6)
+    k = 1 crossing n=3: beta = 1.9168064700, tails 4.9e-02  (not resolved: tails above 1e-6)
+    extremum (max): beta = 2.3987, k = 1.15870
+    extremum (min): beta = 2.0387, k = 0.95595
+    extremum (max): beta = 1.9337, k = 1.00809
+bc_a-3.000_N4096_L30_150.jsonl: a=None N=None: no reliable points
+bc_a-5.000_N4096_L30_200.jsonl: a=None N=None: no reliable points
+bc_a+0.050_N4096_L25_30.jsonl: a=0.05 N=4096: reliable beta in [0.4284, 0.9354] (170/204 points); k_max on it = 2.282083 at beta = 0.4284 (at the end of the reliable range)
+bc_a+0.500_N4096_L30_40.jsonl: a=0.5 N=4096: reliable beta in [-0.1517, 0.3283] (94/255 points); k_max on it = 1.565626 at beta = -0.1517 (at the end of the reliable range)
+
+## specrun.py (attack job a6_attP1): linearised spectrum at the k = 1 crossings, two sponge settings
+spec_a-0.500_N4096_L30_40.jsonl: rung n=0 beta=1.59771126 unstable modes {(4, 10): 0, (10, 15): 0} -> 0; leading eigenvalue -0.0000
+spec_a-0.500_N4096_L30_40.jsonl: rung n=1 beta=1.08679021 unstable modes {(4, 10): 1, (10, 15): 1} -> 1; leading eigenvalue 0.3740
+spec_a-1.000_N4096_L30_40.jsonl: rung n=0 beta=2.18077766 unstable modes {(4, 10): 0, (10, 15): 0} -> 0; leading eigenvalue -0.0000
+spec_a-1.000_N4096_L30_40.jsonl: rung n=1 beta=1.60573370 unstable modes {(4, 10): 1, (10, 15): 1} -> 1; leading eigenvalue 0.3652
+spec_a-1.000_N6144_L30_40.jsonl: rung n=0 beta=2.18077766 unstable modes {(4, 10): 0, (10, 15): 0} -> 0; leading eigenvalue -0.0000
+spec_a-1.000_N6144_L30_40.jsonl: rung n=1 beta=1.60573370 unstable modes {(4, 10): 1, (10, 15): 1} -> 1; leading eigenvalue 0.3652
+spec_a-1.500_N4096_L30_40.jsonl: rung n=0 beta=2.75865108 unstable modes {(4, 10): 0, (10, 15): 0} -> 0; leading eigenvalue -0.0000
+spec_a-1.500_N4096_L30_40.jsonl: rung n=1 beta=2.12616215 unstable modes {(4, 10): 1, (10, 15): 1} -> 1; leading eigenvalue 0.3502
+spec_a-1.500_N4096_L30_40.jsonl: rung n=2 beta=1.94996046 unstable modes {(4, 10): 186, (10, 15): 30} -> not converged; leading eigenvalue 0.2858+0.2143i
+spec_a-1.500_N4096_L30_40.jsonl: rung n=3 beta=1.93321491 unstable modes {(4, 10): 194, (10, 15): 35} -> not converged; leading eigenvalue 1.0019+1.1383i
+spec_a-1.500_N6144_L30_40.jsonl: rung n=0 beta=2.75865108 unstable modes {(4, 10): 0, (10, 15): 0} -> 0; leading eigenvalue -0.0000
+spec_a-1.500_N6144_L30_40.jsonl: rung n=1 beta=2.12616215 unstable modes {(4, 10): 1, (10, 15): 1} -> 1; leading eigenvalue 0.3502
+spec_a-1.500_N6144_L30_40.jsonl: rung n=2 beta=1.95333498 unstable modes {(4, 10): 48, (10, 15): 24} -> not converged; leading eigenvalue 0.5690
+spec_a-1.500_N6144_L30_40.jsonl: rung n=3 beta=1.91680647 unstable modes {(4, 10): 201, (10, 15): 36} -> not converged; leading eigenvalue 1.4807+1.5992i

@@ -1,0 +1,18 @@
+$ klzg K4_5(K4_all_3,m12=5) 1,5,3,3/5,1,3,3/3,3,1,3/3,3,3,1 9
+group K4_5(K4_all_3,m12=5) matrix 1,5,3,3/5,1,3,3/3,3,1,3/3,3,3,1 BOUND 9 elements 11907
+KL/R identity check: 0 bad of 3000
+RESULT type K4_5(K4_all_3,m12=5) frac 1 intervals tested 1757221 (nonpalindromic Z: 365898)
+  MINFAIL none
+
+$ klzg P454(path_[4,5,4]) 1,4,2,2/4,1,5,2/2,5,1,4/2,2,4,1 12
+group P454(path_[4,5,4]) matrix 1,4,2,2/4,1,5,2/2,5,1,4/2,2,4,1 BOUND 12 elements 7171
+KL/R identity check: 0 bad of 3000
+RESULT type P454(path_[4,5,4]) frac 1 intervals tested 1844785 (nonpalindromic Z: 615978)
+  MINFAIL none
+
+$ klzg H4 1,5,2,2/5,1,3,2/2,3,1,3/2,2,3,1 13
+group H4 matrix 1,5,2,2/5,1,3,2/2,3,1,3/2,2,3,1 BOUND 13 elements 1010
+KL/R identity check: 0 bad of 3000
+RESULT type H4 frac 1 intervals tested 172177 (nonpalindromic Z: 65070)
+  MINFAIL l(v)=13 L=11 u=[2,3] v=[2,1,2,3,1,2,1,2,3,2,1,2,1] Z 1 3 5 9 13 14 14 12 8 5 3 1
+

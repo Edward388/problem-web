@@ -1,0 +1,18 @@
+$ klzg B4t(affine_B4) 1,2,3,2,2/2,1,3,2,2/3,3,1,3,2/2,2,3,1,4/2,2,2,4,1 12
+group B4t(affine_B4) matrix 1,2,3,2,2/2,1,3,2,2/3,3,1,3,2/2,2,3,1,4/2,2,2,4,1 BOUND 12 elements 4089
+KL/R identity check: 0 bad of 3000
+RESULT type B4t(affine_B4) frac 1 intervals tested 1213595 (nonpalindromic Z: 354065)
+  MINFAIL none
+
+$ klzg C4_3334(hyperbolic_4-cycle) 1,3,2,4/3,1,3,2/2,3,1,3/4,2,3,1 12
+group C4_3334(hyperbolic_4-cycle) matrix 1,3,2,4/3,1,3,2/2,3,1,3/4,2,3,1 BOUND 12 elements 4943
+KL/R identity check: 0 bad of 3000
+RESULT type C4_3334(hyperbolic_4-cycle) frac 1 intervals tested 1478577 (nonpalindromic Z: 516190)
+  MINFAIL none
+
+$ klzg P344(hyperbolic_path_[3,4,4]) 1,3,2,2/3,1,4,2/2,4,1,4/2,2,4,1 13
+group P344(hyperbolic_path_[3,4,4]) matrix 1,3,2,2/3,1,4,2/2,4,1,4/2,2,4,1 BOUND 13 elements 2960
+KL/R identity check: 0 bad of 3000
+RESULT type P344(hyperbolic_path_[3,4,4]) frac 1 intervals tested 786991 (nonpalindromic Z: 320081)
+  MINFAIL none
+
