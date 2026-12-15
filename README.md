@@ -5,6 +5,8 @@ This is where we look for where the next century of mathematics will go.
 
 This project collects the open conjectures mathematics already has, and builds an engine that discovers new ones: hard conjectures at the level of the next Millennium Problems. Each candidate is published with a precise statement, the evidence behind it, and the record of every tool that tried it; a Lean statement is included where the objects exist in Mathlib. In the spirit of Hilbert's 1900 list, its job is to pose problems, not to solve them.
 
+Mathematics is not the only source. Nature asks questions long before anyone writes them down, and some of the hardest problems in mathematics were first asked by physics. So the engine also reads across the sciences — from fluids and weather, quantum matter, statistical mechanics, chemical reaction networks and living populations to the limits of computation, and more — and turns what their models suggest into precise mathematical statements. The questions come from the world; the answers must come from proof.
+
 Problems are inexhaustible. Let AI solve them all. For every problem solved, the engine hands over the next.
 
 ## Collected
