@@ -224,6 +224,8 @@ Second sealed set, 10 conjectures across number theory, combinatorics, graphs an
 
 **2026-12-15.** A large-tier starting point from statistical mechanics, never published as a candidate, was refuted by the engine: "cooling never speeds up Glauber dynamics" (BIG-1: for an energy with no single-site terms the heat-bath spectral gap is non-increasing in β; BIG-1M: the same for Metropolis). A zero-field Ising model on 4 sites with couplings of both signs has a gap that falls to 0.2923 at β = 9.0 and rises to 0.3291 at β = 16.7; the random scans at β ≤ 3 had missed it, an adversarial search at low temperature found it. Entered under *Refuted and withdrawn*.
 
+**2026-12-15.** AG-D4 late re-test on the cluster, 28 groups on the predicted log-concave side near the boundary (a label 5 or 6): exhaustive to length 15–35 by group (about 7.7·10^9 intervals) and random words using the third generator at least three times up to length 24–40 (about 5.3·10^10 intervals): no failure. The checked lengths on the AG-D4 page were raised accordingly. The words using the third generator once or twice, the shape of the T1-a failure, did not run because of a script fault; they are re-running.
+
 ## Problem Awards
 
 **Problem Awards.** Awards ranging from US$1 up to US$1,000,000 are offered for new conjectures that prove to be problems of lasting depth. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and whether an award is given, and its amount, is decided by the importance of the problem.
