@@ -33,3 +33,10 @@ formula W_i(M′) = q^i W_i(M) + W_{i−1}(M) is Bonin–Qin 2001, Lemma 4 (= Di
 - Rank 5 (index 3): uniform U_{5,n} (n ≤ 64), paving matroids (proved), Larson family to rank 12, iterated q-lifts of
   1,334 seeds, line/plane/solid configurations (n ≤ 45), cones and pencils, Dowling geometries (n ≤ 60), partition
   lattices (n ≤ 200): the largest W_2·W_4 / W_3² at each n is the uniform value 3(n−3)/(4(n−2)) < 3/4.
+
+## Lean statement and refutation-side search (2026-12-15)
+- `lean/NRW1p.lean`: the conjecture with Mathlib's `Matroid.IsFlat`, `Matroid.eRk`, `Matroid.eRank` (statement with
+  `sorry`; the non-vacuity lemma is proved). Elaborates in Lean 4.34, 4.35 and 4.36. `lean/nrw1p_gate.jsonl` is the
+  prover input (header with the definition, theorem line).
+- `results/W1A_SUMMARY.txt`: refutation-side search (sources in `src/W1A/`; `jobs/` style as `run_W1H.sbatch`):
+  configurations over F_p, graphic matroids, explicit families; no counterexample, largest W_2·W_4/W_3² 0.738.

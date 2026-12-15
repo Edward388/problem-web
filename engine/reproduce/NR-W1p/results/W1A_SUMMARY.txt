@@ -1,0 +1,43 @@
+== counterexamples
+== best R per file
+out/alg.txt: R=0.625000  
+out/dil.txt: R=0.689933  
+out/fam1.txt: R=0.737875  
+out/fam2.txt: R=0.737861  
+out/gf1000003_o0.txt:  best=0.721154 
+out/gf1000003_o1.txt:  best=1.000000 
+out/gf11_o0.txt:  best=0.625000 
+out/gf11_o1.txt:  best=1.000000 
+out/gf13_o0.txt:  best=0.625000 
+out/gf13_o1.txt:  best=1.000000 
+out/gf31_o0.txt:  best=0.656250 
+out/gf31_o1.txt:  best=1.000000 
+out/gf7_o0.txt:  best=0.625000 
+out/gf7_o1.txt:  best=1.000000 
+out/graphicA7.txt: R=0.600000  DONE n=7 bestR=0.600000 bestU=1.000000
+out/graphicB10.txt: R=0.675000  DONE n=10 bestR=0.675000 bestU=0.000000
+out/graphicB8.txt: R=0.642857  DONE n=8 bestR=0.642857 bestU=0.000000
+out/graphicB9.txt: R=0.656250  DONE n=9 bestR=0.656250 bestU=0.000000
+out/pg3_o0_s1.txt: R=0.562500 best=0.562500 
+out/pg3_o0_s2.txt: R=0.562500 best=0.562500 
+out/pg3_o1_s1.txt: R=1.000000 best=1.000000 
+out/pg3_o1_s2.txt: R=1.000000 best=1.000000 
+out/pg5_o0_s1.txt: R=0.337370 best=0.337370 
+out/pg5_o0_s2.txt: R=0.200768 best=0.200768 
+out/pg5_o1_s1.txt: R=0.445342 best=0.445342 
+out/pg5_o1_s2.txt: R=0.326937 best=0.326937 
+out/SUMMARY.txt: R=1.000000 best=1.000000 out/graphicA7.txt: R=0.600000  DONE n=7 bestR=0.600000 bestU=1.000000
+out/graphicB10.txt: R=0.675000  DONE n=10 bestR=0.675000 bestU=0.000000
+out/graphicB8.txt: R=0.642857  DONE n=8 bestR=0.642857 bestU=0.000000
+out/graphicB9.txt: R=0.656250  DONE n=9 bestR=0.656250 bestU=0.000000
+== top fam/alg
+0.736079 U5_56 W=(1,56,1540,27720,367274)
+0.736095 U5_56 W=(1,56,1540,27720,367282)
+0.736559 U5_58 W=(1,58,1653,30856,424242)
+0.736565 U5_58 W=(1,58,1653,30856,424246)
+0.737021 U5_60 W=(1,60,1770,34220,487603)
+0.737039 U5_60 W=(1,60,1770,34220,487615)
+0.737463 U5_62 W=(1,62,1891,37820,557817)
+0.737489 U5_62 W=(1,62,1891,37820,557837)
+0.737861 U5_64 W=(1,64,2016,41664,635340)
+0.737875 U5_64 W=(1,64,2016,41664,635352)
