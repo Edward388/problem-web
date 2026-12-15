@@ -1,4 +1,4 @@
-# NR-W1′ ("lines–planes–solids"): reproducing the computations
+# NR-W1p ("lines–planes–solids"): reproducing the computations
 
 **Statement.** For a matroid M let W_i(M) be the number of flats of rank i (Whitney numbers of the second kind).
 Let i* be the smallest index i such that some matroid has W_i² < W_{i−1}·W_{i+1}. Determine i*.
