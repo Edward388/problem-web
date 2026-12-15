@@ -1,0 +1,74 @@
+SUM base NMAX=7 worker=0/5 evaluated=155646 bases=459 distinct_failures=232 min_fail_index=(73, 'n6r5#0d', (27, 1, 1, 1, 25, 25), 75)
+SUM base NMAX=7 worker=1/5 evaluated=154412 bases=459 distinct_failures=158 min_fail_index=(74, 'n7r4#59', (26, 1, 22, 1, 1, 28, 1), 76)
+SUM base NMAX=7 worker=2/5 evaluated=156675 bases=459 distinct_failures=106 min_fail_index=(73, 'n6r4#7', (25, 1, 1, 24, 1, 27), 75)
+SUM base NMAX=7 worker=3/5 evaluated=151977 bases=459 distinct_failures=117 min_fail_index=(80, 'n6r5#1d', (1, 1, 1, 23, 26, 35), 82)
+SUM base NMAX=7 worker=4/5 evaluated=154449 bases=459 distinct_failures=242 min_fail_index=(77, 'n7r6#2d', (1, 1, 1, 27, 29, 1, 25), 79)
+SUM n=3 r=1 simple=0 fail_all=0 fail_low=0 minratio_low=-1/1
+SUM n=3 r=2 simple=1 fail_all=0 fail_low=0 minratio_low=-1/1
+SUM n=3 r=2 simple=1 fail_all=0 fail_low=0 minratio_low=-1/1
+SUM n=3 r=3 simple=1 fail_all=0 fail_low=0 minratio_low=-1/1
+SUM n=4 r=1 simple=0 fail_all=0 fail_low=0 minratio_low=-1/1
+SUM n=4 r=2 simple=1 fail_all=0 fail_low=0 minratio_low=-1/1
+SUM n=4 r=3 simple=2 fail_all=0 fail_low=0 minratio_low=-1/1
+SUM n=4 r=3 simple=2 fail_all=0 fail_low=0 minratio_low=-1/1
+SUM n=4 r=4 simple=1 fail_all=0 fail_low=0 minratio_low=36/16
+SUM n=5 r=1 simple=0 fail_all=0 fail_low=0 minratio_low=-1/1
+SUM n=5 r=2 simple=1 fail_all=0 fail_low=0 minratio_low=-1/1
+SUM n=5 r=3 simple=4 fail_all=0 fail_low=0 minratio_low=-1/1
+SUM n=5 r=3 simple=4 fail_all=0 fail_low=0 minratio_low=-1/1
+SUM n=5 r=4 simple=3 fail_all=0 fail_low=0 minratio_low=100/50
+SUM n=5 r=4 simple=3 fail_all=0 fail_low=0 minratio_low=100/50
+SUM n=6 r=1 simple=0 fail_all=0 fail_low=0 minratio_low=-1/1
+SUM n=6 r=2 simple=1 fail_all=0 fail_low=0 minratio_low=-1/1
+SUM n=6 r=3 simple=9 fail_all=0 fail_low=0 minratio_low=-1/1
+SUM n=6 r=4 simple=11 fail_all=0 fail_low=0 minratio_low=225/120
+SUM n=6 r=4 simple=11 fail_all=0 fail_low=0 minratio_low=225/120
+SUM n=6 r=5 simple=4 fail_all=0 fail_low=0 minratio_low=225/120
+SUM n=7 r=1 simple=0 fail_all=0 fail_low=0 minratio_low=-1/1
+SUM n=7 r=2 simple=1 fail_all=0 fail_low=0 minratio_low=-1/1
+SUM n=7 r=3 simple=23 fail_all=0 fail_low=0 minratio_low=-1/1
+SUM n=7 r=4 simple=49 fail_all=0 fail_low=0 minratio_low=441/245
+SUM n=7 r=4 simple=49 fail_all=0 fail_low=0 minratio_low=441/245
+SUM n=7 r=5 simple=22 fail_all=0 fail_low=0 minratio_low=441/245
+SUM n=7 r=6 simple=5 fail_all=0 fail_low=0 minratio_low=1225/735
+SUM n=8 r=1 simple=0 fail_all=0 fail_low=0 minratio_low=-1/1
+SUM n=8 r=2 simple=1 fail_all=0 fail_low=0 minratio_low=-1/1
+SUM n=8 r=3 simple=68 fail_all=0 fail_low=0 minratio_low=-1/1
+SUM n=8 r=4 simple=617 fail_all=0 fail_low=0 minratio_low=784/448
+SUM n=8 r=5 simple=217 fail_all=0 fail_low=0 minratio_low=784/448
+SUM n=8 r=6 simple=40 fail_all=0 fail_low=0 minratio_low=3136/1960
+SUM n=8 r=7 simple=6 fail_all=0 fail_low=0 minratio_low=3136/1960
+SUM n=9 r=1 simple=0 fail_all=0 fail_low=0 minratio_low=-1/1
+SUM n=9 r=2 simple=1 fail_all=0 fail_low=0 minratio_low=-1/1
+SUM n=9 r=3 simple=383 fail_all=0 fail_low=0 minratio_low=-1/1
+SUM n=9 r=4 simple=185981 fail_all=0 fail_low=0 minratio_low=1296/756
+SUM n=9 r=5 simple=188936 fail_all=0 fail_low=0 minratio_low=1296/756
+SUM n=9 r=6 simple=1092 fail_all=0 fail_low=0 minratio_low=7056/4536
+SUM n=9 r=7 simple=66 fail_all=0 fail_low=0 minratio_low=7056/4536
+SUM n=9 r=8 simple=7 fail_all=0 fail_low=0 minratio_low=15876/10584
+SUM larson K=4 SMAX=80 worker=0/4 evaluated=57312 min_fail_index=(73, 'U3,4', (1, 25, 25, 27), 75)
+SUM larson K=4 SMAX=80 worker=1/4 evaluated=57315 min_fail_index=(73, 'U3,4', (1, 25, 26, 26), 75)
+SUM larson K=4 SMAX=80 worker=2/4 evaluated=57315 min_fail_index=(74, 'U3,4', (1, 25, 25, 28), 76)
+SUM larson K=4 SMAX=80 worker=3/4 evaluated=57315 min_fail_index=(73, 'U3,4', (1, 24, 26, 27), 75)
+SUM larson K=5 SMAX=85 worker=0/10 evaluated=145708 min_fail_index=(73, 'U4,5', (1, 1, 25, 25, 27), 75)
+SUM larson K=5 SMAX=85 worker=1/10 evaluated=145712 min_fail_index=(73, 'U4,5', (1, 1, 25, 26, 26), 75)
+SUM larson K=5 SMAX=85 worker=2/10 evaluated=145712 min_fail_index=(75, 'U4,5', (1, 1, 25, 27, 27), 77)
+SUM larson K=5 SMAX=85 worker=3/10 evaluated=145712 min_fail_index=(75, 'U4,5', (1, 1, 23, 26, 30), 77)
+SUM larson K=5 SMAX=85 worker=4/10 evaluated=145712 min_fail_index=(74, 'U4,5', (1, 1, 23, 27, 28), 76)
+SUM larson K=5 SMAX=85 worker=5/10 evaluated=145712 min_fail_index=(75, 'U4,5', (1, 1, 23, 28, 28), 77)
+SUM larson K=5 SMAX=85 worker=6/10 evaluated=145708 min_fail_index=(74, 'U4,5', (1, 1, 24, 25, 29), 76)
+SUM larson K=5 SMAX=85 worker=7/10 evaluated=145708 min_fail_index=(74, 'U4,5', (1, 1, 24, 26, 28), 76)
+SUM larson K=5 SMAX=85 worker=8/10 evaluated=145708 min_fail_index=(74, 'U4,5', (1, 1, 24, 27, 27), 76)
+SUM larson K=5 SMAX=85 worker=9/10 evaluated=145708 min_fail_index=(73, 'U4,5', (1, 1, 24, 26, 27), 75)
+SUM larson K=6 SMAX=78 worker=0/12 evaluated=258410 min_fail_index=None
+SUM larson K=6 SMAX=78 worker=10/12 evaluated=258410 min_fail_index=None
+SUM larson K=6 SMAX=78 worker=11/12 evaluated=258410 min_fail_index=None
+SUM larson K=6 SMAX=78 worker=1/12 evaluated=258415 min_fail_index=None
+SUM larson K=6 SMAX=78 worker=2/12 evaluated=258415 min_fail_index=None
+SUM larson K=6 SMAX=78 worker=3/12 evaluated=258415 min_fail_index=None
+SUM larson K=6 SMAX=78 worker=4/12 evaluated=258415 min_fail_index=None
+SUM larson K=6 SMAX=78 worker=5/12 evaluated=258410 min_fail_index=None
+SUM larson K=6 SMAX=78 worker=6/12 evaluated=258410 min_fail_index=None
+SUM larson K=6 SMAX=78 worker=7/12 evaluated=258410 min_fail_index=None
+SUM larson K=6 SMAX=78 worker=8/12 evaluated=258410 min_fail_index=None
+SUM larson K=6 SMAX=78 worker=9/12 evaluated=258410 min_fail_index=None
