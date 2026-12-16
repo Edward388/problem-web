@@ -1,0 +1,182 @@
+== D3_n10: done 1733/1733  errors 0  gs_deg!=1 0  saturated 0  Q1b-fail 0  spin-sets at gap {('1',): 1733}  ALL.done
+   gap 0.093323  m=15 degs=3333333333 spins={'1': 1} I?BeeOwM?
+   gap 0.094172  m=15 degs=3333333333 spins={'1': 1} I?Bcu`gM?
+   gap 0.102929  m=14 degs=3333333322 spins={'1': 1} I?B@pr_e?
+   gap 0.105434  m=13 degs=3333333311 spins={'1': 1} I?ABbbGk?
+   gap 0.106933  m=13 degs=3333333221 spins={'1': 1} I?ABbQW[?
+   max gap 0.375454 I?ABA_gc?
+== D3_n11: done 5524/5524  errors 0  gs_deg!=1 0  saturated 0  Q1b-fail 0  spin-sets at gap {('1',): 5524}  ALL.done
+   gap 0.102231  m=15 degs=33333333321 spins={'1': 1} J?ABCeWXBG?
+   gap 0.102529  m=16 degs=33333333332 spins={'1': 1} J?ABb`gbCo?
+   gap 0.105039  m=14 degs=33333333211 spins={'1': 1} J?AADbGM@o?
+   gap 0.105076  m=15 degs=33333333222 spins={'1': 1} J?AE@owXAo?
+   gap 0.106372  m=15 degs=33333333321 spins={'1': 1} J??FEaKMB_?
+   max gap 0.371054 J?AAD?oEAO?
+== D3_n12_d2: done 4566/4566  errors 0  gs_deg!=1 0  saturated 0  Q1b-fail 0  spin-sets at gap {('1',): 4566}  ALL.done
+   gap 0.092768  m=18 degs=333333333333 spins={'1': 1} K??FEb_F?wD_
+   gap 0.094737  m=18 degs=333333333333 spins={'1': 1} K??FEbGL@WB_
+   gap 0.095257  m=18 degs=333333333333 spins={'1': 1} K??FEagT@WB_
+   gap 0.095311  m=18 degs=333333333333 spins={'1': 1} K??FEaKY@gB_
+   gap 0.095346  m=18 degs=333333333333 spins={'1': 1} K??FEaKR@oE_
+   max gap 0.358160 K?AA@AOEASCg
+== D3_n12_d3: done 85/85  errors 0  gs_deg!=1 0  saturated 0  Q1b-fail 0  spin-sets at gap {('1',): 85}  ALL.done
+   gap 0.092768  m=18 degs=333333333333 spins={'1': 1} K??FEb_F?wD_
+   gap 0.094737  m=18 degs=333333333333 spins={'1': 1} K??FEbGL@WB_
+   gap 0.095257  m=18 degs=333333333333 spins={'1': 1} K??FEagT@WB_
+   gap 0.095311  m=18 degs=333333333333 spins={'1': 1} K??FEaKY@gB_
+   gap 0.095346  m=18 degs=333333333333 spins={'1': 1} K??FEaKR@oE_
+   max gap 0.278933 K?`D@`ae?iH_
+== D3_n2: done 1/1  errors 0  gs_deg!=1 0  saturated 0  Q1b-fail 0  spin-sets at gap {('1',): 1}  ALL.done
+   gap 1.000000  m=1 degs=11 spins={'1': 1} A_
+   max gap 1.000000 A_
+== D3_n3: done 2/2  errors 0  gs_deg!=1 0  saturated 0  Q1b-fail 0  spin-sets at gap {('1',): 2}  ALL.done
+   gap 0.666667  m=2 degs=211 spins={'1': 1} BW
+   gap 0.833333  m=3 degs=222 spins={'1': 2} Bw
+   max gap 0.833333 Bw
+== D3_n4: done 6/6  errors 0  gs_deg!=1 0  saturated 0  Q1b-fail 0  spin-sets at gap {('1',): 6}  ALL.done
+   gap 0.333333  m=4 degs=2222 spins={'1': 1} C]
+   gap 0.500000  m=5 degs=3322 spins={'1': 1} C^
+   gap 0.500000  m=3 degs=3111 spins={'1': 1} CF
+   gap 0.516837  m=3 degs=2211 spins={'1': 1} CU
+   gap 0.559488  m=4 degs=3221 spins={'1': 1} CV
+   max gap 0.700000 C~
+== D3_n5: done 10/10  errors 0  gs_deg!=1 0  saturated 0  Q1b-fail 0  spin-sets at gap {('1',): 10}  ALL.done
+   gap 0.193120  m=6 degs=33222 spins={'1': 1} DFw
+   gap 0.250114  m=7 degs=33332 spins={'1': 1} D]w
+   gap 0.287142  m=5 degs=32221 spins={'1': 1} DEw
+   gap 0.310552  m=6 degs=33222 spins={'1': 1} DUw
+   gap 0.403555  m=6 degs=33321 spins={'1': 1} DTw
+   max gap 0.479588 DEk
+== D3_n6: done 29/29  errors 0  gs_deg!=1 0  saturated 0  Q1b-fail 0  spin-sets at gap {('1',): 29}  ALL.done
+   gap 0.085915  m=9 degs=333333 spins={'1': 1} EFz_
+   gap 0.128299  m=8 degs=333322 spins={'1': 1} EEz_
+   gap 0.173317  m=7 degs=333221 spins={'1': 1} EEr_
+   gap 0.199207  m=7 degs=332222 spins={'1': 1} EEj_
+   gap 0.213601  m=8 degs=333331 spins={'1': 1} EEzO
+   max gap 0.464310 ECqg
+== D3_n7: done 64/64  errors 0  gs_deg!=1 0  saturated 0  Q1b-fail 0  spin-sets at gap {('1',): 64}  ALL.done
+   gap 0.121607  m=9 degs=3333321 spins={'1': 1} FCZf?
+   gap 0.125327  m=10 degs=3333332 spins={'1': 1} FCxv?
+   gap 0.149301  m=9 degs=3333222 spins={'1': 1} FEhf?
+   gap 0.158803  m=8 degs=3333211 spins={'1': 1} F?re_
+   gap 0.161594  m=9 degs=3333222 spins={'1': 1} FCZb_
+   max gap 0.402063 FCQb?
+== D3_n8: done 194/194  errors 0  gs_deg!=1 0  saturated 0  Q1b-fail 0  spin-sets at gap {('1',): 194}  ALL.done
+   gap 0.092030  m=12 degs=33333333 spins={'1': 1} G?zTb_
+   gap 0.108969  m=11 degs=33333322 spins={'1': 1} G?qrd_
+   gap 0.115906  m=10 degs=33333311 spins={'1': 1} G?`vF?
+   gap 0.119977  m=11 degs=33333322 spins={'1': 1} G?qrf?
+   gap 0.120147  m=10 degs=33333221 spins={'1': 1} G?ovF?
+   max gap 0.389778 G?`ad?
+== D3_n9: done 531/531  errors 0  gs_deg!=1 0  saturated 0  Q1b-fail 0  spin-sets at gap {('1',): 531}  ALL.done
+   gap 0.107300  m=12 degs=333333321 spins={'1': 1} H?Bcrb_
+   gap 0.108050  m=13 degs=333333332 spins={'1': 1} H?`reQo
+   gap 0.114689  m=11 degs=333333211 spins={'1': 1} H?B@tao
+   gap 0.114843  m=12 degs=333333222 spins={'1': 1} H?bB`po
+   gap 0.115856  m=12 degs=333333321 spins={'1': 1} H?`ed`o
+   max gap 0.381414 H?`D@`O
+== D4_n10_d4: done 59/59  errors 0  gs_deg!=1 0  saturated 0  Q1b-fail 0  spin-sets at gap {('1',): 59}  ALL.done
+   gap 0.016325  m=20 degs=4444444444 spins={'1': 1} I?BvUqw]?
+   gap 0.038455  m=20 degs=4444444444 spins={'1': 1} I?bc~`w]?
+   gap 0.039907  m=20 degs=4444444444 spins={'1': 1} I?bejpwm?
+   gap 0.042410  m=20 degs=4444444444 spins={'1': 1} I?ba~`wm?
+   gap 0.043418  m=20 degs=4444444444 spins={'1': 1} I?betpw\?
+   max gap 0.195761 ICpdepkL_
+== D4_n2: done 1/1  errors 0  gs_deg!=1 0  saturated 0  Q1b-fail 0  spin-sets at gap {('1',): 1}  ALL.done
+   gap 1.000000  m=1 degs=11 spins={'1': 1} A_
+   max gap 1.000000 A_
+== D4_n3: done 2/2  errors 0  gs_deg!=1 0  saturated 0  Q1b-fail 0  spin-sets at gap {('1',): 2}  ALL.done
+   gap 0.666667  m=2 degs=211 spins={'1': 1} BW
+   gap 0.833333  m=3 degs=222 spins={'1': 2} Bw
+   max gap 0.833333 Bw
+== D4_n4: done 6/6  errors 0  gs_deg!=1 0  saturated 0  Q1b-fail 0  spin-sets at gap {('1',): 6}  ALL.done
+   gap 0.333333  m=4 degs=2222 spins={'1': 1} C]
+   gap 0.500000  m=5 degs=3322 spins={'1': 1} C^
+   gap 0.500000  m=3 degs=3111 spins={'1': 1} CF
+   gap 0.516837  m=3 degs=2211 spins={'1': 1} CU
+   gap 0.559488  m=4 degs=3221 spins={'1': 1} CV
+   max gap 0.700000 C~
+== D4_n5: done 21/21  errors 0  gs_deg!=1 0  saturated 0  Q1b-fail 0  spin-sets at gap {('1',): 21}  ALL.done
+   gap 0.193120  m=6 degs=33222 spins={'1': 1} DFw
+   gap 0.250114  m=7 degs=33332 spins={'1': 1} D]w
+   gap 0.283557  m=8 degs=43333 spins={'1': 1} D]{
+   gap 0.287142  m=5 degs=32221 spins={'1': 1} DEw
+   gap 0.310552  m=6 degs=33222 spins={'1': 1} DUw
+   max gap 0.600000 D~{
+== D4_n6: done 78/78  errors 0  gs_deg!=1 0  saturated 0  Q1b-fail 0  spin-sets at gap {('1',): 78}  ALL.done
+   gap 0.085915  m=9 degs=333333 spins={'1': 1} EFz_
+   gap 0.121960  m=8 degs=442222 spins={'1': 1} E?~o
+   gap 0.123282  m=10 degs=443333 spins={'1': 1} EFzo
+   gap 0.128299  m=8 degs=333322 spins={'1': 1} EEz_
+   gap 0.149532  m=9 degs=443322 spins={'1': 1} EC~o
+   max gap 0.464310 ECqg
+== D4_n7: done 353/353  errors 0  gs_deg!=1 0  saturated 0  Q1b-fail 0  spin-sets at gap {('1',): 353}  ALL.done
+   gap 0.041687  m=12 degs=4443333 spins={'1': 1} F?~v_
+   gap 0.056394  m=13 degs=4444433 spins={'1': 1} FFzf_
+   gap 0.061512  m=11 degs=4433332 spins={'1': 1} F?zv_
+   gap 0.075347  m=12 degs=4443333 spins={'1': 1} FEzf_
+   gap 0.079619  m=13 degs=4444433 spins={'1': 1} FFzeo
+   max gap 0.429097 F?qkw
+== D4_n8: done 1929/1929  errors 0  gs_deg!=1 0  saturated 0  Q1b-fail 0  spin-sets at gap {('1',): 1929}  ALL.done
+   gap 0.015333  m=16 degs=44444444 spins={'1': 1} G?~vf_
+   gap 0.022667  m=15 degs=44444433 spins={'1': 1} G?zvf_
+   gap 0.031441  m=14 degs=44444332 spins={'1': 1} G?zff_
+   gap 0.034398  m=14 degs=44443333 spins={'1': 1} G?zVf_
+   gap 0.039392  m=13 degs=44443331 spins={'1': 1} G?zfF_
+   max gap 0.419968 G?bDKk
+== D4_n9_d4: done 16/16  errors 0  gs_deg!=1 0  saturated 0  Q1b-fail 0  spin-sets at gap {('1',): 15, ('0', '1'): 1}  ALL.done
+   gap 0.034109  m=18 degs=444444444 spins={'1': 1} H?zVf_{
+   gap 0.050879  m=18 degs=444444444 spins={'1': 1} H?zTv`s
+   gap 0.077916  m=18 degs=444444444 spins={'1': 1} HCXk~bo
+   gap 0.079287  m=18 degs=444444444 spins={'1': 1} HCpvbqk
+   gap 0.081620  m=18 degs=444444444 spins={'1': 1} HCY^N`w
+   max gap 0.243914 HEherik
+== D5_n2: done 1/1  errors 0  gs_deg!=1 0  saturated 0  Q1b-fail 0  spin-sets at gap {('1',): 1}  ALL.done
+   gap 1.000000  m=1 degs=11 spins={'1': 1} A_
+   max gap 1.000000 A_
+== D5_n3: done 2/2  errors 0  gs_deg!=1 0  saturated 0  Q1b-fail 0  spin-sets at gap {('1',): 2}  ALL.done
+   gap 0.666667  m=2 degs=211 spins={'1': 1} BW
+   gap 0.833333  m=3 degs=222 spins={'1': 2} Bw
+   max gap 0.833333 Bw
+== D5_n4: done 6/6  errors 0  gs_deg!=1 0  saturated 0  Q1b-fail 0  spin-sets at gap {('1',): 6}  ALL.done
+   gap 0.333333  m=4 degs=2222 spins={'1': 1} C]
+   gap 0.500000  m=5 degs=3322 spins={'1': 1} C^
+   gap 0.500000  m=3 degs=3111 spins={'1': 1} CF
+   gap 0.516837  m=3 degs=2211 spins={'1': 1} CU
+   gap 0.559488  m=4 degs=3221 spins={'1': 1} CV
+   max gap 0.700000 C~
+== D5_n5: done 21/21  errors 0  gs_deg!=1 0  saturated 0  Q1b-fail 0  spin-sets at gap {('1',): 21}  ALL.done
+   gap 0.193120  m=6 degs=33222 spins={'1': 1} DFw
+   gap 0.250114  m=7 degs=33332 spins={'1': 1} D]w
+   gap 0.283557  m=8 degs=43333 spins={'1': 1} D]{
+   gap 0.287142  m=5 degs=32221 spins={'1': 1} DEw
+   gap 0.310552  m=6 degs=33222 spins={'1': 1} DUw
+   max gap 0.600000 D~{
+== D5_n6: done 112/112  errors 0  gs_deg!=1 0  saturated 0  Q1b-fail 0  spin-sets at gap {('1',): 112}  ALL.done
+   gap 0.085915  m=9 degs=333333 spins={'1': 1} EFz_
+   gap 0.121960  m=8 degs=442222 spins={'1': 1} E?~o
+   gap 0.123282  m=10 degs=443333 spins={'1': 1} EFzo
+   gap 0.128299  m=8 degs=333322 spins={'1': 1} EEz_
+   gap 0.149532  m=9 degs=443322 spins={'1': 1} EC~o
+   max gap 0.523810 E~~w
+== D5_n7: done 697/697  errors 0  gs_deg!=1 0  saturated 0  Q1b-fail 0  spin-sets at gap {('1',): 697}  ALL.done
+   gap 0.041687  m=12 degs=4443333 spins={'1': 1} F?~v_
+   gap 0.056394  m=13 degs=4444433 spins={'1': 1} FFzf_
+   gap 0.061512  m=11 degs=4433332 spins={'1': 1} F?zv_
+   gap 0.064642  m=13 degs=5543333 spins={'1': 1} F?~vo
+   gap 0.069226  m=14 degs=5444443 spins={'1': 1} FFzfo
+   max gap 0.429097 F?qkw
+== D6_n7: done 853/853  errors 0  gs_deg!=1 0  saturated 0  Q1b-fail 0  spin-sets at gap {('1',): 853}  ALL.done
+   gap 0.041687  m=12 degs=4443333 spins={'1': 1} F?~v_
+   gap 0.056394  m=13 degs=4444433 spins={'1': 1} FFzf_
+   gap 0.061512  m=11 degs=4433332 spins={'1': 1} F?zv_
+   gap 0.064642  m=13 degs=5543333 spins={'1': 1} F?~vo
+   gap 0.069226  m=14 degs=5444443 spins={'1': 1} FFzfo
+   max gap 0.464286 F~~~w
+== D7_n8: done 11117/11117  errors 0  gs_deg!=1 0  saturated 0  Q1b-fail 0  spin-sets at gap {('1',): 11117}  ALL.done
+   gap 0.015333  m=16 degs=44444444 spins={'1': 1} G?~vf_
+   gap 0.021760  m=15 degs=55533333 spins={'1': 1} G?B~vo
+   gap 0.022394  m=17 degs=55444444 spins={'1': 1} G?~vfo
+   gap 0.022667  m=15 degs=44444433 spins={'1': 1} G?zvf_
+   gap 0.028258  m=16 degs=55544333 spins={'1': 1} G?b~vo
+   max gap 0.419968 G?bDKk

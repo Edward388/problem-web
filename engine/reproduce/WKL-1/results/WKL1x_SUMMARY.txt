@@ -1,0 +1,20 @@
+WKL-1 holding side: every reduced word of the given length (at most 4 copies of the third generator), Schubert
+polynomial S_v = Z_{e,v} tested for log-concavity. Cluster run 2026-12-15 (job array, schub.py, sharded by tasks_ext.txt).
+One line per (group, length): shards finished / shards, words tested in the first two shards shown, failures.
+
+(3,3,7)  L17 1/1   9,500 words   fails 0
+(3,3,7)  L18 3/3   4,003 + 4,018 + ...  fails 0
+(3,3,7)  L19 6/6   fails 0
+(3,3,7)  L20 13/13 fails 0
+(3,3,8)  L17 1/1   11,354 words  fails 0
+(3,3,8)  L18 3/3   fails 0
+(3,3,8)  L19 5/5   fails 0
+(3,3,8)  L20 12/12 fails 0
+(7,7,7)  L16 2/2   8,316 + 8,316 fails 0
+(7,7,7)  L17 4/4   fails 0
+(7,7,7)  L18 9/11  fails 0   (shards 5, 9 stopped by a code fault, see README)
+(8,8,8)  L16 2/2   9,594 + 9,594 fails 0
+(8,8,8)  L17 4/4   fails 0
+(8,8,8)  L18 7/11  fails 0   (shards 1, 5, 8, 10 stopped by a code fault, see README)
+Earlier runs (2026-12-14): all four groups to length 15-16 (same-start blocks), single insertions of every length.
+Total words per length (lines "LEN <L> words <N> fails <F>") per shard file: x_sch_<a>_<b>_<c>_L<L>_s<i>of<k>.txt.
