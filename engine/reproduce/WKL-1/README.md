@@ -30,3 +30,7 @@ version here looks an element up on both sides of a rounding boundary and stops 
 reached from the identity; it gives the same failure-side results. The six pieces were rerun with it (2026-12-17):
 (7,7,7) and (8,8,8) are clean to length 18, all 11 shards each. Length 19 (24 shards each): `jobs/run_WKL1z.sbatch`
 with `jobs/tasks_L19.txt`.
+
+Result of the length-19 run (2026-12-17, job 32151930, 48 array tasks, all completed): (7,7,7) 27,506 words, (8,8,8)
+37,970 words (every reduced word with at most four copies of the third generator), 0 failures. Every shard printed its
+`LEN 19 ... fails 0` line; the range in the statement was raised only after all 48 shards had finished.
