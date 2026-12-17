@@ -301,6 +301,8 @@ Second sealed set, 10 conjectures across number theory, combinatorics, graphs an
 
 **2026-12-17.** Programmes opened: P1 (log-concavity beyond Hodge–Riemann; NR-W1p, AG-D4, WKL-1), P2 (extremal structure of quantum ground states on graphs; AKLT-K), P3 (finite shadows of ideal fluids; ZEITLIN-4). From now on every candidate is assigned to a programme or marked “no programme” (KNOT-C1 for now); a programme opens when two or more ladders point to the same place, overlapping programmes are merged, empty ones closed, and each programme hands its questions not yet asked to the engine's three tracks.
 
+**2026-12-17.** Rules tidied: science included, autonomous operation. The engine works on mathematics and on mathematics that comes from science, both; the old sentences “mathematics only” and “stop and ask at the end of each round” were removed. Conflicts settled: “not completely inaccessible” means a computable first case (needed for the Top; a programme's central question may be of Millennium size); grade-3 and grade-4 candidates that belong to a well, a programme or a ladder are grown; known question shapes are used but not counted as new; a programme with a single candidate is provisional (P2 and P3 now) and is closed or merged if no second candidate comes within one more round.
+
 ## Problem Awards
 
 **Problem Awards.** Awards ranging from US$1 up to US$1,000,000 are offered for new conjectures that prove to be problems of lasting depth. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and whether an award is given, and its amount, is decided by the importance of the problem.
