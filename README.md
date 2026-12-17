@@ -341,6 +341,8 @@ Second sealed set, 10 conjectures across number theory, combinatorics, graphs an
 
 **2026-12-17.** Self-check, independence (item 5) on the six published candidates: every literature result they rest on carries a mark and a line saying what falls if it is wrong. Recomputed by us and raised to “independently checked”: the Divoux–Larson–Lowen–Wang flat counts (W72, W73, W74) = (49120475, 933425, 17850), index 73 the only failure; palindromy and unimodality of S_v in A3, B3, H3, A4, D4, I2(7); the Hoppe–Yau spectrum for N = 2..10; the su(2)-invariant subalgebras of su(N) for N ≤ 10. Lowered: “no counterexample to the ultra-log-concave form on at most 9 elements” (NR-W1p) is now “reported in arXiv:2607.02208”, since we had checked only plain log-concavity. No recomputed number differs from its paper.
 
+**2026-12-17.** WKL-1: checked range raised. (7,7,7) and (8,8,8) are clean to length 19 for every reduced word with at most four copies of the third generator (24 shards each, all finished: 27,506 and 37,970 words, 0 failures); (3,3,7) and (3,3,8) were already clean to length 20.
+
 ## Problem Awards
 
 **Problem Awards.** Awards ranging from US$1 up to US$1,000,000 are offered for new conjectures that prove to be problems of lasting depth. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and whether an award is given, and its amount, is decided by the importance of the problem.
