@@ -82,6 +82,24 @@ ourselves it is marked "definitions are ours, not Mathlib; sanity checks include
 "Lean: not available (objects not in Mathlib)" with the reason. A
 candidate later refuted is not deleted: its status becomes **refuted** and the counterexample is recorded.
 
+### The engine's list, first edition (December 2026)
+
+In 1900 Hilbert asked of a good problem that it be clear enough to explain to “the first man whom you meet on the street”, “difficult in order to entice us, yet not completely inaccessible”, and “a guide post on the mazy paths to hidden truths”. He gave definite problems from several branches, problems on the foundations of physics, and closed with a general programme. This list follows that pattern: definite problems from mathematics and from mathematics that comes from science, chosen from the engine's Top and Wildcards by those three criteria, and three programmes that join them. Every item is a candidate: it may be refuted or found in the literature, and then it leaves the list with the reason recorded.
+
+Problems
+
+1. **NR-W1p**. Where do the numbers of flats of a matroid first stop being log-concave? Computation puts the first failure exactly at index 73; Hodge theory, which settled the first kind, says nothing here.
+2. **AG-D4**. Brenti's Z-polynomials of a rank-3 Coxeter group are all log-concave exactly when every label is at most 6, a 6 never meets a 2, and the group is not H3.
+3. **AKLT-K**. Among all networks of AKLT quantum magnets with at most three links per site, or with n sites, the most fragile one (smallest spectral gap) is complete bipartite.
+4. **ZEITLIN-4**. Zeitlin's matrix model of 2D flow on the sphere is integrable up to matrix size 4 and, conjecturally, chaotic from size 5 on.
+5. **WKL-1**. The intersection-cohomology Poincaré polynomials of rank-3 Coxeter groups are all log-concave exactly when the group is not H3, no 2 meets a label of 6 or more, and every label is at most 8.
+
+Programmes
+
+- **P1. Log-concavity beyond Hodge–Riemann** (mathematics). NR-W1p, AG-D4 and WKL-1 show sharp places (first failing index 73 for Whitney numbers of the second kind; labels 7 for Brenti's Z and 9 for Schubert polynomials; H3) where log-concavity fails although the Hodge-theoretic packages (Adiprasito–Huh–Katz, Braden–Huh–Matherne–Proudfoot–Wang, Elias–Williamson) hold everywhere. Find the structure that sees these places and reduces to Hodge–Riemann where log-concavity holds.
+- **P2. Extremal structure of quantum ground states on graphs** (science). For frustration-free quantum Hamiltonians on graphs, which graph has the smallest spectral gap, and at which degree does the worst object stop being a finite graph and become an infinite lattice (for AKLT, between degree 3 and 4)? This is the finite, computable side of the gap question for quantum spin systems.
+- **P3. Finite shadows of ideal fluids** (science). For matrix and finite-mode models of the equations of fluids, at exactly which size do integrability, mixing or universality begin, and how do these thresholds pass to the continuum? In the line of Hilbert's sixth problem: the limiting process from finite systems to the laws of continua.
+
 This list is updated continuously. Every candidate here, including the Top, can be removed at any time if it is refuted, already solved in the literature, settled by a short argument, or its statement fails. If a candidate turns out to have been posed before and is still open, it is not removed: it moves to Collected and is credited to whoever posed it first. Each removal, move or revision is listed under Refuted and withdrawn and dated in the Log.
 
 ### Collected open problems
@@ -263,6 +281,14 @@ Second sealed set, 10 conjectures across number theory, combinatorics, graphs an
 **2026-12-17.** PDE-D1 moved from Wildcards to the Full store: its grade is 3 since its rigorous step was withdrawn, and Wildcards holds grades 1–2 only (a placement check found it left there). The statement is unchanged.
 
 **2026-12-17.** ZEITLIN-4 placed in *Wildcards* (grade 2, provisional; New; kind D): Zeitlin's matrix model of 2D Euler on the sphere is integrable for N ≤ 4 (for N = 4 through su(2) ⊂ sp(2) ⊂ su(4), proved) and conjecturally not integrable for every N ≥ 5; all 24 orbits computed at N = 5..8 have a positive Lyapunov plateau to t = 8000. Its round-3 form (threshold N ≤ 3) failed the elementary check. Two code faults were found and fixed before the deciding run.
+
+**2026-12-17.** Round 4 closed (WKL-1 at length 19 still running: 35 of 48 pieces done, no failure). New in Wildcards: ZEITLIN-4, AKLT-K; WKL-1 moved up from the Full store; PDE-D1 moved down. The science route graded its 17 open questions (one grade 2, four grade 3, three out) after three earlier withdrawals; six problems entered Collected (C33–C38). Ladders: AKLT-K broke at degree 4 at the lattice end, which became the next question; AG-D4 and WKL-1 held one rank up within the computed range; NR-W1p's first failing index stayed at 73 over every base on at most 8 elements. Large tier: still no live candidate. What we changed for the next round: three tracks run together, known open problems sharpened, exactly computable models and equations (a catalogue of the equations of science and new equations made from them), and new question shapes, whose novelty is checked as a shape before any candidate; every dynamical computation reports its conserved-quantity drift.
+
+**2026-12-17.** Working-method rules entered (from the round-3 and round-4 retrospectives): the elementary check looks at both ends of every parameter and the evidence covers the far end; every array job is first run for a minute on its target partition, environment included; science-route questions get a computation plan within the round or are dropped with a reason; simulations report conserved-quantity drift and runs above the threshold are not evidence; a placement audit at every deployment; size and memory are estimated before a large job.
+
+**2026-12-17.** Hilbert's criteria of a good problem (Paris 1900, quoted from Newson's translation and the German original) join the Top criteria: clear enough to explain to “the first man whom you meet on the street”, “difficult in order to entice us, yet not completely inaccessible”, and “a guide post on the mazy paths to hidden truths”. Every Top and Wildcards candidate now carries one line per criterion; a candidate without a computable first case does not reach the Top. Definite problems are published together with programmes, and a list chosen by these criteria will be issued at every round report.
+
+**2026-12-17.** The engine's list, first edition, published at the top of this page: five problems (NR-W1p, AG-D4, AKLT-K, ZEITLIN-4, WKL-1; two from mathematics that comes from science) and three programmes (P1 log-concavity beyond Hodge–Riemann; P2 extremal structure of quantum ground states on graphs; P3 finite shadows of ideal fluids). KNOT-C1 is left out until its constant is fixed and its computation ends. The list is revised by the same criteria whenever a candidate changes, and every revision is logged here.
 
 ## Problem Awards
 
