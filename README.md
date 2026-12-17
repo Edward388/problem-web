@@ -88,7 +88,7 @@ In 1900 Hilbert asked of a good problem that it be clear enough to explain to �
 
 Problems
 
-1. **NR-W1p**. Where do the numbers of flats of a matroid first stop being log-concave? Computation puts the first failure exactly at index 73; Hodge theory, which settled the first kind, says nothing here.
+1. **NR-W1p**. Where do the numbers of flats of a matroid first stop being log-concave? A failure is known at index 73 (Divoux–Larson–Lowen–Wang); the engine conjectures that none comes before index 4, and in every family it computed none comes before 73. Hodge theory, which settled the first kind, says nothing here.
 2. **AG-D4**. Brenti's Z-polynomials of a rank-3 Coxeter group are all log-concave exactly when every label is at most 6, a 6 never meets a 2, and the group is not H3.
 3. **AKLT-K**. Among all networks of AKLT quantum magnets with at most three links per site, or with n sites, the most fragile one (smallest spectral gap) is complete bipartite.
 4. **ZEITLIN-4**. Zeitlin's matrix model of 2D flow on the sphere is integrable up to matrix size 4 and, conjecturally, chaotic from size 5 on.
@@ -96,7 +96,7 @@ Problems
 
 Programmes
 
-- **P1. Log-concavity beyond Hodge–Riemann** (mathematics; candidates: AG-D4, NR-W1p, WKL-1). NR-W1p, AG-D4 and WKL-1 show sharp places (first failing index 73 for Whitney numbers of the second kind; labels 7 for Brenti's Z and 9 for Schubert polynomials; H3) where log-concavity fails although the Hodge-theoretic packages (Adiprasito–Huh–Katz, Braden–Huh–Matherne–Proudfoot–Wang, Elias–Williamson) hold everywhere. Find the structure that sees these places and reduces to Hodge–Riemann where log-concavity holds.
+- **P1. Log-concavity beyond Hodge–Riemann** (mathematics; candidates: AG-D4, NR-W1p, WKL-1). NR-W1p, AG-D4 and WKL-1 show sharp places (the first failing index of Whitney numbers of the second kind, conjectured between 4 and 73; labels 7 for Brenti's Z and 9 for Schubert polynomials; H3) where log-concavity fails although the Hodge-theoretic packages (Adiprasito–Huh–Katz, Braden–Huh–Matherne–Proudfoot–Wang, Elias–Williamson) hold everywhere. Find the structure that sees these places and reduces to Hodge–Riemann where log-concavity holds.
   - Not yet asked: Rank 4 and beyond: does the first failure of log-concavity of Z (and of Schubert polynomials) in a Coxeter group depend only on its rank-3 parabolic subgroups?
   - Not yet asked: Kazhdan–Lusztig polynomials of matroids and of Coxeter intervals: is there a common index (like 73 for Whitney numbers of the second kind) where log-concavity first fails, and is it determined by a finite list of minimal patterns?
   - Not yet asked: Closed obstruction list as a shape: for which graded sequences attached to a combinatorial geometry is the set of minimal non-log-concave objects finite?
@@ -302,6 +302,8 @@ Second sealed set, 10 conjectures across number theory, combinatorics, graphs an
 **2026-12-17.** Programmes opened: P1 (log-concavity beyond Hodge–Riemann; NR-W1p, AG-D4, WKL-1), P2 (extremal structure of quantum ground states on graphs; AKLT-K), P3 (finite shadows of ideal fluids; ZEITLIN-4). From now on every candidate is assigned to a programme or marked “no programme” (KNOT-C1 for now); a programme opens when two or more ladders point to the same place, overlapping programmes are merged, empty ones closed, and each programme hands its questions not yet asked to the engine's three tracks.
 
 **2026-12-17.** Rules tidied: science included, autonomous operation. The engine works on mathematics and on mathematics that comes from science, both; the old sentences “mathematics only” and “stop and ask at the end of each round” were removed. Conflicts settled: “not completely inaccessible” means a computable first case (needed for the Top; a programme's central question may be of Millennium size); grade-3 and grade-4 candidates that belong to a well, a programme or a ladder are grown; known question shapes are used but not counted as new; a programme with a single candidate is provisional (P2 and P3 now) and is closed or merged if no second candidate comes within one more round.
+
+**2026-12-17.** The list revised (search for the programmes' central questions): the NR-W1p line now says that a failure is known at index 73 (Divoux–Larson–Lowen–Wang) and that the engine conjectures none before index 4; the earlier line “computation puts the first failure exactly at index 73” overstated what the engine computed. ZEITLIN-4: exact integrability thresholds for point vortices (Modin–Viviani) recorded as the known form of its question; the Liouville sense at N = 4 is noted as still to be written out. Central-question candidates of P1–P3 narrowed after search 1 (P1: the broad form is false by Polo 1999 and Badalov 2026, now restricted to the palindromic families).
 
 ## Problem Awards
 
