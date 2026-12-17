@@ -13,6 +13,8 @@ vertices the gap is smallest exactly at K_{⌊n/2⌋,⌈n/2⌉}.
 - `src/summarise.py`: per class: count, errors, ground-state degeneracy, the five smallest gaps with graph6 strings.
 - `jobs/run_class.sbatch`: one class on a cluster node.
 - `results/aklt_summary.txt`: the engine's run (2026-12-14/15).
+- `src/kddsym2.py`: complete bipartite K_{a,b} in the symmetric sector (two collective modes, bosonic occupation basis,
+  matrix-free Lanczos); `results/kdd_symmetric_sector.txt`: K_{d,d} to d = 6 and every K_{a,b} with a + b ≤ 11 (2026-12-16/17).
 
 ## Run
 Laptop, under a second:

@@ -1,0 +1,10 @@
+Gap of the AKLT model on complete bipartite graphs K_{a,b}, symmetric sector (src/kddsym2.py a b M nev).
+Eigenvalues there are exact eigenvalues of the full Hamiltonian, so the lowest positive one is an upper bound on the
+gap; it equals the full gap wherever the full gap was computed (all a, b with a + b <= 10).
+K_{1,1} 1        K_{2,2} 1/3      K_{3,3} 0.085914824908   K_{4,4} 0.015332985369
+K_{5,5} 0.001859005470            K_{6,6} 0.000166676079 (M = 1; M = 0 gives the same first level)
+K_{2,3} 0.193119771567   K_{3,4} 0.041686543225   K_{4,5} 0.006114445372   K_{5,6} 0.000636767665
+n = 9:  K_{1,8} 2/9, K_{2,7} 0.042164, K_{3,6} 0.012212, K_{4,5} 0.006114
+n = 10: K_{1,9} 1/5, K_{2,8} 0.031958, K_{3,7} 0.007371, K_{4,6} 0.002701, K_{5,5} 0.001859
+n = 11: K_{2,9} 0.024956, K_{3,8} 0.004764, K_{4,7} 0.001341, K_{5,6} 0.000637
+Run: python3 src/kddsym2.py 5 5 1 2   (seconds); K_{6,6} took about 3.7 hours on one cluster node.
