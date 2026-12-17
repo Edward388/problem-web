@@ -27,4 +27,6 @@ Code fault and fix (2026-12-16): `zideal.py` keyed group elements by their matri
 rounded to 6 decimals. At length 18 with labels 7 and 8 an entry near a rounding boundary split one element into two,
 and six shards stopped with StopIteration; those shards are missing from the summary, not counted as passes. The
 version here looks an element up on both sides of a rounding boundary and stops with an error if any element is not
-reached from the identity; it gives the same failure-side results. The remaining pieces are rerun with it.
+reached from the identity; it gives the same failure-side results. The six pieces were rerun with it (2026-12-17):
+(7,7,7) and (8,8,8) are clean to length 18, all 11 shards each. Length 19 (24 shards each): `jobs/run_WKL1z.sbatch`
+with `jobs/tasks_L19.txt`.

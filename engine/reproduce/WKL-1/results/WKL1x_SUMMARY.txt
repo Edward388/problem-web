@@ -18,3 +18,8 @@ One line per (group, length): shards finished / shards, words tested in the firs
 (8,8,8)  L18 7/11  fails 0   (shards 1, 5, 8, 10 stopped by a code fault, see README)
 Earlier runs (2026-12-14): all four groups to length 15-16 (same-start blocks), single insertions of every length.
 Total words per length (lines "LEN <L> words <N> fails <F>") per shard file: x_sch_<a>_<b>_<c>_L<L>_s<i>of<k>.txt.
+
+2026-12-17, rerun of the six pieces stopped by the code fault (tolerant zideal.py), length 18, per shard:
+(7,7,7): shards 0-10 all "fails 0" (2227-2229 words each)
+(8,8,8): shards 0-10 all "fails 0" (2862-2867 words each)
+=> (7,7,7) and (8,8,8) complete and clean to length 18.
