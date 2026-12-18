@@ -1,0 +1,24 @@
+printed (b): 1 - p - 2p^3 - 4p^4 - 4p^5 + 15p^6 + 13p^7 - 36p^8 + 19p^9 + p^10 + p^11
+   f(0) = 1  f(1) = 3  roots in [0,1] [0.53503, 0.868906]   (printed threshold: 0.533213)
+check (a) Wierman: triangle r1=r2=p, base r3 doubled
+   deg 5 [1, -1, -6, 6, 0, -1] roots in [0,1] [0.404518]
+check (d) A generator alone
+   deg 5 [1, 0, -2, -3, 4, -1] roots in [0,1] [0.625457]
+(b?) A generator, contracted spoke at A, extra doubled bond ('A', 'B')
+   deg 10 [1, -1, -2, 0, 4, -5, -1, 9, -10, 5, -1] roots in [0,1] [0.552413]
+(b?) A generator, contracted spoke at A, extra doubled bond ('A', 'C')
+   deg 10 [1, -1, -2, 0, 4, -5, -1, 9, -10, 5, -1] roots in [0,1] [0.552413]
+(b?) A generator, contracted spoke at A, extra doubled bond ('B', 'C')
+   deg 11 [1, -1, 0, -2, -4, -4, 15, 13, -36, 19, -1, -1] roots in [0,1] [0.533213] <== the printed polynomial with the signs of p^10 and p^11 flipped
+(b?) A generator, contracted spoke at B, extra doubled bond ('A', 'B')
+   deg 10 [1, -1, -2, 0, 4, -5, -1, 9, -10, 5, -1] roots in [0,1] [0.552413]
+(b?) A generator, contracted spoke at B, extra doubled bond ('A', 'C')
+   deg 11 [1, -1, 0, -2, -4, -4, 15, 13, -36, 19, -1, -1] roots in [0,1] [0.533213] <== the printed polynomial with the signs of p^10 and p^11 flipped
+(b?) A generator, contracted spoke at B, extra doubled bond ('B', 'C')
+   deg 10 [1, -1, -2, 0, 4, -5, -1, 9, -10, 5, -1] roots in [0,1] [0.552413]
+(b?) A generator, contracted spoke at C, extra doubled bond ('A', 'B')
+   deg 11 [1, -1, 0, -2, -4, -4, 15, 13, -36, 19, -1, -1] roots in [0,1] [0.533213] <== the printed polynomial with the signs of p^10 and p^11 flipped
+(b?) A generator, contracted spoke at C, extra doubled bond ('A', 'C')
+   deg 10 [1, -1, -2, 0, 4, -5, -1, 9, -10, 5, -1] roots in [0,1] [0.552413]
+(b?) A generator, contracted spoke at C, extra doubled bond ('B', 'C')
+   deg 10 [1, -1, -2, 0, 4, -5, -1, 9, -10, 5, -1] roots in [0,1] [0.552413]
