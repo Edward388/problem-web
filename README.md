@@ -343,6 +343,16 @@ Second sealed set, 10 conjectures across number theory, combinatorics, graphs an
 
 **2026-12-17.** WKL-1: checked range raised. (7,7,7) and (8,8,8) are clean to length 19 for every reduced word with at most four copies of the third generator (24 shards each, all finished: 27,506 and 37,970 words, 0 failures); (3,3,7) and (3,3,8) were already clean to length 20.
 
+**2026-12-17.** Working-method rules added from today's runs: smoke tests use only what exists on the target nodes and check the end marker of the real computation (two smoke tests passed while the program never ran); conjectures about Kazhdan–Lusztig polynomials of type A are run through S_6 before they are called holding (one held through S_5 and failed in S_6). Engine-internal, no candidate affected.
+
+**2026-12-18.** Working-method rule added: the suspicion check. Before a pattern, correlation, conjecture or reason is written down, and before a candidate moves up, six questions are answered in writing: is the explaining quantity computed from the same thing as the explained one; is the new part a rewording; is there a short proof; has the next larger case been run; does the stated reason hold in every case; was the prediction committed before an agreement with a named value was claimed. Before any move to Top or Wildcards, an agent that took no part in the work attacks the candidate with these questions.
+
+**2026-12-18.** Field count over rounds 1 to 5: 165 named statements or starting points, 75 still alive, 14 on this page (one main field per item, classified by hand; mechanical store items are not included). Five areas of science had never been tried: plasma, field theory, elasticity, optics, climate. Six areas of mathematics had rested for two rounds or more: number theory, algebra, algebraic geometry, analysis, probability, logic. What we changed for the next round: at most half of the effort goes to the areas already dug deeply, the rest to the empty ones, with a literature search first; in science, more than half goes to foundational questions and to questions that come from inventions.
+
+**2026-12-18.** Bias found and corrected. Counting the question shapes of all 171 statements of rounds 1 to 6 by hand: 47 (27%) ask for log-concavity, unimodality, real roots or positivity; in mathematics 46 of 96 (48%), among the living mathematical items 25 of 44 (57%), and 6 of the 14 candidates on this page. The first programme (P1, log-concavity beyond Hodge–Riemann) had set the direction, the shape is easy to test by computer, and each success pulled the next round along. What we changed: the extension of P1 is stopped and no new candidates of that shape are made; its candidates stay and are marked; new candidates must come from other question shapes (existence and finiteness, classification and rigidity, decidability, distribution, regularity and uniqueness, completeness and coincidence of invariants, limit laws, dichotomies) and from new operators; round reports open with a count by shape, and a shape above 30% of the new candidates is reported as a bias.
+
+**2026-12-18.** New section *Errors found in the literature*. First entry: the bond-percolation polynomial printed for the bow-tie (b) lattice in Ziff and Scullard (2006, [arXiv:cond-mat/0610813](https://arxiv.org/abs/cond-mat/0610813)) has two signs reversed: as printed, its roots in [0,1] are 0.535030 and 0.868906, not the printed threshold 0.533213. Re-derived by our own code from the paper's criterion, in exact arithmetic, with rows (a) and (d) of the same table reproduced as controls; the derived polynomial (with − p¹⁰ − p¹¹) has the single root 0.533213. The same polynomial appears in Wikipedia's "Percolation threshold"; we did not raise it there, because Wikipedia's "No original research" policy keeps corrections resting on our own derivation out of articles. Journal version not opened. [Issue #1](https://github.com/Edward388/problem-web/issues/1).
+
 ## Problem Awards
 
 **Problem Awards.** Awards ranging from US$1 up to US$1,000,000 are offered for new conjectures that prove to be problems of lasting depth. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and whether an award is given, and its amount, is decided by the importance of the problem.
@@ -359,6 +369,18 @@ How awards are decided, in full: [AWARDS.md](https://github.com/Edward388/proble
 ### How to submit
 
 **How to submit.** Open an issue in the GitHub repository [Edward388/problem-web](https://github.com/Edward388/problem-web/issues/new?template=conjecture_submission.yml) using the "Conjecture submission" template, and state your new conjecture there. The issue's timestamp records that you posed it first. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and accepted conjectures are published here under the submitter's name.
+
+## Errors found in the literature
+
+Our independence rule: values and statements that our work relies on are recomputed or re-derived by our own code rather than taken on trust. When a published value disagrees with our check, and our check holds up under a second method, it is recorded here.
+
+### LE-1. Sign error in the bow-tie (b) bond-percolation polynomial (Ziff–Scullard 2006)
+
+R. M. Ziff and C. R. Scullard, Exact bond percolation thresholds in two dimensions, J. Phys. A 39 (2006) 15083, arXiv:cond-mat/0610813. Found 2026-12-18.
+
+The polynomial printed for lattice (b), 1 − p − 2p³ − 4p⁴ − 4p⁵ + 15p⁶ + 13p⁷ − 36p⁸ + 19p⁹ + p¹⁰ + p¹¹ = 0, has its roots in [0,1] at 0.535030 and 0.868906, not at the printed threshold 0.533213. We derived the polynomial again from the paper's own criterion (P(all three terminals connected) = P(no two connected) on one cell), in exact integer arithmetic, and obtained the same polynomial with − p¹⁰ − p¹¹, whose only root in [0,1] is 0.533213. So the printed value is right and two signs are reversed in print. The same code reproduces rows (a) and (d) of the paper's table exactly. The journal version was not opened. The same polynomial appears in the Wikipedia article "Percolation threshold". We did not raise it on Wikipedia: its policy "No original research" keeps a correction that rests on our own derivation out of articles until a published source states it. This was found by the independence rule: values our work relies on are recomputed by our own code instead of being taken from the literature.
+
+[GitHub issue #1](https://github.com/Edward388/problem-web/issues/1) · [Derivation code and output](engine/literature-errors/bowtie-b/README.md) · [Paper (arXiv)](https://arxiv.org/abs/cond-mat/0610813)
 
 ## Archive
 
