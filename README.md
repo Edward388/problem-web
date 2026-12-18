@@ -115,7 +115,7 @@ Since 2026-12-18 most of the engine's effort goes into a few theory wells, kept 
 - Lemma or result: A counting rule ("rule W": one factor 1/p per p-adic digit a condition on the Frobenius polynomial demands, 1/sqrt(p) for the trace) that reproduces every published prediction we opened (Lang–Trotter, Katz, Bayer–González, Fouvry–Murty, Achter–Howe). This is a heuristic, not a theorem. *(heuristic)*
 - Lemma or result: Under rule W, for every dimension g >= 2 the non-ordinary stratum has exponent exactly 1 and every deeper stratum at least 3/2. *(proved (formula checked against Oort and Pries, arXiv:1806.04654))*
 - Candidate central question: FROB-1 (head after the opposing attack). For abelian varieties over Q with trivial geometric endomorphism ring, does the density over F_p of each Newton stratum, and the frequency of that stratum among the reductions of one variety, decay like p^-(codim - kappa/2), with kappa an explicit count read off the Newton polygon? The infinitude of non-ordinary primes sits at exponent exactly 1 and cannot be tested by computation; finiteness of supersingular primes for generic g > 1 is stated as expected by Kumar–Mondal–Ross–Xue (arXiv:2609.17819). This is a Lang–Trotter/Katz-type question; the exponent law is the part we add.
-- Candidate central question: CQ-FROB-2 (sharpened; partly known). Does an abelian surface over a number field have infinitely many supersingular primes exactly when its geometric endomorphism ring is larger than Z; and in every dimension g >= 2, does an abelian variety with geometric endomorphism ring Z have only finitely many primes of non-Hodge–Witt reduction? Kumar–Mondal–Ross–Xue (arXiv:2609.17819) expect the finite side for generic surfaces; a conjecture of Joshi and Rajan (in Joshi, arXiv:1603.09404) expects infinitely many such primes for every abelian variety of dimension at least 2. The two expectations disagree exactly for endomorphism ring Z; we found no source noting this.
+- Candidate central question: CQ-FROB-2 (sharpened; partly known). Does an abelian surface over a number field have infinitely many supersingular primes exactly when its geometric endomorphism ring is larger than Z? Kumar–Mondal–Ross–Xue (arXiv:2609.17819) expect finitely many for generic surfaces; a conjecture of Joshi and Rajan (in Joshi, arXiv:1603.09404, Conj. 6.2.2(2), whose Remark 6.2.3(5) makes the prediction explicit) expects infinitely many for every abelian surface. The two expectations disagree exactly when the endomorphism ring is Z; we found no source noting this. Two propositions of the same paper are stated assuming that conjecture. For dimension g >= 3 we ask separately (our heuristic only): with endomorphism ring Z, are there only finitely many primes of p-rank at most g − 2?
 - Status: Round 2 of 3: Oort's formula checked against the source; a large computation (genus-2 curves, primes up to 20000) favours a finite count but with a heavier tail than predicted; new head CQ-FROB-2. Opened 2026-12-18.
 
 #### DEHN. Arithmetic of hyperbolic Dehn fillings (mathematics)
@@ -125,7 +125,7 @@ Since 2026-12-18 most of the engine's effort goes into a few theory wells, kept 
 - Lemma or result: For even p, the Galois group of the figure-eight fillings lies in W(B_n) (sign action of H^1(M(s); Z/2)), drops to W(D_n) for p = 2 mod 4, and for p = 0 mod 4 exactly on the integral points of a conic. *(proved (checked by two readers))*
 - Lemma or result: Dihedral norm law: the norm of the core trace is a binary form of degree (det K - 1)/2; observed on seven knots and reduced to a local computation on the A-curve. *(observed; reduction is a proof draft)*
 - Candidate central question: Q-DEHN-2. For every one-cusped hyperbolic 3-manifold and all but finitely many slopes, is the Galois group of the invariant trace field of the filling as large as the parity of the slope allows, with every drop explained by the Z/2 sign action and by squares of the dihedral norm forms? The generic part is what Hilbert irreducibility leads one to expect; the explanation of the drops is the part we add, so far tested on the figure-eight knot.
-- Status: Round 2 of 3: tested beyond the figure-eight knot (about 150 slopes of 5_2 and 6_1): every certified case has the full group; five small slopes are reducible, one of them through the field of the dihedral characters, which is the decisive open test (two further slopes queued). Two theorems of Garoufalidis–Jeon stated assuming Lehmer's conjecture appear to follow, for manifolds where the head holds, without it (our reading, to be checked). Opened 2026-12-18.
+- Status: Round 2 of 3: tested beyond the figure-eight knot (about 150 slopes of 5_2 and 6_1): every certified case has the full group; five small slopes are reducible, one of them through the field of the dihedral characters, which is the decisive open test (two further slopes queued). A theorem of Garoufalidis–Jeon stated assuming Lehmer's conjecture would follow without it for a manifold where irreducibility holds outside a finite set of slopes (checked by a second reader; this needs a stronger irreducibility clause than the head now states). Opened 2026-12-18.
 
 #### CHAR. What a character table determines (mathematics)
 
@@ -145,8 +145,8 @@ Since 2026-12-18 most of the engine's effort goes into a few theory wells, kept 
 - Lemma or result: A truncation with only two levels does not depend on its coefficients (they rescale time). *(proved (one line))*
 - Lemma or result: Zeitlin's and Galerkin's selection rules differ exactly at zeros of 6j symbols, so two schemes with the same modes can differ: one regular, one chaotic. *(computed exactly; general statement open)*
 - Lemma or result: The three-level truncation {2,3,4} of Euler's equation on the sphere (exact rational coefficients) has Darboux points whose Kovalevskaya exponents are not real; by Yoshida's theorem (as stated in the survey of Llibre and Tian, 2021) it is not algebraically integrable. A Ziglin-type monodromy test, computed by two independent numerical implementations, also points to meromorphic non-integrability; a validated (interval) version does not yet close. *(exponents exact; consequence checked once; monodromy numerical)*
-- Candidate central question: CQ-1. For conservative quadratic field equations whose symmetry splits their modes into levels, is a finite truncation meromorphically non-integrable exactly when its selection rules are not triangular? The triangular side is proved (above); first open cases: the truncation on levels {2,3,4}, and the single equation on levels {3,5}. Integrability of small resonant clusters depending on their topology is known (Bustamante–Kartashova; Harper–Bustamante–Nazarenko); the graded form, the drive graph and the scheme dependence are ours.
-- Candidate central question: Q35. The two-level truncation {3,5} is, up to scale, the only rotation-equivariant 'mutual rotation' of these two levels. Is it meromorphically non-integrable, with a positive Lyapunov exponent on a set of positive measure? A first finite question: does it have a Darboux point over the complex numbers?
+- Candidate central question: CQ-1. For conservative quadratic field equations whose symmetry splits their modes into levels, is every finite truncation whose selection rules are not triangular meromorphically non-integrable? On the triangular side every Lyapunov exponent is zero on every orbit (proved, above); whether triangular truncations are also meromorphically integrable is not proved. First cases: {2,3,4} (algebraic non-integrability shown, see above) and the single equation on levels {3,5}. Integrability of small resonant clusters depending on their topology is known (Bustamante–Kartashova; Harper–Bustamante–Nazarenko); the graded form, the drive graph and the scheme dependence are ours.
+- Candidate central question: Q35. The two-level truncation {3,5} is, up to scale, the only rotation-equivariant 'mutual rotation' of these two levels. Is it meromorphically non-integrable? A first finite question: does it have a Darboux point over the complex numbers? More generally, for which compact groups and pairs of irreducible representations is the mutual rotation integrable?
 - Status: Round 2 of 3: L5 checked twice (with its consequence narrowed); first non-integrability result for a non-triangular truncation ({2,3,4}, algebraic); sphere scan running. Opened 2026-12-18.
 
 #### TORIC. Equilibrium responses of reaction networks and toric fibres (science)
@@ -157,7 +157,7 @@ Since 2026-12-18 most of the engine's effort goes into a few theory wells, kept 
 - Lemma or result: Refuted by the engine: the earlier guess that the number of turns is bounded by the number of independent reactions alone. Two independent reactions already give at least four turns (certified by two methods), and with very unequal stoichiometric coefficients the number is unbounded (proof draft). *(refutation certified; unboundedness is a proof draft)*
 - Candidate central question: CQ-T1 (withdrawn 2026-12-18, settled by a short argument): in a bimolecular network the stoichiometric space has a basis of r reactions touching at most 4r species, the other species decouple, and the known Khovanskii fewnomial bound in the number of species then bounds the number of turns by a function of r. What remains is the size of the bound, which sits next to the open question of polynomial fewnomial bounds; the well is looking for a new head.
 - Candidate central question: CQ-T3 (new head, round 9). Does every coordinate on a one-dimensional moment-map fibre of a positive toric variety with s species change direction at most s − 3 times? Equivalently: does every fitted value of a log-linear model with s cells change direction at most s − 3 times as one cell count grows? Reached at s = 6; tested only with two conservation laws, where a Descartes-type rule (proved when the sign sequence changes at most once) is conjectured. Close to the general question of Descartes rules for polynomial systems, so at best a sharpening for this structured class.
-- Status: Round 2 of 3: new head CQ-T3 after the first two were refuted or settled; certified searches queued. Opened 2026-12-18.
+- Status: Round 2 of 3: new head CQ-T3 (evidence only with two conservation laws so far; its two-law case TC7 is the testable core); certified searches queued. Opened 2026-12-18.
 
 #### DRIVE. Stability of driven continuum quantum matter (science)
 
@@ -434,6 +434,10 @@ Second sealed set, 10 conjectures across number theory, combinatorics, graphs an
 
 **2026-12-18.** Round 9 (second round of the six theory wells). Second checks done for lemmas in all six wells; Oort's dimension formula, the Galois-group discriminant identity and the sign formula of TORIC are now checked by two readers. New heads: FROB asks whether abelian surfaces have infinitely many supersingular primes exactly when their endomorphism ring is larger than Z (two published expectations disagree there); TORIC asks whether fibre coordinates turn at most s − 3 times (s species). TRUNC: {2,3,4} is not algebraically integrable (non-real Kovalevskaya exponents). DEHN: five small reducible slopes found for 5_2 and 6_1; a decisive test is queued. DRIVE: the heating constant holds for two and three particles. A scouting pass over old data tables gave no candidate. No candidate in the lists above changed.
 
+**2026-12-18.** Correction to 2026-12-18 (round 8 entry): "the easy direction of its central question is proved" overstated it. What is proved is that triangular truncations have zero Lyapunov exponents on every orbit; that they are meromorphically integrable is not proved. CQ-1 now asks only the non-triangular direction.
+
+**2026-12-18.** Opposing re-score of the round-9 heads: CQ-FROB-2 restricted to abelian surfaces survives; the rest were narrowed (CQ-1 one-way, Q35 without its Lyapunov clause, CQ-T3 resting on two conservation laws, one of the three dependence leads not confirmed). Two entries from one preprint added to Errors found in the literature (LE-5 confirmed, LE-6 unresolved).
+
 ## Problem Awards
 
 **Problem Awards.** Awards ranging from US$1 up to US$1,000,000 are offered for new conjectures that prove to be problems of lasting depth. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and whether an award is given, and its amount, is decided by the importance of the problem.
@@ -479,6 +483,17 @@ Errors in outside sources found during audits, novelty searches and independent 
 - Found: 2026-12-18
 - Links: [Issue #2](https://github.com/Edward388/problem-web/issues/2) · [Paper (Numdam)](http://www.numdam.org/item/CM_1989__72_2_165_0/)
 
+### LE-5. Conjecture 6.2.2(1) of Joshi's preprint, as printed, fails for curves and for the projective plane
+
+- Source: K. Joshi, arXiv:1603.09404v4 (November 2026). Conjecture 6.2.2(1), p. 26.
+- Kind: mathematical error
+- What it says: "Let X/K be any smooth, projective variety of dimension n over a number field K, then (1) there exists infinitely many primes p of K such that X has non-Hodge-Witt reduction at p."
+- What we found: As printed, part (1) fails for every curve and for P^2, by the paper's own Prop. 2.2.4(2) (every smooth projective curve in characteristic p is Hodge-Witt) and Thm 4.4.3 (a Fano surface has ordinary reduction at almost all primes). Part (2) carries the hypothesis H^n(X, O_X) ≠ 0, which part (1) appears to be missing. This reads as a slip in wording, not a mistaken belief.
+- Evidence: The preprint opened and read by two independent readers; the failure follows from the paper's own Prop. 2.2.4(2) and Thm 4.4.3.
+- Status: confirmed
+- Found: 2026-12-18
+- Links: [Issue #5](https://github.com/Edward388/problem-web/issues/5) · [Paper (arXiv)](https://arxiv.org/abs/1603.09404)
+
 ### Unresolved discrepancies
 
 ### LE-3. Similarity exponent for θ_t = H(θ) θ_x: 1.17712 vs 1.1808
@@ -502,6 +517,17 @@ Errors in outside sources found during audits, novelty searches and independent 
 - Status: unresolved discrepancy
 - Found: 2026-12-14
 - Links: [Issue #4](https://github.com/Edward388/problem-web/issues/4)
+
+### LE-6. "Positive density" in the introduction of Joshi's preprint against "infinitely many" in its Conjecture 6.2.2(2)
+
+- Source: K. Joshi, arXiv:1603.09404v4 (November 2026). Introduction, p. 4, and Conjecture 6.2.2(2), p. 26.
+- Kind: numerical mismatch
+- What it says: The introduction states the conjecture "for a positive density of primes p of K"; the formal Conjecture 6.2.2(2) says "infinitely many primes".
+- What we found: The two statements differ (confirmed from the text). The positive-density version appears false for E × E with E a non-CM elliptic curve over Q, where non-Hodge-Witt reduction means E is supersingular, and supersingular primes of a non-CM elliptic curve have density zero.
+- Evidence: Text mismatch read by one of our readers; the density-zero fact is reported in other sources (e.g. Kumar–Mondal–Ross–Xue, arXiv:2609.17819) and its original proof was not opened by us, so this stays unresolved.
+- Status: unresolved discrepancy
+- Found: 2026-12-18
+- Links: [Issue #6](https://github.com/Edward388/problem-web/issues/6) · [Paper (arXiv)](https://arxiv.org/abs/1603.09404)
 
 ## Archive
 
