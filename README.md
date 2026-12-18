@@ -353,6 +353,8 @@ Second sealed set, 10 conjectures across number theory, combinatorics, graphs an
 
 **2026-12-18.** New section *Errors found in the literature*. First entry: the bond-percolation polynomial printed for the bow-tie (b) lattice in Ziff and Scullard (2006, [arXiv:cond-mat/0610813](https://arxiv.org/abs/cond-mat/0610813)) has two signs reversed: as printed, its roots in [0,1] are 0.535030 and 0.868906, not the printed threshold 0.533213. Re-derived by our own code from the paper's criterion, in exact arithmetic, with rows (a) and (d) of the same table reproduced as controls; the derived polynomial (with − p¹⁰ − p¹¹) has the single root 0.533213. The same polynomial appears in Wikipedia's "Percolation threshold"; we did not raise it there, because Wikipedia's "No original research" policy keeps corrections resting on our own derivation out of articles. Journal version not opened. [Issue #1](https://github.com/Edward388/problem-web/issues/1).
 
+**2026-12-18.** *Errors found in the literature* is now a separate, growing record on its own page ([conjectures/errors.html](conjectures/errors.html)), linked from this page: each entry gives the source with version, kind of error, what the source says, what we found, evidence, status and an issue labelled `literature-error`. Two confirmed entries (the bow-tie (b) sign error; a Wikipedia sentence on supersingular primes of abelian varieties whose cited source, Elkies 1989, is about elliptic curves only) and two unresolved discrepancies (a similarity exponent of Eggers–Fontelos 2020; an unsupported strict inequality in Bomze–Schachinger–Ullrich 2018).
+
 ## Problem Awards
 
 **Problem Awards.** Awards ranging from US$1 up to US$1,000,000 are offered for new conjectures that prove to be problems of lasting depth. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and whether an award is given, and its amount, is decided by the importance of the problem.
@@ -372,15 +374,55 @@ How awards are decided, in full: [AWARDS.md](https://github.com/Edward388/proble
 
 ## Errors found in the literature
 
-Our independence rule: values and statements that our work relies on are recomputed or re-derived by our own code rather than taken on trust. When a published value disagrees with our check, and our check holds up under a second method, it is recorded here.
+Errors in outside sources found during audits, novelty searches and independent checks. *Confirmed* only when the original was opened and the error confirmed by a derivation or two independent implementations or readings; otherwise listed as an *unresolved discrepancy*. Conflicts between heuristics are not listed. Our own mistakes are Corrections in the Log. Issues carry the label `literature-error`.
 
-### LE-1. Sign error in the bow-tie (b) bond-percolation polynomial (Ziff–Scullard 2006)
+### Confirmed
 
-R. M. Ziff and C. R. Scullard, Exact bond percolation thresholds in two dimensions, J. Phys. A 39 (2006) 15083, arXiv:cond-mat/0610813. Found 2026-12-18.
+### LE-1. Sign error in the bow-tie (b) bond-percolation polynomial
 
-The polynomial printed for lattice (b), 1 − p − 2p³ − 4p⁴ − 4p⁵ + 15p⁶ + 13p⁷ − 36p⁸ + 19p⁹ + p¹⁰ + p¹¹ = 0, has its roots in [0,1] at 0.535030 and 0.868906, not at the printed threshold 0.533213. We derived the polynomial again from the paper's own criterion (P(all three terminals connected) = P(no two connected) on one cell), in exact integer arithmetic, and obtained the same polynomial with − p¹⁰ − p¹¹, whose only root in [0,1] is 0.533213. So the printed value is right and two signs are reversed in print. The same code reproduces rows (a) and (d) of the paper's table exactly. The journal version was not opened. The same polynomial appears in the Wikipedia article "Percolation threshold". We did not raise it on Wikipedia: its policy "No original research" keeps a correction that rests on our own derivation out of articles until a published source states it. This was found by the independence rule: values our work relies on are recomputed by our own code instead of being taken from the literature.
+- Source: R. M. Ziff and C. R. Scullard, Exact bond percolation thresholds in two dimensions, J. Phys. A 39 (2006) 15083, arXiv:cond-mat/0610813 (arXiv TeX source; journal version not opened). The same polynomial is in Wikipedia, "Percolation threshold", revision 1388832506 (2026-11-30).
+- Kind: mathematical error
+- What it says: p_c = 0.533213 with 1 − p − 2p³ − 4p⁴ − 4p⁵ + 15p⁶ + 13p⁷ − 36p⁸ + 19p⁹ + p¹⁰ + p¹¹ = 0.
+- What we found: As printed, the polynomial has f(1) = 3 and roots 0.535030 and 0.868906 in [0,1], not 0.533213. Derived again from the paper's own criterion, the polynomial ends − p¹⁰ − p¹¹ and has the single root 0.533213 in [0,1]: the value is right, two signs are reversed.
+- Evidence: Exact derivation from the paper's criterion (integer arithmetic), with rows (a) and (d) of the same table reproduced as controls; a separate search over coefficient changes found the same correction.
+- Status: confirmed
+- Found: 2026-12-18
+- Links: [Issue #1](https://github.com/Edward388/problem-web/issues/1) · [Derivation code](engine/literature-errors/bowtie-b/README.md) · [Paper](https://arxiv.org/abs/cond-mat/0610813)
 
-[GitHub issue #1](https://github.com/Edward388/problem-web/issues/1) · [Derivation code and output](engine/literature-errors/bowtie-b/README.md) · [Paper (arXiv)](https://arxiv.org/abs/cond-mat/0610813)
+### LE-2. Wikipedia's sentence on supersingular primes of abelian varieties and its citation
+
+- Source: Wikipedia, "Supersingular prime (algebraic number theory)", revision 1388679543 (2026-11-29); cited source N. D. Elkies, Supersingular primes for elliptic curves over real number fields, Compositio Math. 72 (1989) 165–172.
+- Kind: citation does not support the claim
+- What it says: "It is conjectured that every abelian variety over a number field has infinitely many supersingular primes, but this is known only in special cases", citing Elkies (1989).
+- What we found: Elkies (1989) is about elliptic curves only (theorem: an elliptic curve over a number field with a real embedding has infinitely many supersingular primes). It does not mention abelian varieties of higher dimension and states no conjecture about them. We make no claim about the conjecture itself, only that this source does not contain it.
+- Evidence: The paper (Numdam PDF) opened and read in full by two independent readers.
+- Status: confirmed
+- Found: 2026-12-18
+- Links: [Issue #2](https://github.com/Edward388/problem-web/issues/2) · [Paper (Numdam)](http://www.numdam.org/item/CM_1989__72_2_165_0/)
+
+### Unresolved discrepancies
+
+### LE-3. Similarity exponent for θ_t = H(θ) θ_x: 1.17712 vs 1.1808
+
+- Source: J. Eggers and M. A. Fontelos, Nonlinearity 33 (2020) 325 (author copy), their eq. (7).
+- Kind: numerical discrepancy
+- What it says: α = 1.17712.
+- What we found: Our computation gives 1.1807777 (log grids N = 1024 to 8192); Wang, Lai, Gómez-Serrano and Buckmaster (arXiv:2201.06780) report 1.1808 ± 0.00005, which agrees with ours. Cause of the difference not identified; we do not call it an error.
+- Evidence: Our code in the PDE-N2 / PDE-D2 reproduce folders; the published value of arXiv:2201.06780.
+- Status: unresolved discrepancy
+- Found: 2026-12-17
+- Links: [Issue #3](https://github.com/Edward388/problem-web/issues/3) · [Our computation](engine/reproduce/PDE-D2/results/d2_check_summary.md)
+
+### LE-4. "The basis necessarily is smaller than two" for the growth of ESS counts
+
+- Source: I. M. Bomze, W. Schachinger and R. Ullrich (2018), Section 1.2.
+- Kind: argument does not support the claim
+- What it says: "so that the basis necessarily is smaller than two", with a Sperner-type justification.
+- What we found: The Sperner-type bound C(n, ⌊n/2⌋) satisfies C(n, ⌊n/2⌋)^(1/n) → 2, so the stated argument gives γ ≤ 2, not γ < 2; Broom (2000) and Bishop–Broom–Southwell (2019) state only γ ≤ 2. We do not know whether the authors had another argument.
+- Evidence: Elementary computation of the limit; the passage read in the paper.
+- Status: unresolved discrepancy
+- Found: 2026-12-14
+- Links: [Issue #4](https://github.com/Edward388/problem-web/issues/4)
 
 ## Archive
 
