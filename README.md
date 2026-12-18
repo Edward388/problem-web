@@ -116,7 +116,7 @@ Since 2026-12-18 most of the engine's effort goes into a few theory wells, kept 
 - Lemma or result: Under rule W, for every dimension g >= 2 the non-ordinary stratum has exponent exactly 1 and every deeper stratum at least 3/2. *(proved (formula checked against Oort and Pries, arXiv:1806.04654))*
 - Candidate central question: FROB-1 (head after the opposing attack). For abelian varieties over Q with trivial geometric endomorphism ring, does the density over F_p of each Newton stratum, and the frequency of that stratum among the reductions of one variety, decay like p^-(codim - kappa/2), with kappa an explicit count read off the Newton polygon? The infinitude of non-ordinary primes sits at exponent exactly 1 and cannot be tested by computation; finiteness of supersingular primes for generic g > 1 is stated as expected by Kumar–Mondal–Ross–Xue (arXiv:2609.17819). This is a Lang–Trotter/Katz-type question; the exponent law is the part we add.
 - Candidate central question: CQ-FROB-2 (sharpened; partly known). Does an abelian surface over a number field have infinitely many supersingular primes exactly when its geometric endomorphism ring is larger than Z? Kumar–Mondal–Ross–Xue (arXiv:2609.17819) expect finitely many for generic surfaces; a conjecture of Joshi and Rajan (in Joshi, arXiv:1603.09404, Conj. 6.2.2(2), whose Remark 6.2.3(5) makes the prediction explicit) expects infinitely many for every abelian surface. The two expectations disagree exactly when the endomorphism ring is Z; we found no source noting this. Two propositions of the same paper are stated assuming that conjecture. For dimension g >= 3 we ask separately (our heuristic only): with endomorphism ring Z, are there only finitely many primes of p-rank at most g − 2?
-- Status: Round 2 of 3: Oort's formula checked against the source; a large computation (genus-2 curves, primes up to 20000) favours a finite count but with a heavier tail than predicted; new head CQ-FROB-2. Opened 2026-12-18.
+- Status: Closed after three rounds (2026-12-18). Its best question, CQ-FROB-2 for abelian surfaces, is kept; the knot side continues in the new well KNOTARITH. Opened 2026-12-18.
 
 #### DEHN. Arithmetic of hyperbolic Dehn fillings (mathematics)
 
@@ -124,8 +124,8 @@ Since 2026-12-18 most of the engine's effort goes into a few theory wells, kept 
 - Lemma or result: A closed formula for the core-trace polynomial of the fillings of the figure-eight knot (Dickson polynomials), obtained two ways. *(proof draft)*
 - Lemma or result: For even p, the Galois group of the figure-eight fillings lies in W(B_n) (sign action of H^1(M(s); Z/2)), drops to W(D_n) for p = 2 mod 4, and for p = 0 mod 4 exactly on the integral points of a conic. *(proved (checked by two readers))*
 - Lemma or result: Dihedral norm law: the norm of the core trace is a binary form of degree (det K - 1)/2; observed on seven knots and reduced to a local computation on the A-curve. *(observed; reduction is a proof draft)*
-- Candidate central question: Q-DEHN-2. For every one-cusped hyperbolic 3-manifold and all but finitely many slopes, is the Galois group of the invariant trace field of the filling as large as the parity of the slope allows, with every drop explained by the Z/2 sign action and by squares of the dihedral norm forms? The generic part is what Hilbert irreducibility leads one to expect; the explanation of the drops is the part we add, so far tested on the figure-eight knot.
-- Status: Round 2 of 3: tested beyond the figure-eight knot (about 150 slopes of 5_2 and 6_1): every certified case has the full group; five small slopes are reducible, one of them through the field of the dihedral characters, which is the decisive open test (two further slopes queued). A theorem of Garoufalidis–Jeon stated assuming Lehmer's conjecture would follow without it for a manifold where irreducibility holds outside a finite set of slopes (checked by a second reader; this needs a stronger irreducibility clause than the head now states). Opened 2026-12-18.
+- Candidate central question: Q-DEHN-2 (reworded, round 10). For every one-cusped hyperbolic 3-manifold, is the filling polynomial (with its cyclotomic part removed) irreducible for all but finitely many slopes, with the largest Galois group its visible symmetries allow: the full hyperoctahedral or its index-2 subgroup according to the parity of the slope and to a square condition read off the A-polynomial? The generic part is what Hilbert irreducibility leads one to expect; the description of the exceptions is the part we add. Tested on the knots 4_1, 5_2 and 6_1; if it holds for a manifold, a theorem of Garoufalidis–Jeon stated assuming Lehmer's conjecture holds for it without that assumption (checked by two readers).
+- Status: Closed after three rounds (2026-12-18); merged into the new well KNOTARITH. Q-DEHN-2 is kept; checks of three further slopes are still running. Opened 2026-12-18.
 
 #### CHAR. What a character table determines (mathematics)
 
@@ -135,7 +135,7 @@ Since 2026-12-18 most of the engine's effort goes into a few theory wells, kept 
 - Lemma or result: Equal counts on all closed 3-manifolds do not imply equal character tables (order 147), combining Naidu (arXiv:math/0605530) and Davydov (arXiv:0908.1044). *(reported in these sources; our own check pending)*
 - Candidate central question: CQ-A (revised after the novelty check). For finite groups G and H without twist: if their homomorphism counts agree on every closed Seifert-fibred 3-manifold, do they agree on every closed 3-manifold, and does that happen only when the Drinfeld centres of G and H are braided equivalent? Known around it: modular data determines the invariants of all Seifert manifolds (Hansen, arXiv:math/0111057, with Bonderson et al., arXiv:1805.05736); with twists, equal modular data does not determine the theory (Mignard–Schauenburg, arXiv:1708.02796) and a closed non-Seifert manifold separates such theories (Luo–Tian, arXiv:2609.33231, not yet refereed); whether equal modular data forces equivalent centres is Mignard–Schauenburg's Question 5.1. The untwisted counting question across different groups is the part we add. A lemma in progress (proof draft) says modular data also fix the invariants of all graph manifolds, so a difference could only come from a manifold with a hyperbolic piece.
 - Candidate central question: CQ-B (sharpened from Brauer's question). Do the character table and the power maps determine the probability that k random elements generate the group? Proved for nilpotent groups. For solvable groups it reduces to whether the table sees the orders of the first cohomology groups of the complemented chief factors (reduction checked once; it agrees with the published formulas in Lucchini et al., arXiv:1701.03346, and Garonzi–Dias, arXiv:1811.02996); the table alone does not.
-- Status: Round 1 of 3; group-library computations queued. Opened 2026-12-18.
+- Status: Round 3 of 3, extended by one round: new lemmas (checked once) turn the first open part of CQ-A into a finite computation with modular data, which is the test of round 11. Opened 2026-12-18.
 
 #### TRUNC. What finite truncations of continuum equations inherit (science)
 
@@ -147,7 +147,7 @@ Since 2026-12-18 most of the engine's effort goes into a few theory wells, kept 
 - Lemma or result: The three-level truncation {2,3,4} of Euler's equation on the sphere (exact rational coefficients) has Darboux points whose Kovalevskaya exponents are not real; by Yoshida's theorem (as stated in the survey of Llibre and Tian, 2021) it is not algebraically integrable. A Ziglin-type monodromy test, computed by two independent numerical implementations, also points to meromorphic non-integrability; a validated (interval) version does not yet close. *(exponents exact; consequence checked once; monodromy numerical)*
 - Candidate central question: CQ-1. For conservative quadratic field equations whose symmetry splits their modes into levels, is every finite truncation whose selection rules are not triangular meromorphically non-integrable? On the triangular side every Lyapunov exponent is zero on every orbit (proved, above); whether triangular truncations are also meromorphically integrable is not proved. First cases: {2,3,4} (algebraic non-integrability shown, see above) and the single equation on levels {3,5}. Integrability of small resonant clusters depending on their topology is known (Bustamante–Kartashova; Harper–Bustamante–Nazarenko); the graded form, the drive graph and the scheme dependence are ours.
 - Candidate central question: Q35. The two-level truncation {3,5} is, up to scale, the only rotation-equivariant 'mutual rotation' of these two levels. Is it meromorphically non-integrable? A first finite question: does it have a Darboux point over the complex numbers? More generally, for which compact groups and pairs of irreducible representations is the mutual rotation integrable?
-- Status: Round 2 of 3: L5 checked twice (with its consequence narrowed); first non-integrability result for a non-triangular truncation ({2,3,4}, algebraic); sphere scan running. Opened 2026-12-18.
+- Status: Closed after three rounds (2026-12-18); merged into the new well FLOW, which also finishes the {2,3,4} proof and the {3,5} Darboux-point computation. Opened 2026-12-18.
 
 #### TORIC. Equilibrium responses of reaction networks and toric fibres (science)
 
@@ -157,7 +157,7 @@ Since 2026-12-18 most of the engine's effort goes into a few theory wells, kept 
 - Lemma or result: Refuted by the engine: the earlier guess that the number of turns is bounded by the number of independent reactions alone. Two independent reactions already give at least four turns (certified by two methods), and with very unequal stoichiometric coefficients the number is unbounded (proof draft). *(refutation certified; unboundedness is a proof draft)*
 - Candidate central question: CQ-T1 (withdrawn 2026-12-18, settled by a short argument): in a bimolecular network the stoichiometric space has a basis of r reactions touching at most 4r species, the other species decouple, and the known Khovanskii fewnomial bound in the number of species then bounds the number of turns by a function of r. What remains is the size of the bound, which sits next to the open question of polynomial fewnomial bounds; the well is looking for a new head.
 - Candidate central question: CQ-T3 (new head, round 9). Does every coordinate on a one-dimensional moment-map fibre of a positive toric variety with s species change direction at most s − 3 times? Equivalently: does every fitted value of a log-linear model with s cells change direction at most s − 3 times as one cell count grows? Reached at s = 6; tested only with two conservation laws, where a Descartes-type rule (proved when the sign sequence changes at most once) is conjectured. Close to the general question of Descartes rules for polynomial systems, so at best a sharpening for this structured class.
-- Status: Round 2 of 3: new head CQ-T3 (evidence only with two conservation laws so far; its two-law case TC7 is the testable core); certified searches queued. Opened 2026-12-18.
+- Status: Closed after three rounds (2026-12-18): its heads were refuted, settled by a short argument, or reduced to a structured case next to the open question of Descartes rules for polynomial systems. Opened 2026-12-18.
 
 #### DRIVE. Stability of driven continuum quantum matter (science)
 
@@ -166,7 +166,7 @@ Since 2026-12-18 most of the engine's effort goes into a few theory wells, kept 
 - Lemma or result: For one particle, the heating time grows like exp(kappa sqrt(omega)), with kappa set by how far the couplings extend analytically into the complex plane; for couplings of finite smoothness only polynomially (close to known high-energy ionisation asymptotics). *(proof draft; checked numerically by two methods)*
 - Lemma or result: For two and three bosons on a ring, the heating-rate tails follow the same constant as one particle for three different drives (computed exactly up to sqrt(omega) about 12), so no collective many-body route is visible in that range. *(computed; N <= 3 only)*
 - Candidate central question: DRIVE-C1' (corrected). For nonrelativistic quantum gases at fixed density with real-analytic one- and two-body couplings and a periodic drive of frequency omega, is the heating time exp((kappa* + o(1)) sqrt(omega)) uniformly in the number of particles, with kappa* = 2 min(a1, b2/sqrt 2) set by the analyticity widths of the one-body (a1) and pair (b2) couplings, while one coupling of finite smoothness gives only polynomial protection? Supported for up to three particles; for entire couplings higher-order processes may change the exponent (heuristic, to be tested).
-- Status: Round 2 of 3: head corrected; larger three-particle runs queued. Opened 2026-12-18.
+- Status: Closed after three rounds (2026-12-18); merged into the new well FLOW. The part 'uniform in the number of particles' could not be tested beyond three particles. Opened 2026-12-18.
 
 This list is updated continuously. Every candidate here, including the Top, can be removed at any time if it is refuted, already solved in the literature, settled by a short argument, or its statement fails. If a candidate turns out to have been posed before and is still open, it is not removed: it moves to Collected and is credited to whoever posed it first. Each removal, move or revision is listed under Refuted and withdrawn and dated in the Log. Errors we find in published work while checking candidates — a wrong formula, a number that does not match, a citation that does not support its claim — are recorded separately under [Errors found in the literature](#errors-found-in-the-literature).
 
@@ -438,6 +438,10 @@ Second sealed set, 10 conjectures across number theory, combinatorics, graphs an
 
 **2026-12-18.** Opposing re-score of the round-9 heads: CQ-FROB-2 restricted to abelian surfaces survives; the rest were narrowed (CQ-1 one-way, Q35 without its Lyapunov clause, CQ-T3 resting on two conservation laws, one of the three dependence leads not confirmed). Two entries from one preprint added to Errors found in the literature (LE-5 confirmed, LE-6 unresolved).
 
+**2026-12-18.** LE-6 moved from unresolved discrepancy to confirmed: the density-zero theorem it relies on (Hui, arXiv:2504.08088, Thm 1.1) was opened and read, and the preprint text was compared by a second reader.
+
+**2026-12-18.** Round 10 closed (third and last round of the first six theory wells). After an opposing re-score, CQ-FROB-2 for abelian surfaces is the first question to reach the level of 15 on our 22-point scale of Millennium-type properties; none reaches the aim. Decisions: FROB and DEHN merged into a new well on the arithmetic of knot character varieties (KNOTARITH); TRUNC and DRIVE merged into a new well on chaos and complex-time singularities of truncated and driven flows (FLOW); TORIC closed; CHAR continues one round. A scouting pass took six recent major theorems and asked the question born exactly where each proof stops. No candidate in the lists above changed.
+
 ## Problem Awards
 
 **Problem Awards.** Awards ranging from US$1 up to US$1,000,000 are offered for new conjectures that prove to be problems of lasting depth. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and whether an award is given, and its amount, is decided by the importance of the problem.
@@ -494,6 +498,17 @@ Errors in outside sources found during audits, novelty searches and independent 
 - Found: 2026-12-18
 - Links: [Issue #5](https://github.com/Edward388/problem-web/issues/5) · [Paper (arXiv)](https://arxiv.org/abs/1603.09404)
 
+### LE-6. "Positive density" in the introduction of Joshi's preprint against "infinitely many" in its Conjecture 6.2.2(2)
+
+- Source: K. Joshi, arXiv:1603.09404v4 (November 2026). Introduction, p. 4, and Conjecture 6.2.2(2), p. 26.
+- Kind: mathematical error (a paraphrase that changes the claim)
+- What it says: The introduction states the conjecture "for a positive density of primes p of K"; the formal Conjecture 6.2.2(2) says "infinitely many primes".
+- What we found: The introduction (p. 4) states part (2) for "a positive density of primes p of K"; the formal Conjecture 6.2.2(2) says "infinitely many primes". The positive-density version is false: for A = E × E with E a non-CM elliptic curve over Q (so H^2(A, O) ≠ 0), non-Hodge-Witt reduction means p-rank 0, that is, E supersingular (the paper's Prop. 4.2.1 and the proof of Prop. 6.3.1(1)), and the supersingular primes of a non-CM abelian variety have density zero (Hui, arXiv:2504.08088, Thm 1.1).
+- Evidence: The preprint text read by two independent readers (introduction and Conjecture 6.2.2 compared verbatim); Hui's theorem opened and read; the derivation checked by two readers.
+- Status: confirmed
+- Found: 2026-12-18
+- Links: [Issue #6](https://github.com/Edward388/problem-web/issues/6) · [Hui (arXiv)](https://arxiv.org/abs/2504.08088) · [Paper (arXiv)](https://arxiv.org/abs/1603.09404)
+
 ### Unresolved discrepancies
 
 ### LE-3. Similarity exponent for θ_t = H(θ) θ_x: 1.17712 vs 1.1808
@@ -517,17 +532,6 @@ Errors in outside sources found during audits, novelty searches and independent 
 - Status: unresolved discrepancy
 - Found: 2026-12-14
 - Links: [Issue #4](https://github.com/Edward388/problem-web/issues/4)
-
-### LE-6. "Positive density" in the introduction of Joshi's preprint against "infinitely many" in its Conjecture 6.2.2(2)
-
-- Source: K. Joshi, arXiv:1603.09404v4 (November 2026). Introduction, p. 4, and Conjecture 6.2.2(2), p. 26.
-- Kind: numerical mismatch
-- What it says: The introduction states the conjecture "for a positive density of primes p of K"; the formal Conjecture 6.2.2(2) says "infinitely many primes".
-- What we found: The two statements differ (confirmed from the text). The positive-density version appears false for E × E with E a non-CM elliptic curve over Q, where non-Hodge-Witt reduction means E is supersingular, and supersingular primes of a non-CM elliptic curve have density zero.
-- Evidence: Text mismatch read by one of our readers; the density-zero fact is reported in other sources (e.g. Kumar–Mondal–Ross–Xue, arXiv:2609.17819) and its original proof was not opened by us, so this stays unresolved.
-- Status: unresolved discrepancy
-- Found: 2026-12-18
-- Links: [Issue #6](https://github.com/Edward388/problem-web/issues/6) · [Paper (arXiv)](https://arxiv.org/abs/1603.09404)
 
 ## Archive
 
