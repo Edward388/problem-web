@@ -84,7 +84,7 @@ candidate later refuted is not deleted: its status becomes **refuted** and the c
 
 ### The engine's list, first edition (December 2026)
 
-In 1900 Hilbert asked of a good problem that it be clear enough to explain to “the first man whom you meet on the street”, “difficult in order to entice us, yet not completely inaccessible”, and “a guide post on the mazy paths to hidden truths”. He gave definite problems from several branches and one on the axioms of physics, and closed with a general problem. This list follows that pattern: definite problems from mathematics and from mathematics that comes from science, chosen from the engine's Top and Wildcards by those three criteria, and three programmes that join them. Every item is a candidate: it may be refuted or found in the literature, and then it leaves the list with the reason recorded.
+In 1900 Hilbert asked of a good problem that it be clear enough to explain to “the first man whom you meet on the street”, “difficult in order to entice us, yet not completely inaccessible”, and “a guide post on the mazy paths to hidden truths”. He gave definite problems from several branches and one on the axioms of physics, and closed with a general problem. This list follows that pattern: definite problems from mathematics and from mathematics that comes from science, chosen from the engine's Top and Wildcards by those three criteria, and three programmes that join them. Every item is a candidate: it may be refuted or found in the literature, and then it leaves the list with the reason recorded. Three of the five problems (NR-W1p, AG-D4, WKL-1) come from one programme, P1, whose extension the engine stopped on 2026-12-18 after finding that it had drifted towards log-concavity questions; the next edition will draw on the theory wells.
 
 Problems
 
@@ -100,14 +100,68 @@ Programmes
   - Not yet asked: Rank 4 and beyond: does the first failure of log-concavity of Z (and of the Kazhdan–Lusztig Poincaré polynomials S_v; for Weyl groups, intersection cohomology of Schubert varieties) in a Coxeter group depend only on its rank-3 parabolic subgroups?
   - Not yet asked: Kazhdan–Lusztig polynomials of matroids and of Coxeter intervals: is there a common index where log-concavity first fails (for Whitney numbers of the second kind a failure is known at index 73), and is it determined by a finite list of minimal patterns?
   - Not yet asked: Closed obstruction list as a shape: for which graded sequences attached to a combinatorial geometry is the set of minimal non-log-concave objects finite?
-- **P2. Extremal structure of quantum ground states on graphs** (science; candidates: AKLT-K). For frustration-free quantum Hamiltonians on graphs, which graph has the smallest spectral gap, and at which degree does the worst object stop being a finite graph and become an infinite lattice (for AKLT, numerically between degree 3 and 4)? This is the finite, computable side of the gap question for quantum spin systems.
-  - Not yet asked: Along the spin-1 bilinear–biquadratic angle, which graph is worst, and how many distinct worst graphs appear (round-5 S3a)?
-  - Not yet asked: For AKLT models of maximum degree at most 4, is there a uniform gap over all finite graphs, and is the infimum attained by a finite graph?
-  - Not yet asked: At which degree does the worst object for a frustration-free quantum Hamiltonian stop being a finite graph?
 - **P3. Finite shadows of ideal fluids** (science; candidates: ZEITLIN-4). For matrix and finite-mode models of the equations of fluids, at exactly which size do integrability, mixing or universality begin, and how do these thresholds pass to the continuum? In the spirit of Hilbert's sixth problem, which asks for “the limiting processes ... which lead from the atomistic view to the laws of motion of continua”, here from finite models to the continuum.
   - Not yet asked: Zeitlin's model on the torus and Galerkin truncations of 2D Navier–Stokes: the exact size at which integrability is lost.
   - Not yet asked: Sharpen Bedrossian–Punshon-Smith (arXiv:2106.13748, Theorem 1.1: Galerkin truncations of the 2D Navier–Stokes equations on rectangular tori with hypoelliptic additive stochastic forcing have a positive top Lyapunov exponent at sufficiently small viscosity once N ≥ 392; the authors expect much smaller N to suffice): is the true threshold a small explicit number?
   - Not yet asked: Truncation threshold as a shape: for which finite-mode models of continuum equations is there an exact size where a qualitative property (integrability, mixing, blow-up) begins?
+
+### Theory wells
+
+Since 2026-12-18 most of the engine's effort goes into a few theory wells, kept open for several rounds. *Proved* = checked by at least two readers; *checked once* = one reader; *proof draft* = not yet checked. Candidate central questions here are not yet candidates.
+
+#### FROB. Frobenius statistics of abelian varieties (mathematics)
+
+- Asks: For a fixed abelian variety over Q with no extra endomorphisms, how often, as p varies, does its reduction lie in each Newton stratum (ordinary, non-ordinary, ..., supersingular)? Published heuristics give different answers for the same question; the well looks for the rule behind them.
+- Lemma or result: A counting rule ("rule W": one factor 1/p per p-adic digit a condition on the Frobenius polynomial demands, 1/sqrt(p) for the trace) that reproduces every published prediction we opened (Lang–Trotter, Katz, Bayer–González, Fouvry–Murty, Achter–Howe). This is a heuristic, not a theorem. *(heuristic)*
+- Lemma or result: Under rule W, for every dimension g >= 2 the non-ordinary stratum has exponent exactly 1 and every deeper stratum at least 3/2. *(checked once; one input (Oort's dimension formula for Newton strata) used from memory, source not yet opened)*
+- Candidate central question: CQ-FROB-1. For every abelian variety over Q with trivial geometric endomorphism ring, is the frequency of each Newton polygon at p governed by the proportion of F_p-points of the moduli space in that Newton stratum, so that in every dimension g >= 2 exactly the non-ordinary stratum occurs infinitely often and every deeper stratum only finitely often? (The supersingular half is stated as expected by Kumar–Mondal–Ross–Xue, arXiv:2609.17819; the exponent rule and the dichotomy are the part we add.)
+- Status: Round 1 of 3: dictionary built; counts over F_p and over Q under way; opposing re-score pending. Opened 2026-12-18.
+
+#### DEHN. Arithmetic of hyperbolic Dehn fillings (mathematics)
+
+- Asks: How do the number fields and Galois groups attached to the Dehn fillings M(s) of a cusped hyperbolic 3-manifold vary with the slope s, and what explains the exceptions?
+- Lemma or result: A closed formula for the core-trace polynomial of the fillings of the figure-eight knot (Dickson polynomials), obtained two ways. *(proof draft)*
+- Lemma or result: For even p, the Galois group of the figure-eight fillings lies in W(B_n) (sign action of H^1(M(s); Z/2)), drops to W(D_n) for p = 2 mod 4, and for p = 0 mod 4 exactly on the integral points of a conic. *(proof draft; one classical identity checked numerically)*
+- Lemma or result: Dihedral norm law: the norm of the core trace is a binary form of degree (det K - 1)/2; observed on seven knots and reduced to a local computation on the A-curve. *(observed; reduction is a proof draft)*
+- Candidate central question: Q-DEHN-2. For every one-cusped hyperbolic 3-manifold and all but finitely many slopes, is the invariant trace field of the filling an S_n-field of the expected degree, with every drop of the Galois group explained by the Z/2 sign action and squares of the dihedral norm forms?
+- Status: Round 1 of 3; larger computations queued; opposing re-score pending. Opened 2026-12-18.
+
+#### CHAR. What a character table determines (mathematics)
+
+- Asks: Which invariants of a finite group are determined by its character table, by the table with power maps, or by the counts of homomorphisms from the fundamental groups of 3-manifolds into it?
+- Lemma or result: Homomorphism counts from orientable surface groups are determined by the character table (Frobenius–Mednykh formula, re-derived); from non-orientable surface groups and lens-space groups, by the table with power maps, and not by the table alone (D8 and Q8). *(checked once)*
+- Lemma or result: For a mapping torus M of a surface map, |Hom(pi_1 M, G)| = |G| times the number of fixed points of the map on Hom(pi_1 of the surface, G)/G. *(checked once)*
+- Lemma or result: Equal counts on all closed 3-manifolds do not imply equal character tables (order 147), combining Naidu (arXiv:math/0605530) and Davydov (arXiv:0908.1044). *(reported in these sources; our own check pending)*
+- Candidate central question: CQ-A. If two finite groups have equal homomorphism counts on every closed Seifert-fibred 3-manifold, are the counts equal on every closed 3-manifold? (novelty check against Mignard–Schauenburg and its follow-ups in progress)
+- Candidate central question: CQ-B. Do the character table and the power maps determine the probability that k random elements generate the group? (Proved for nilpotent groups; for solvable groups reduced to one cohomological question using a formula not yet checked against its source: proof draft.)
+- Status: Round 1 of 3; group-library computations queued. Opened 2026-12-18.
+
+#### TRUNC. What finite truncations of continuum equations inherit (science)
+
+- Asks: When a fluid or field equation is cut down to finitely many modes (Galerkin, Zeitlin's matrix model, lattices), which properties survive, and at exactly which size do integrability and chaos begin? This continues programme P3.
+- Lemma or result: In a graded quadratic conservative truncation, the norm of a level changes only through interactions of three distinct levels. *(proved (checked by two readers))*
+- Lemma or result: If the selection rules are triangular (no interaction of three distinct levels, and the drive graph between levels has no cycle), every Lyapunov exponent is zero on every orbit, for every choice of coefficients. Consequence: Galerkin truncations of 2D Euler on the sphere up to degree 3 and on the torus up to |k|^2 = 4 have zero exponents on every orbit. *(proved (checked by two readers))*
+- Lemma or result: A truncation with only two levels does not depend on its coefficients (they rescale time). *(proved (one line))*
+- Lemma or result: Zeitlin's and Galerkin's selection rules differ exactly at zeros of 6j symbols, so two schemes with the same modes can differ: one regular, one chaotic. *(computed exactly; general statement open)*
+- Candidate central question: CQ-1. For every conservative quadratic field equation whose symmetry splits its modes into levels, does a finite truncation become chaotic exactly when its selection rules stop being triangular? The easy direction is proved (above); the hard direction is open. Integrability of small resonant clusters depending on their topology is known (Bustamante–Kartashova; Harper–Bustamante–Nazarenko); the graded form, the drive graph and the scheme dependence are ours.
+- Status: Round 1 of 3; numerical evidence of non-integrability for the smallest non-triangular case is not yet validated; a full scan is queued. Opened 2026-12-18.
+
+#### TORIC. Equilibrium responses of reaction networks and toric fibres (science)
+
+- Asks: How many times can an equilibrium concentration of a detailed-balanced reaction network change direction as one total amount is increased? Through Birch's theorem this is a question about maximum-likelihood fits of log-linear models in statistics.
+- Lemma or result: The direction of each response is the sign of an explicit multilinear form whose coefficients are products of maximal minors. *(checked once, and numerically)*
+- Lemma or result: With one independent reaction, or one conservation law, no response ever turns; the input species always increases. *(checked once)*
+- Lemma or result: Refuted by the engine: the earlier guess that the number of turns is bounded by the number of independent reactions alone. Two independent reactions already give at least four turns (certified by two methods), and with very unequal stoichiometric coefficients the number is unbounded (proof draft). *(refutation certified; unboundedness is a proof draft)*
+- Candidate central question: CQ-T1. For detailed-balanced networks with at most bimolecular reactions, is the number of turns bounded by a function of the number of independent reactions alone, while large coefficients or driving make it unbounded?
+- Status: Round 1 of 3; certified searches queued. Opened 2026-12-18.
+
+#### DRIVE. Stability of driven continuum quantum matter (science)
+
+- Asks: How long can a periodically driven quantum gas in continuous space resist heating, and what property of the system decides it? Rigorous exponential bounds are known on lattices; continuous space has unbounded kinetic energy.
+- Lemma or result: The time profile of the drive does not change the leading heating rate (square wave and cosine agree). *(checked once)*
+- Lemma or result: For one particle, the heating time grows like exp(kappa sqrt(omega)), with kappa set by how far the couplings extend analytically into the complex plane; for couplings of finite smoothness only polynomially (close to known high-energy ionisation asymptotics). *(proof draft; checked numerically by two methods)*
+- Candidate central question: DRIVE-C1. For every nonrelativistic quantum gas at fixed density with real-analytic couplings and a periodic drive of frequency omega, is the heating time exp((kappa* + o(1)) sqrt(omega)) uniformly in the number of particles, with kappa* set by the analyticity widths and the number of bodies each coupling joins, while one coupling of finite smoothness gives only polynomial protection?
+- Status: Round 1 of 3; many-body checks planned. Opened 2026-12-18.
 
 This list is updated continuously. Every candidate here, including the Top, can be removed at any time if it is refuted, already solved in the literature, settled by a short argument, or its statement fails. If a candidate turns out to have been posed before and is still open, it is not removed: it moves to Collected and is credited to whoever posed it first. Each removal, move or revision is listed under Refuted and withdrawn and dated in the Log. Errors we find in published work while checking candidates — a wrong formula, a number that does not match, a citation that does not support its claim — are recorded separately under [Errors found in the literature](#errors-found-in-the-literature).
 
@@ -354,6 +408,22 @@ Second sealed set, 10 conjectures across number theory, combinatorics, graphs an
 **2026-12-18.** New section *Errors found in the literature*. First entry: the bond-percolation polynomial printed for the bow-tie (b) lattice in Ziff and Scullard (2006, [arXiv:cond-mat/0610813](https://arxiv.org/abs/cond-mat/0610813)) has two signs reversed: as printed, its roots in [0,1] are 0.535030 and 0.868906, not the printed threshold 0.533213. Re-derived by our own code from the paper's criterion, in exact arithmetic, with rows (a) and (d) of the same table reproduced as controls; the derived polynomial (with − p¹⁰ − p¹¹) has the single root 0.533213. The same polynomial appears in Wikipedia's "Percolation threshold"; we did not raise it there, because Wikipedia's "No original research" policy keeps corrections resting on our own derivation out of articles. Journal version not opened. [Issue #1](https://github.com/Edward388/problem-web/issues/1).
 
 **2026-12-18.** *Errors found in the literature* is now a separate, growing record on its own page ([conjectures/errors.html](conjectures/errors.html)), linked from this page: each entry gives the source with version, kind of error, what the source says, what we found, evidence, status and an issue labelled `literature-error`. Two confirmed entries (the bow-tie (b) sign error; a Wikipedia sentence on supersingular primes of abelian varieties whose cited source, Elkies 1989, is about elliptic curves only) and two unresolved discrepancies (a similarity exponent of Eggers–Fontelos 2020; an unsupported strict inequality in Bomze–Schachinger–Ullrich 2018).
+
+**2026-12-18.** The introduction at the top of this page now links to *Errors found in the literature* in one sentence.
+
+**2026-12-18.** Round 6 closed. Central objects were listed for 17 fields and 28 seeds were made; 18 were removed because they were named problems or variants of them (rule: big named problems are not ours), 10 kept. A making drill (18 questions written before any search) found 7 not asked before. No candidate on this page changed.
+
+**2026-12-18.** Round 7 closed. An opposing agent attacked the six heads of round 6 (none was public): two weakened, four survived. New questions: 14 in analysis, PDE and algebraic geometry, 12 in science (none fully new; 8 with a new part). Corrections to internal records: a round-6 numerical “turning point” of a reaction network was an artifact of an unconverged solver; a round-6 Galois-group script mishandled one case. No candidate on this page changed.
+
+**2026-12-18.** Why no candidate is yet of Millennium level: comparing the seven Millennium problems with 47 documented problem origins, our best candidates lack three properties: two independently defined quantities that should agree, a place inside a theory, and results that already depend on them. The engine's process was changed accordingly.
+
+**2026-12-18.** New structure: theory wells. Most effort now goes to six wells kept open for several rounds (mathematics: FROB, DEHN, CHAR; science: TRUNC, TORIC, DRIVE), each with a growing theory file; scouting continues with the rest. New section *Theory wells* on this page.
+
+**2026-12-18.** Round 8, first results of the wells. TRUNC: the easy direction of its central question is proved (triangular selection rules give zero Lyapunov exponents; checked by two readers). TORIC: the engine refuted its own seed (a bound on turning points by the number of reactions alone fails already for two reactions). FROB: part of its seed (finitely many supersingular primes for generic abelian varieties of dimension g > 1) is stated as expected by Kumar–Mondal–Ross–Xue (arXiv:2609.17819), so it is credited to them. DRIVE: its seed was corrected (heating is governed by the spatial analyticity of the couplings, with exponent sqrt(omega), not by the time profile of the drive). None of these was a public candidate.
+
+**2026-12-18.** Programmes: P2 (extremal structure of quantum ground states on graphs) closed, having no second candidate after round 6 as its provisional status required; AKLT-K stays in Wildcards. P3 (finite shadows of ideal fluids) is now carried by the theory well TRUNC. The engine's list notes that three of its five problems come from P1, whose extension was stopped.
+
+**2026-12-18.** Working-method rules added: file copies to and from the cluster go through the same connection guard as other access; installs and builds run inside batch jobs, not on the login node; the web page and this Log are updated every round and after every correction, refutation, withdrawal or move to Collected.
 
 ## Problem Awards
 
