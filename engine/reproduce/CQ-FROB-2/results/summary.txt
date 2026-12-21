@@ -1,0 +1,22 @@
+# Output of the laptop analysis run (2026-12-21); see ../README.md
+P13-3 primes=75 mismatches=0
+L10 identity codim(ss) - kappa/2 = g(g+1)/4 = dim A_g / 2 holds for g = 1..12
+A 300 B 60 A/B mismatches p<=1500: 0
+classes 242 obs [17, 13, 8] MLE beta 1.25 95% range 1.05 1.47
+ctl files 23 with ALL DONE 23
+RM: units 107, p-rank-0 hits per bin [16, 41, 62], per unit in (1000,20000] 0.579, MLE beta 0.78 95% [0.68, 0.87]
+   non-ordinary per unit in (1000,20000]: 0.67 (units 107)
+ExE: units 120, p-rank-0 hits per bin [12, 30, 51], per unit in (1000,20000] 0.425, MLE beta 0.75 95% [0.63, 0.86]
+   non-ordinary per unit in (1000,20000]: 26.72 (units 120)
+class p = 2 mod 3: 56 primes
+  p in [11,100): mean p*d0 = 0.881 over 11 primes, hits 5896
+  p in [100,200): mean p*d0 = 0.907 over 11 primes, hits 1391
+  p in [200,400): mean p*d0 = 0.937 over 16 primes, hits 1033
+  p in [400,700): mean p*d0 = 0.981 over 18 primes, hits 718
+  MLE beta = 0.950, 95% profile range [0.935, 0.965]
+class p = 1 mod 3: 50 primes
+  p in [11,100): mean p*d0 = 0.264 over 10 primes, hits 1547
+  p in [100,200): mean p*d0 = 0.297 over 10 primes, hits 417
+  p in [200,400): mean p*d0 = 0.316 over 16 primes, hits 340
+  p in [400,700): mean p*d0 = 0.340 over 14 primes, hits 196
+  MLE beta = 0.975, 95% profile range [0.940, 1.005]
