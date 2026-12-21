@@ -588,7 +588,7 @@ Errors in outside sources found during audits, novelty searches and independent 
 - Evidence: The paper opened and the remark read (pdftotext of v2, sec. 6.1.5). Our own computation of j and of a_p from the printed equations, with two CM curves as controls. Independent source: the LMFDB pages of the curves 11.a3, 19.a3 and 43.a1 give the same equations and j-invariants and list them as without complex multiplication.
 - Status: confirmed
 - Found: 2026-12-21
-- Links: [Our computation](engine/literature-errors/borot-eynard-cm/README.md) · [Paper (arXiv)](https://arxiv.org/abs/1205.2261) · [LMFDB 19.a3](https://www.lmfdb.org/EllipticCurve/Q/19/a/3) · [LMFDB 11.a3](https://www.lmfdb.org/EllipticCurve/Q/11/a/3) · [LMFDB 43.a1](https://www.lmfdb.org/EllipticCurve/Q/43/a/1)
+- Links: [Issue #7](https://github.com/Edward388/problem-web/issues/7) · [Our computation](engine/literature-errors/borot-eynard-cm/README.md) · [Paper (arXiv)](https://arxiv.org/abs/1205.2261) · [LMFDB 19.a3](https://www.lmfdb.org/EllipticCurve/Q/19/a/3) · [LMFDB 11.a3](https://www.lmfdb.org/EllipticCurve/Q/11/a/3) · [LMFDB 43.a1](https://www.lmfdb.org/EllipticCurve/Q/43/a/1)
 
 ### Unresolved discrepancies
 
