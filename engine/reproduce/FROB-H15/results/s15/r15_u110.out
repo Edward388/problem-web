@@ -1,0 +1,11 @@
+RES {"id": 110, "d": -1, "cls": "GT", "X": 1000000, "ss_split": [], "ss_inert": [[3203, [2]]], "n_split": 39168, "n_inert": 39314, "mismatch": [], "m1_false_pos": 10, "m1only": 0, "m2_checked": 11, "sec": 43.0}
+RES {"id": 111, "d": -1, "cls": "GT", "X": 1000000, "ss_split": [], "ss_inert": [[1459, [2]], [16603, [2]]], "n_split": 39168, "n_inert": 39314, "mismatch": [], "m1_false_pos": 11, "m1only": 0, "m2_checked": 13, "sec": 42.0}
+RES {"id": 112, "d": -1, "cls": "GT", "X": 1000000, "ss_split": [], "ss_inert": [], "n_split": 39169, "n_inert": 39314, "mismatch": [], "m1_false_pos": 11, "m1only": 0, "m2_checked": 11, "sec": 41.6}
+RES {"id": 113, "d": -1, "cls": "GT", "X": 1000000, "ss_split": [], "ss_inert": [], "n_split": 39168, "n_inert": 39314, "mismatch": [], "m1_false_pos": 8, "m1only": 0, "m2_checked": 8, "sec": 41.9}
+RES {"id": 114, "d": -1, "cls": "GT", "X": 1000000, "ss_split": [], "ss_inert": [], "n_split": 39168, "n_inert": 39314, "mismatch": [], "m1_false_pos": 11, "m1only": 0, "m2_checked": 11, "sec": 43.5}
+RES {"id": 115, "d": -1, "cls": "GT", "X": 1000000, "ss_split": [], "ss_inert": [[1471, [2]], [3659, [2]]], "n_split": 39168, "n_inert": 39314, "mismatch": [], "m1_false_pos": 10, "m1only": 0, "m2_checked": 12, "sec": 42.7}
+RES {"id": 116, "d": -1, "cls": "GT", "X": 1000000, "ss_split": [], "ss_inert": [[175723, [2]]], "n_split": 39167, "n_inert": 39314, "mismatch": [], "m1_false_pos": 14, "m1only": 0, "m2_checked": 15, "sec": 42.7}
+RES {"id": 117, "d": -1, "cls": "GT", "X": 1000000, "ss_split": [], "ss_inert": [], "n_split": 39168, "n_inert": 39314, "mismatch": [], "m1_false_pos": 12, "m1only": 0, "m2_checked": 12, "sec": 41.5}
+RES {"id": 118, "d": -1, "cls": "GT", "X": 1000000, "ss_split": [], "ss_inert": [[12379, [2]]], "n_split": 39169, "n_inert": 39314, "mismatch": [], "m1_false_pos": 13, "m1only": 0, "m2_checked": 14, "sec": 41.0}
+RES {"id": 119, "d": -1, "cls": "GT", "X": 1000000, "ss_split": [], "ss_inert": [], "n_split": 39168, "n_inert": 39314, "mismatch": [], "m1_false_pos": 13, "m1only": 0, "m2_checked": 13, "sec": 41.6}
+ALL DONE 110 120

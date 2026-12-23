@@ -1,0 +1,205 @@
+FROB-H15: outputs of the analysis and check scripts (run from src/, 2026-12-23; each under two seconds on a laptop).
+The S15 and S16 lines re-read the stored outputs in results/s15 and results/s16; the other scripts recompute from scratch.
+
+== S15: r15_analyse.py ../results/s15 r15_curves.json
+curves with results: 366
+MISMATCH curves (must be empty): []
+undecided curves per class (no RES / mismatch): {} {}
+
+class  d   n   split_ss/curve  inert_ss/curve   (good split p, good inert p per curve)
+BC    -7  20      39.20          50.850        (39191, 39291)
+BC    -2  20      37.90          48.600        (39198, 39284)
+BC    -1  20      32.40          55.750        (39169, 39313)
+CM3   -7   1   19620.00        19638.000        (39191, 39292)
+CM3   -2   1   19629.00        19632.000        (39199, 39284)
+CM3   -1   1   19608.00        19651.000        (39169, 39314)
+CM4   -7   1   19670.00        19646.000        (39191, 39292)
+CM4   -2   1   19649.00        19665.000        (39199, 39284)
+CM4   -1   1       1.00        39314.000        (39169, 39314)
+GN    -7  40      75.22           0.050        (39190, 39291)
+GN    -2  40      80.55           0.025        (39197, 39284)
+GN    -1  40      66.50           0.025        (39167, 39314)
+GT    -7  40     115.33           0.275        (39190, 39292)
+GT    -2  40      65.50           0.225        (39197, 39284)
+GT    -1  40       0.00           0.300        (39168, 39314)
+QT    -7  20      39.20          51.350        (39191, 39292)
+QT    -2  20      35.95          55.600        (39198, 39284)
+QT    -1  20      34.80          58.550        (39169, 39314)
+
+pooled by class:
+BC   n= 60 split total   2190 (36.50/curve)  inert total   3104 (51.733/curve)
+CM3  n=  3 split total  58857 (19619.00/curve)  inert total  58921 (19640.333/curve)
+CM4  n=  3 split total  39320 (13106.67/curve)  inert total  78625 (26208.333/curve)
+GN   n=120 split total   8891 (74.09/curve)  inert total      4 (0.033/curve)
+GT   n=120 split total   7233 (60.27/curve)  inert total     32 (0.267/curve)
+QT   n= 60 split total   2199 (36.65/curve)  inert total   3310 (55.167/curve)
+
+P15-1: GT split supersingular total = 7233 (prediction 0); GN/GT inert hits without t = +-2p class: []
+UNDECIDED P15-1 = 0
+P15-2: inert means BC 51.73 QT 55.17 GN 0.033 GT 0.267; min(BC,QT)/max(GN,GT) = 194.0 (HELD if >= 10, FAILED if < 3); ranges BC,QT in [8,120], GN,GT < 1
+UNDECIDED P15-2 = 0
+MLE GN split: beta 0.50 [0.50, 0.51] c 0.864 hits 8891 trials 4702360
+MLE BC split: beta 0.50 [0.49, 0.52] c 0.426 hits 2190 trials 2351180
+MLE QT split: beta 0.48 [0.47, 0.50] c 0.339 hits 2199 trials 2351180
+MLE BC inert: beta 0.48 [0.47, 0.50] c 0.476 hits 3104 trials 2357800
+MLE QT inert: beta 0.48 [0.47, 0.49] c 0.508 hits 3310 trials 2357800
+MLE GN inert: beta 0.65 [0.19, 1.00] c 0.002 hits 4 trials 4715600
+MLE GT inert: beta 0.93 [0.82, 1.05] c 0.242 hits 32 trials 4715600
+P15-3: GN split mean per curve 74.09 (prediction [8, 150]); GN split beta in [0.35, 0.65] (see MLE line)
+UNDECIDED P15-3 = 0
+P15-4: inert totals GT 32 (pred [12, 110]) GN 4 (pred [1, 25]); ratio GT/GN 8.00 (pred >= 2, point 6)
+UNDECIDED P15-4 = 0
+kappa_GN = 0.054 (hits 4 / sum 1/p 74.56)
+kappa_GT = 0.429 (hits 32 / sum 1/p 74.56)
+
+P15-5 CM proportions (ss p / good p):
+  CM4 d=-7 0.501 (m1only 56140, m2 checked 2845)
+  CM4 d=-2 0.501 (m1only 56122, m2 checked 2843)
+  CM4 d=-1 0.501 (m1only 37423, m2 checked 1895)
+  CM3 d=-7 0.500 (m1only 56039, m2 checked 2840)
+  CM3 d=-2 0.500 (m1only 56045, m2 checked 2843)
+  CM3 d=-1 0.500 (m1only 56027, m2 checked 2842)
+UNDECIDED P15-5 = 0
+
+P15-6 per-field means (split / inert):
+  BC: d=-1 32.40/55.750  d=-2 37.90/48.600  d=-7 39.20/50.850
+  QT: d=-1 34.80/58.550  d=-2 35.95/55.600  d=-7 39.20/51.350
+  GN: d=-1 66.50/0.025  d=-2 80.55/0.025  d=-7 75.22/0.050
+  GT: d=-1 0.00/0.300  d=-2 65.50/0.225  d=-7 115.33/0.275
+UNDECIDED P15-6 = 0
+m1 false positives total 3070 ; seconds per curve max 371.3
+
+== S15 per field and residue (2-adic factor): r16_analyse_s15.py ../results/s15
+curves 366
+d=-1 GN split mean 66.50  GT split mean 0.00  predicted 0.00  obs/pred -  -> HELD
+   GN split hits by p mod 8: {1: 1329, 5: 1331}  shares {1: 0.5, 5: 0.5}
+   GT split hits by p mod 8: {}  shares {}
+   P16-2a GT split hits with p != 3 mod 4: 0 []
+   P16-2d GT inert hits violating t=+-2p / residue: []
+   GT inert hits by p mod 4: {3: 12}
+d=-2 GN split mean 80.55  GT split mean 65.50  predicted 69.04  obs/pred 0.949  -> HELD
+   GN split hits by p mod 8: {1: 1367, 3: 1855}  shares {1: 0.424, 3: 0.576}
+   GT split hits by p mod 8: {3: 2620}  shares {3: 1.0}
+   P16-2a GT split hits with p != 3 mod 4: 0 []
+   P16-2d GT inert hits violating t=+-2p / residue: []
+   GT inert hits by p mod 4: {3: 7, 1: 2}
+d=-7 GN split mean 75.22  GT split mean 115.33  predicted 112.84  obs/pred 1.022  -> HELD
+   GN split hits by p mod 8: {1: 523, 3: 738, 5: 587, 7: 1161}  shares {1: 0.174, 3: 0.245, 5: 0.195, 7: 0.386}
+   GT split hits by p mod 8: {3: 1180, 7: 3433}  shares {3: 0.256, 7: 0.744}
+   P16-2a GT split hits with p != 3 mod 4: 0 []
+   P16-2d GT inert hits violating t=+-2p / residue: []
+   GT inert hits by p mod 4: {3: 5, 1: 6}
+
+== 2-adic Lang-Trotter factors: r16_haar2.py
+5 GL2 1:1.0000 3:1.3333 5:1.0000 7:2.0000 9:1.0000 11:1.3333 13:1.0000 15:2.0000
+5 G2 1:0.0000 3:2.0000 5:0.0000 7:6.0000 9:0.0000 11:2.0000 13:0.0000 15:6.0000
+6 GL2 1:1.0000 3:1.3333 5:1.0000 7:2.0000 9:1.0000 11:1.3333 13:1.0000 15:2.0000
+6 G2 1:0.0000 3:2.0000 5:0.0000 7:6.0000 9:0.0000 11:2.0000 13:0.0000 15:6.0000
+7 GL2 1:1.0000 3:1.3333 5:1.0000 7:2.0000 9:1.0000 11:1.3333 13:1.0000 15:2.0000
+7 G2 1:0.0000 3:2.0000 5:0.0000 7:6.0000 9:0.0000 11:2.0000 13:0.0000 15:6.0000
+
+== 2-adic factors, second implementation: r16_haar2_check.py
+4 GL2 1:1.0000 3:1.3333 5:1.0000 7:2.0000
+4 G2 1:0.0000 3:2.0000 5:0.0000 7:6.0000
+5 GL2 1:1.0000 3:1.3333 5:1.0000 7:2.0000
+5 G2 1:0.0000 3:2.0000 5:0.0000 7:6.0000
+
+== S16: r16_analyse_g2.py ../results/s16 r16_curves_public.json
+curves with results 197 of 197
+G1: hw mismatches 0 over 14605 pairs; elliptic mismatches 0 over 17037
+G1 x^5+1: pr0 13503, at p = 1 mod 5: 0
+G1 x^5+2: pr0 13503, at p = 1 mod 5: 0
+G1 x^5+3: pr0 13503, at p = 1 mod 5: 0
+G1 x^5+5: pr0 13503, at p = 1 mod 5: 0
+G1 x^5+6: pr0 13503, at p = 1 mod 5: 0
+G1 x^5+7: pr0 13502, at p = 1 mod 5: 0
+D0   n= 10  (100,200000]: beta 0.00 [0.00, 0.00] hits 116956 ; (100,20000]: beta 0.01 [-0.01, 0.02] hits 14562 ; (20000,200000]: beta 0.00 [-0.01, 0.00] hits 102394 ; (1000,20000]: beta 0.01 [-0.01, 0.02] hits 13618 | counts (1e3,2e4] 13618 (2e4,X] 102394 ratio 7.52 | nonord/curve 11710.1
+D1   n= 20  (100,200000]: beta 0.45 [0.42, 0.48] hits 1282 ; (100,20000]: beta 0.44 [0.38, 0.51] hits 425 ; (20000,200000]: beta 0.53 [0.43, 0.63] hits 857 ; (1000,20000]: beta 0.45 [0.32, 0.57] hits 344 | counts (1e3,2e4] 344 (2e4,X] 857 ratio 2.49 | nonord/curve 66.0
+D2a  n= 20  (100,200000]: beta 0.96 [0.73, 1.19] hits 15 ; (100,20000]: beta 0.66 [0.30, 1.00] hits 14 ; (20000,200000]: beta -0.50 [-0.50, 1.52] hits 1 ; (1000,20000]: beta 0.92 [0.20, 1.65] hits 10 | counts (1e3,2e4] 10 (2e4,X] 1 ratio 0.10 | nonord/curve 94.9
+D2b  n=107  (100,200000]: beta 0.95 [0.88, 1.02] hits 128 ; (100,20000]: beta 0.81 [0.69, 0.93] hits 103 ; (20000,200000]: beta 1.44 [0.85, 2.07] hits 25 ; (1000,20000]: beta 0.73 [0.44, 1.01] hits 62 | counts (1e3,2e4] 62 (2e4,X] 25 ratio 0.40 | nonord/curve 2.2
+D2   n=127  (100,200000]: beta 0.95 [0.88, 1.02] hits 143 ; (100,20000]: beta 0.79 [0.68, 0.90] hits 117 ; (20000,200000]: beta 1.32 [0.74, 1.92] hits 26 ; (1000,20000]: beta 0.75 [0.49, 1.01] hits 72 | counts (1e3,2e4] 72 (2e4,X] 26 ratio 0.36 | nonord/curve 16.8
+D3   n= 40  (100,200000]: beta 1.66 [1.03, 2.72] hits 4 ; (100,20000]: beta 1.61 [0.87, 2.70] hits 4 ; (20000,200000]: no hits ; (1000,20000]: beta 1.95 [-0.49, 3.00] hits 1 | counts (1e3,2e4] 1 (2e4,X] 0 ratio 0.00 | nonord/curve 3.9
+
+== Explicit pair over Q(i) and K' = Q(i)(sqrt(1+2i)), X1 = 12000: r16_l16_pair.py r15_curves.json 12000
+pair ids 82 83 e [[-4, -8], [4, 7], [0, 1]] [[-5, -3], [0, -5], [5, 8]] non-isogeny certificate (p, r) (53, 30)
+diff norms E [289, 97, 52] E' [29, 221, 194]
+X1 12000 degree-1 P computed: 1400
+P16-1a violations (a_P or a'_P != 2 mod 4): 0 []
+P16-1b supersingular P' of A over K' above degree-1 P: 0 ; of E or E' alone: 0
+tau' (inert in K') P: 705  split in K': 695
+  M=   8  witness share inert 1.0000 (705)  split 1.0000 (695)  ratio 1.00
+  M=  16  witness share inert 1.0000 (705)  split 1.0000 (695)  ratio 1.00
+  M=  32  witness share inert 0.4865 (343)  split 0.4791 (333)  ratio 1.02
+  M=  64  witness share inert 0.1915 (135)  split 0.1827 (127)  ratio 1.05
+  M=   3  witness share inert 0.2652 (187)  split 0.2906 (202)  ratio 0.91
+  M=   9  witness share inert 0.0525 (37)  split 0.0374 (26)  ratio 1.40
+  M=  27  witness share inert 0.0071 (5)  split 0.0029 (2)  ratio 2.46
+  M=   5  witness share inert 0.1007 (71)  split 0.0748 (52)  ratio 1.35
+  M=  25  witness share inert 0.0099 (7)  split 0.0043 (3)  ratio 2.30
+  M= 480  witness share inert 0.0113 (8)  split 0.0086 (6)  ratio 1.31
+  M=1440  witness share inert 0.0014 (1)  split 0.0000 (0)  ratio -
+  K-shape a_P = 0 mod 4 among all degree-1 P: 0
+P16-1d: every (1+2i)*unit*subset product is a non-square at some P: True None
+  classes (p, a, a') mod 16 with >= 8 P that are pure inert or pure split: 0 of 55
+P16-1e E: u values mod 5 seen [0, 1, 2, 3, 4] (need 3); disc square classes seen [-1, 1] (need both)
+P16-1e E': u values mod 5 seen [0, 1, 2, 3, 4] (need 3); disc square classes seen [-1, 1] (need both)
+  P with u(E) != u(E') mod 5: 867
+
+== Hypothesis (H) certificates and inert a_P (delta_c): r17_delta_c_check.py r15_curves.json
+D2 certificates (first split p): {'E_not_Qcurve': 53, 'Ep_not_Qcurve': 53, 'Ep_not_Ec': 53, 'Ep_not_E': 53}
+inert P: 63 elapsed 1.4
+D1 a=2 mod 4 and Hasse, E and E': True  (E0 a mod 4 values: [2] )
+D3 square share E 0.159  Ep 0.143  E0(control) 1.000
+D4 corr(x,y) -0.002  corr(|x|,|y|) 0.066  #(|a|=|a'|) 1
+distinct a_P/2 values E 56 Ep 57 over 63 primes; sample [(59, -58, 50, -102), (67, -26, 58, -118), (71, 54, 26, 114), (79, 98, 14, -142), (83, 22, -62, -22), (103, -14, -30, -62)]
+elapsed 1.4
+
+== Second implementation (exact j, point counts over F_p[i]): r17_delta_c_second_reader.py r15_curves.json
+82 [(-4, -8), (4, 7), (0, 1)] j imag nonzero: True j= 1814.1413851450302 142.40579987413878
+83 [(-5, -3), (0, -5), (5, 8)] j imag nonzero: True j= -1050.1530167457224 583.3238011915934
+inert 59 -58 50 2 2
+inert 67 -26 58 2 2
+inert 71 54 26 2 2
+inert 79 98 14 2 2
+inert 83 22 -62 2 2
+split 53 E -10 -2 Ep 10 -6
+split 61 E 6 -10 Ep -6 6
+
+== Type split of "P inert in K'" by p mod 5, X = 20000: r17_r13_check.py r15_curves.json 20000
+PR2-1 violations: 0
+tau-prime P: half +-1 mod 5: 558  half +-2 mod 5: 565
+M=5 joint share half+-1 0.1953 (109)  half+-2 0.0000 (0)
+M=32 joint share half+-1 0.5018 (280)  half+-2 0.5062 (286)
+M=160 joint share half+-1 0.1022 (57)  half+-2 0.0000 (0)
+PR2-2 single-curve a^2=4p mod 5 in half+-2: E 0 E' 0
+PR2-4 a or a' not 2 mod 4 at tau-primes: 0
+elapsed 0.2 s
+
+== p-adic averaging rule on known CM cases: r17_l15b_check.py
+PRED E1 primes = 427 violations = 0
+PRED E2 primes = 427 violations = 0
+PRED J_tauc primes = 104 violations = 0
+PRED J_23 primes = 220 violations = 0
+PRED J_1 primes = 103 violations = 0
+elapsed 0.01 s
+
+== Odd-order shares (Proposition C1 for g = 2): r18_oddshare.py
+GSp4 sampler preserves J up to scalar: True
+C1 l 7 tr(M) mod l values [4]
+C1 l 11 tr(M) mod l values [4]
+g=1 GL2 l 3 odd share 0.1855 q_l 0.8145
+g=1 GL2 l 7 odd share 0.1586 q_l 0.8414
+GSp4 l 3 odd share 0.1129 +- 0.0022  bound 1/64=0.0156
+GSp4 l 5 odd share 0.0559 +- 0.0016  bound 1/64=0.0156
+GSp4 l 7 odd share 0.0951 +- 0.0021  bound 1/64=0.0156
+GSp4 l 11 odd share 0.1139 +- 0.0022  bound 1/64=0.0156
+C3 CM inert p (5..4000): 279 odd-order possible at l in {3,7,11}: 0
+elapsed 1.3 s
+
+== Odd-order shares in GL2(F_l) and one curve (Proposition C1, g = 1): oppc_oddorder.py
+PO-1 l=3 q_a=39/48=0.8125 q_b=39/48=0.8125 agree=True 1-q=0.1875
+PO-1 l=5 q_a=435/480=0.9062 q_b=435/480=0.9062 agree=True 1-q=0.0938
+PO-1 l=7 q_a=1701/2016=0.8438 q_b=1701/2016=0.8438 agree=True 1-q=0.1562
+PO-1 l=11 q_a=10725/13200=0.8125 q_b=10725/13200=0.8125 agree=True 1-q=0.1875
+PO-1 l=13 q_a=23751/26208=0.9062 q_b=23751/26208=0.9062 agree=True 1-q=0.0938
+PO-2 good primes 2247, share even mod all l in [3, 5, 7, 11, 13] = 0.4722, prod q_l = 0.4575; supersingular 12, of which pass 12

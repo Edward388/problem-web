@@ -16,8 +16,9 @@ and a `results/` folder with summaries. Raw multi-GB output is not included.
 | PDE-D2 | [`PDE-D2`](PDE-D2) | none | profiles, time evolution, independent solver |
 | KNOT-C1 | [`KNOT-C1`](KNOT-C1) | none | all KnotInfo knots via SnapPy (results pending) |
 | KNOT-C2 | [`KNOT-C2`](KNOT-C2) | none | same run as KNOT-C1 (results pending) |
+| R7 (result: fractional NLS normal-form order) | [`R7`](R7) | `python3 sr_cert.py` (certified zeros), `python3 nf6_bracket.py`, `python3 nf6_zeros.py` | none |
 | CQ-FROB-2 | [`CQ-FROB-2`](CQ-FROB-2) | `cd src && python3 m1_analyse.py ../results/m1` and the other analyses (stored outputs) | supersingular primes to 20000 for 300 End = Z curves and 227 controls; Picard family to 601 |
 
 All code in these folders is this project's own and is covered by the repository LICENSE (Apache-2.0). Third-party
-libraries are only called, never included: numpy and scipy (PDE), SnapPy (GPLv2+) and database_knotinfo (knots).
+libraries are only called, never included: numpy and scipy (PDE), mpmath (R7), SnapPy (GPLv2+) and database_knotinfo (knots).
 Each README lists them. Data taken from databases (the LMFDB curve lists in `CQ-FROB-2/src`) are included with their source and retrieval date.

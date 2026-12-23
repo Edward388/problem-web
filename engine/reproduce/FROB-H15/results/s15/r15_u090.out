@@ -1,0 +1,11 @@
+RES {"id": 90, "d": -1, "cls": "GT", "X": 1000000, "ss_split": [], "ss_inert": [], "n_split": 39168, "n_inert": 39314, "mismatch": [], "m1_false_pos": 8, "m1only": 0, "m2_checked": 8, "sec": 42.9}
+RES {"id": 91, "d": -1, "cls": "GT", "X": 1000000, "ss_split": [], "ss_inert": [[422267, [2]]], "n_split": 39168, "n_inert": 39314, "mismatch": [], "m1_false_pos": 12, "m1only": 0, "m2_checked": 13, "sec": 42.1}
+RES {"id": 92, "d": -1, "cls": "GT", "X": 1000000, "ss_split": [], "ss_inert": [], "n_split": 39168, "n_inert": 39314, "mismatch": [], "m1_false_pos": 6, "m1only": 0, "m2_checked": 6, "sec": 41.5}
+RES {"id": 93, "d": -1, "cls": "GT", "X": 1000000, "ss_split": [], "ss_inert": [], "n_split": 39169, "n_inert": 39314, "mismatch": [], "m1_false_pos": 12, "m1only": 0, "m2_checked": 12, "sec": 42.1}
+RES {"id": 94, "d": -1, "cls": "GT", "X": 1000000, "ss_split": [], "ss_inert": [], "n_split": 39167, "n_inert": 39314, "mismatch": [], "m1_false_pos": 14, "m1only": 0, "m2_checked": 14, "sec": 43.1}
+RES {"id": 95, "d": -1, "cls": "GT", "X": 1000000, "ss_split": [], "ss_inert": [[314491, [2]]], "n_split": 39169, "n_inert": 39314, "mismatch": [], "m1_false_pos": 8, "m1only": 0, "m2_checked": 9, "sec": 42.8}
+RES {"id": 96, "d": -1, "cls": "GT", "X": 1000000, "ss_split": [], "ss_inert": [], "n_split": 39168, "n_inert": 39314, "mismatch": [], "m1_false_pos": 13, "m1only": 0, "m2_checked": 13, "sec": 42.5}
+RES {"id": 97, "d": -1, "cls": "GT", "X": 1000000, "ss_split": [], "ss_inert": [], "n_split": 39169, "n_inert": 39314, "mismatch": [], "m1_false_pos": 12, "m1only": 0, "m2_checked": 12, "sec": 41.7}
+RES {"id": 98, "d": -1, "cls": "GT", "X": 1000000, "ss_split": [], "ss_inert": [[3203, [2]]], "n_split": 39168, "n_inert": 39314, "mismatch": [], "m1_false_pos": 14, "m1only": 0, "m2_checked": 15, "sec": 41.5}
+RES {"id": 99, "d": -1, "cls": "GT", "X": 1000000, "ss_split": [], "ss_inert": [], "n_split": 39169, "n_inert": 39314, "mismatch": [], "m1_false_pos": 13, "m1only": 0, "m2_checked": 13, "sec": 41.6}
+ALL DONE 90 100

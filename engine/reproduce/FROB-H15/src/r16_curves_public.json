@@ -1,0 +1,1977 @@
+[
+{
+"cls": "D0",
+"kind": "x5+c",
+"F": [
+1,
+0,
+0,
+0,
+0,
+1
+],
+"bad": 10,
+"id": 0
+},
+{
+"cls": "D0",
+"kind": "x5+c",
+"F": [
+2,
+0,
+0,
+0,
+0,
+1
+],
+"bad": 20,
+"id": 1
+},
+{
+"cls": "D0",
+"kind": "x5+c",
+"F": [
+3,
+0,
+0,
+0,
+0,
+1
+],
+"bad": 30,
+"id": 2
+},
+{
+"cls": "D0",
+"kind": "x5+c",
+"F": [
+5,
+0,
+0,
+0,
+0,
+1
+],
+"bad": 50,
+"id": 3
+},
+{
+"cls": "D0",
+"kind": "x5+c",
+"F": [
+6,
+0,
+0,
+0,
+0,
+1
+],
+"bad": 60,
+"id": 4
+},
+{
+"cls": "D0",
+"kind": "x5+c",
+"F": [
+7,
+0,
+0,
+0,
+0,
+1
+],
+"bad": 70,
+"id": 5
+},
+{
+"cls": "D0",
+"kind": "x5+cx",
+"F": [
+0,
+1,
+0,
+0,
+0,
+1
+],
+"bad": 10,
+"id": 6
+},
+{
+"cls": "D0",
+"kind": "x5+cx",
+"F": [
+0,
+2,
+0,
+0,
+0,
+1
+],
+"bad": 20,
+"id": 7
+},
+{
+"cls": "D0",
+"kind": "x5+cx",
+"F": [
+0,
+3,
+0,
+0,
+0,
+1
+],
+"bad": 30,
+"id": 8
+},
+{
+"cls": "D0",
+"kind": "x5+cx",
+"F": [
+0,
+5,
+0,
+0,
+0,
+1
+],
+"bad": 50,
+"id": 9
+},
+{
+"cls": "D1",
+"kind": "g(x^2) palindromic",
+"F": [
+1,
+0,
+-7,
+0,
+-7,
+0,
+1
+],
+"bad": 0,
+"E1": [
+1,
+-7,
+-7,
+1
+],
+"E2": [
+1,
+-7,
+-7,
+1
+],
+"id": 10
+},
+{
+"cls": "D1",
+"kind": "g(x^2) palindromic",
+"F": [
+1,
+0,
+-12,
+0,
+-12,
+0,
+1
+],
+"bad": 0,
+"E1": [
+1,
+-12,
+-12,
+1
+],
+"E2": [
+1,
+-12,
+-12,
+1
+],
+"id": 11
+},
+{
+"cls": "D1",
+"kind": "g(x^2) palindromic",
+"F": [
+1,
+0,
+-4,
+0,
+-4,
+0,
+1
+],
+"bad": 0,
+"E1": [
+1,
+-4,
+-4,
+1
+],
+"E2": [
+1,
+-4,
+-4,
+1
+],
+"id": 12
+},
+{
+"cls": "D1",
+"kind": "g(x^2) palindromic",
+"F": [
+1,
+0,
+-16,
+0,
+-16,
+0,
+1
+],
+"bad": 0,
+"E1": [
+1,
+-16,
+-16,
+1
+],
+"E2": [
+1,
+-16,
+-16,
+1
+],
+"id": 13
+},
+{
+"cls": "D1",
+"kind": "g(x^2) palindromic",
+"F": [
+1,
+0,
+-2,
+0,
+-2,
+0,
+1
+],
+"bad": 0,
+"E1": [
+1,
+-2,
+-2,
+1
+],
+"E2": [
+1,
+-2,
+-2,
+1
+],
+"id": 14
+},
+{
+"cls": "D1",
+"kind": "g(x^2) palindromic",
+"F": [
+1,
+0,
+-30,
+0,
+-30,
+0,
+1
+],
+"bad": 0,
+"E1": [
+1,
+-30,
+-30,
+1
+],
+"E2": [
+1,
+-30,
+-30,
+1
+],
+"id": 15
+},
+{
+"cls": "D1",
+"kind": "g(x^2) palindromic",
+"F": [
+1,
+0,
+24,
+0,
+24,
+0,
+1
+],
+"bad": 0,
+"E1": [
+1,
+24,
+24,
+1
+],
+"E2": [
+1,
+24,
+24,
+1
+],
+"id": 16
+},
+{
+"cls": "D1",
+"kind": "g(x^2) palindromic",
+"F": [
+1,
+0,
+12,
+0,
+12,
+0,
+1
+],
+"bad": 0,
+"E1": [
+1,
+12,
+12,
+1
+],
+"E2": [
+1,
+12,
+12,
+1
+],
+"id": 17
+},
+{
+"cls": "D1",
+"kind": "g(x^2) palindromic",
+"F": [
+1,
+0,
+-14,
+0,
+-14,
+0,
+1
+],
+"bad": 0,
+"E1": [
+1,
+-14,
+-14,
+1
+],
+"E2": [
+1,
+-14,
+-14,
+1
+],
+"id": 18
+},
+{
+"cls": "D1",
+"kind": "g(x^2) palindromic",
+"F": [
+1,
+0,
+-15,
+0,
+-15,
+0,
+1
+],
+"bad": 0,
+"E1": [
+1,
+-15,
+-15,
+1
+],
+"E2": [
+1,
+-15,
+-15,
+1
+],
+"id": 19
+},
+{
+"cls": "D1",
+"kind": "g(x^2) palindromic",
+"F": [
+1,
+0,
+10,
+0,
+10,
+0,
+1
+],
+"bad": 0,
+"E1": [
+1,
+10,
+10,
+1
+],
+"E2": [
+1,
+10,
+10,
+1
+],
+"id": 20
+},
+{
+"cls": "D1",
+"kind": "g(x^2) palindromic",
+"F": [
+1,
+0,
+-11,
+0,
+-11,
+0,
+1
+],
+"bad": 0,
+"E1": [
+1,
+-11,
+-11,
+1
+],
+"E2": [
+1,
+-11,
+-11,
+1
+],
+"id": 21
+},
+{
+"cls": "D1",
+"kind": "g(x^2) palindromic",
+"F": [
+1,
+0,
+22,
+0,
+22,
+0,
+1
+],
+"bad": 0,
+"E1": [
+1,
+22,
+22,
+1
+],
+"E2": [
+1,
+22,
+22,
+1
+],
+"id": 22
+},
+{
+"cls": "D1",
+"kind": "g(x^2) palindromic",
+"F": [
+1,
+0,
+-9,
+0,
+-9,
+0,
+1
+],
+"bad": 0,
+"E1": [
+1,
+-9,
+-9,
+1
+],
+"E2": [
+1,
+-9,
+-9,
+1
+],
+"id": 23
+},
+{
+"cls": "D1",
+"kind": "g(x^2) palindromic",
+"F": [
+1,
+0,
+-21,
+0,
+-21,
+0,
+1
+],
+"bad": 0,
+"E1": [
+1,
+-21,
+-21,
+1
+],
+"E2": [
+1,
+-21,
+-21,
+1
+],
+"id": 24
+},
+{
+"cls": "D1",
+"kind": "g(x^2) palindromic",
+"F": [
+1,
+0,
+30,
+0,
+30,
+0,
+1
+],
+"bad": 0,
+"E1": [
+1,
+30,
+30,
+1
+],
+"E2": [
+1,
+30,
+30,
+1
+],
+"id": 25
+},
+{
+"cls": "D1",
+"kind": "g(x^2) palindromic",
+"F": [
+1,
+0,
+17,
+0,
+17,
+0,
+1
+],
+"bad": 0,
+"E1": [
+1,
+17,
+17,
+1
+],
+"E2": [
+1,
+17,
+17,
+1
+],
+"id": 26
+},
+{
+"cls": "D1",
+"kind": "g(x^2) palindromic",
+"F": [
+1,
+0,
+8,
+0,
+8,
+0,
+1
+],
+"bad": 0,
+"E1": [
+1,
+8,
+8,
+1
+],
+"E2": [
+1,
+8,
+8,
+1
+],
+"id": 27
+},
+{
+"cls": "D1",
+"kind": "g(x^2) palindromic",
+"F": [
+1,
+0,
+-29,
+0,
+-29,
+0,
+1
+],
+"bad": 0,
+"E1": [
+1,
+-29,
+-29,
+1
+],
+"E2": [
+1,
+-29,
+-29,
+1
+],
+"id": 28
+},
+{
+"cls": "D1",
+"kind": "g(x^2) palindromic",
+"F": [
+1,
+0,
+20,
+0,
+20,
+0,
+1
+],
+"bad": 0,
+"E1": [
+1,
+20,
+20,
+1
+],
+"E2": [
+1,
+20,
+20,
+1
+],
+"id": 29
+},
+{
+"cls": "D2a",
+"kind": "g(x^2) generic",
+"F": [
+-4,
+0,
+18,
+0,
+-6,
+0,
+1
+],
+"bad": 0,
+"E1": [
+1,
+-6,
+18,
+-4
+],
+"E2": [
+-4,
+18,
+-6,
+1
+],
+"noniso_cert_p": 7,
+"id": 30
+},
+{
+"cls": "D2a",
+"kind": "g(x^2) generic",
+"F": [
+18,
+0,
+-11,
+0,
+-19,
+0,
+1
+],
+"bad": 0,
+"E1": [
+1,
+-19,
+-11,
+18
+],
+"E2": [
+18,
+-11,
+-19,
+1
+],
+"noniso_cert_p": 7,
+"id": 31
+},
+{
+"cls": "D2a",
+"kind": "g(x^2) generic",
+"F": [
+9,
+0,
+-19,
+0,
+20,
+0,
+1
+],
+"bad": 0,
+"E1": [
+1,
+20,
+-19,
+9
+],
+"E2": [
+9,
+-19,
+20,
+1
+],
+"noniso_cert_p": 7,
+"id": 32
+},
+{
+"cls": "D2a",
+"kind": "g(x^2) generic",
+"F": [
+20,
+0,
+18,
+0,
+9,
+0,
+1
+],
+"bad": 0,
+"E1": [
+1,
+9,
+18,
+20
+],
+"E2": [
+20,
+18,
+9,
+1
+],
+"noniso_cert_p": 7,
+"id": 33
+},
+{
+"cls": "D2a",
+"kind": "g(x^2) generic",
+"F": [
+-1,
+0,
+-6,
+0,
+-2,
+0,
+1
+],
+"bad": 0,
+"E1": [
+1,
+-2,
+-6,
+-1
+],
+"E2": [
+-1,
+-6,
+-2,
+1
+],
+"noniso_cert_p": 13,
+"id": 34
+},
+{
+"cls": "D2a",
+"kind": "g(x^2) generic",
+"F": [
+6,
+0,
+-4,
+0,
+3,
+0,
+1
+],
+"bad": 0,
+"E1": [
+1,
+3,
+-4,
+6
+],
+"E2": [
+6,
+-4,
+3,
+1
+],
+"noniso_cert_p": 7,
+"id": 35
+},
+{
+"cls": "D2a",
+"kind": "g(x^2) generic",
+"F": [
+11,
+0,
+2,
+0,
+-15,
+0,
+1
+],
+"bad": 0,
+"E1": [
+1,
+-15,
+2,
+11
+],
+"E2": [
+11,
+2,
+-15,
+1
+],
+"noniso_cert_p": 13,
+"id": 36
+},
+{
+"cls": "D2a",
+"kind": "g(x^2) generic",
+"F": [
+-9,
+0,
+13,
+0,
+7,
+0,
+1
+],
+"bad": 0,
+"E1": [
+1,
+7,
+13,
+-9
+],
+"E2": [
+-9,
+13,
+7,
+1
+],
+"noniso_cert_p": 7,
+"id": 37
+},
+{
+"cls": "D2a",
+"kind": "g(x^2) generic",
+"F": [
+17,
+0,
+-2,
+0,
+16,
+0,
+1
+],
+"bad": 0,
+"E1": [
+1,
+16,
+-2,
+17
+],
+"E2": [
+17,
+-2,
+16,
+1
+],
+"noniso_cert_p": 7,
+"id": 38
+},
+{
+"cls": "D2a",
+"kind": "g(x^2) generic",
+"F": [
+-15,
+0,
+-2,
+0,
+-18,
+0,
+1
+],
+"bad": 0,
+"E1": [
+1,
+-18,
+-2,
+-15
+],
+"E2": [
+-15,
+-2,
+-18,
+1
+],
+"noniso_cert_p": 7,
+"id": 39
+},
+{
+"cls": "D2a",
+"kind": "g(x^2) generic",
+"F": [
+3,
+0,
+13,
+0,
+-20,
+0,
+1
+],
+"bad": 0,
+"E1": [
+1,
+-20,
+13,
+3
+],
+"E2": [
+3,
+13,
+-20,
+1
+],
+"noniso_cert_p": 7,
+"id": 40
+},
+{
+"cls": "D2a",
+"kind": "g(x^2) generic",
+"F": [
+-11,
+0,
+11,
+0,
+-5,
+0,
+1
+],
+"bad": 0,
+"E1": [
+1,
+-5,
+11,
+-11
+],
+"E2": [
+-11,
+11,
+-5,
+1
+],
+"noniso_cert_p": 7,
+"id": 41
+},
+{
+"cls": "D2a",
+"kind": "g(x^2) generic",
+"F": [
+-16,
+0,
+9,
+0,
+9,
+0,
+1
+],
+"bad": 0,
+"E1": [
+1,
+9,
+9,
+-16
+],
+"E2": [
+-16,
+9,
+9,
+1
+],
+"noniso_cert_p": 7,
+"id": 42
+},
+{
+"cls": "D2a",
+"kind": "g(x^2) generic",
+"F": [
+-20,
+0,
+10,
+0,
+-10,
+0,
+1
+],
+"bad": 0,
+"E1": [
+1,
+-10,
+10,
+-20
+],
+"E2": [
+-20,
+10,
+-10,
+1
+],
+"noniso_cert_p": 7,
+"id": 43
+},
+{
+"cls": "D2a",
+"kind": "g(x^2) generic",
+"F": [
+-20,
+0,
+11,
+0,
+8,
+0,
+1
+],
+"bad": 0,
+"E1": [
+1,
+8,
+11,
+-20
+],
+"E2": [
+-20,
+11,
+8,
+1
+],
+"noniso_cert_p": 11,
+"id": 44
+},
+{
+"cls": "D2a",
+"kind": "g(x^2) generic",
+"F": [
+9,
+0,
+-13,
+0,
+10,
+0,
+1
+],
+"bad": 0,
+"E1": [
+1,
+10,
+-13,
+9
+],
+"E2": [
+9,
+-13,
+10,
+1
+],
+"noniso_cert_p": 7,
+"id": 45
+},
+{
+"cls": "D2a",
+"kind": "g(x^2) generic",
+"F": [
+11,
+0,
+-15,
+0,
+19,
+0,
+1
+],
+"bad": 0,
+"E1": [
+1,
+19,
+-15,
+11
+],
+"E2": [
+11,
+-15,
+19,
+1
+],
+"noniso_cert_p": 7,
+"id": 46
+},
+{
+"cls": "D2a",
+"kind": "g(x^2) generic",
+"F": [
+-6,
+0,
+-11,
+0,
+-19,
+0,
+1
+],
+"bad": 0,
+"E1": [
+1,
+-19,
+-11,
+-6
+],
+"E2": [
+-6,
+-11,
+-19,
+1
+],
+"noniso_cert_p": 7,
+"id": 47
+},
+{
+"cls": "D2a",
+"kind": "g(x^2) generic",
+"F": [
+-18,
+0,
+3,
+0,
+5,
+0,
+1
+],
+"bad": 0,
+"E1": [
+1,
+5,
+3,
+-18
+],
+"E2": [
+-18,
+3,
+5,
+1
+],
+"noniso_cert_p": 7,
+"id": 48
+},
+{
+"cls": "D2a",
+"kind": "g(x^2) generic",
+"F": [
+5,
+0,
+-18,
+0,
+14,
+0,
+1
+],
+"bad": 0,
+"E1": [
+1,
+14,
+-18,
+5
+],
+"E2": [
+5,
+-18,
+14,
+1
+],
+"noniso_cert_p": 7,
+"id": 49
+},
+{
+"id": 50,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 51,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 52,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 53,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 54,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 55,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 56,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 57,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 58,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 59,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 60,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 61,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 62,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 63,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 64,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 65,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 66,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 67,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 68,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 69,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 70,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 71,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 72,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 73,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 74,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 75,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 76,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 77,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 78,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 79,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 80,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 81,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 82,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 83,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 84,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 85,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 86,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 87,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 88,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 89,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 90,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 91,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 92,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 93,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 94,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 95,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 96,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 97,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 98,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 99,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 100,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 101,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 102,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 103,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 104,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 105,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 106,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 107,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 108,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 109,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 110,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 111,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 112,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 113,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 114,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 115,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 116,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 117,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 118,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 119,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 120,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 121,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 122,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 123,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 124,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 125,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 126,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 127,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 128,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 129,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 130,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 131,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 132,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 133,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 134,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 135,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 136,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 137,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 138,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 139,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 140,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 141,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 142,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 143,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 144,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 145,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 146,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 147,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 148,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 149,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 150,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 151,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 152,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 153,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 154,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 155,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 156,
+"cls": "D2b",
+"kind": "LMFDB RM (equation not included; see README)"
+},
+{
+"id": 157,
+"cls": "D3",
+"kind": "LMFDB End=Z (equation not included; see README)"
+},
+{
+"id": 158,
+"cls": "D3",
+"kind": "LMFDB End=Z (equation not included; see README)"
+},
+{
+"id": 159,
+"cls": "D3",
+"kind": "LMFDB End=Z (equation not included; see README)"
+},
+{
+"id": 160,
+"cls": "D3",
+"kind": "LMFDB End=Z (equation not included; see README)"
+},
+{
+"id": 161,
+"cls": "D3",
+"kind": "LMFDB End=Z (equation not included; see README)"
+},
+{
+"id": 162,
+"cls": "D3",
+"kind": "LMFDB End=Z (equation not included; see README)"
+},
+{
+"id": 163,
+"cls": "D3",
+"kind": "LMFDB End=Z (equation not included; see README)"
+},
+{
+"id": 164,
+"cls": "D3",
+"kind": "LMFDB End=Z (equation not included; see README)"
+},
+{
+"id": 165,
+"cls": "D3",
+"kind": "LMFDB End=Z (equation not included; see README)"
+},
+{
+"id": 166,
+"cls": "D3",
+"kind": "LMFDB End=Z (equation not included; see README)"
+},
+{
+"id": 167,
+"cls": "D3",
+"kind": "LMFDB End=Z (equation not included; see README)"
+},
+{
+"id": 168,
+"cls": "D3",
+"kind": "LMFDB End=Z (equation not included; see README)"
+},
+{
+"id": 169,
+"cls": "D3",
+"kind": "LMFDB End=Z (equation not included; see README)"
+},
+{
+"id": 170,
+"cls": "D3",
+"kind": "LMFDB End=Z (equation not included; see README)"
+},
+{
+"id": 171,
+"cls": "D3",
+"kind": "LMFDB End=Z (equation not included; see README)"
+},
+{
+"id": 172,
+"cls": "D3",
+"kind": "LMFDB End=Z (equation not included; see README)"
+},
+{
+"id": 173,
+"cls": "D3",
+"kind": "LMFDB End=Z (equation not included; see README)"
+},
+{
+"id": 174,
+"cls": "D3",
+"kind": "LMFDB End=Z (equation not included; see README)"
+},
+{
+"id": 175,
+"cls": "D3",
+"kind": "LMFDB End=Z (equation not included; see README)"
+},
+{
+"id": 176,
+"cls": "D3",
+"kind": "LMFDB End=Z (equation not included; see README)"
+},
+{
+"id": 177,
+"cls": "D3",
+"kind": "LMFDB End=Z (equation not included; see README)"
+},
+{
+"id": 178,
+"cls": "D3",
+"kind": "LMFDB End=Z (equation not included; see README)"
+},
+{
+"id": 179,
+"cls": "D3",
+"kind": "LMFDB End=Z (equation not included; see README)"
+},
+{
+"id": 180,
+"cls": "D3",
+"kind": "LMFDB End=Z (equation not included; see README)"
+},
+{
+"id": 181,
+"cls": "D3",
+"kind": "LMFDB End=Z (equation not included; see README)"
+},
+{
+"id": 182,
+"cls": "D3",
+"kind": "LMFDB End=Z (equation not included; see README)"
+},
+{
+"id": 183,
+"cls": "D3",
+"kind": "LMFDB End=Z (equation not included; see README)"
+},
+{
+"id": 184,
+"cls": "D3",
+"kind": "LMFDB End=Z (equation not included; see README)"
+},
+{
+"id": 185,
+"cls": "D3",
+"kind": "LMFDB End=Z (equation not included; see README)"
+},
+{
+"id": 186,
+"cls": "D3",
+"kind": "LMFDB End=Z (equation not included; see README)"
+},
+{
+"id": 187,
+"cls": "D3",
+"kind": "LMFDB End=Z (equation not included; see README)"
+},
+{
+"id": 188,
+"cls": "D3",
+"kind": "LMFDB End=Z (equation not included; see README)"
+},
+{
+"id": 189,
+"cls": "D3",
+"kind": "LMFDB End=Z (equation not included; see README)"
+},
+{
+"id": 190,
+"cls": "D3",
+"kind": "LMFDB End=Z (equation not included; see README)"
+},
+{
+"id": 191,
+"cls": "D3",
+"kind": "LMFDB End=Z (equation not included; see README)"
+},
+{
+"id": 192,
+"cls": "D3",
+"kind": "LMFDB End=Z (equation not included; see README)"
+},
+{
+"id": 193,
+"cls": "D3",
+"kind": "LMFDB End=Z (equation not included; see README)"
+},
+{
+"id": 194,
+"cls": "D3",
+"kind": "LMFDB End=Z (equation not included; see README)"
+},
+{
+"id": 195,
+"cls": "D3",
+"kind": "LMFDB End=Z (equation not included; see README)"
+},
+{
+"id": 196,
+"cls": "D3",
+"kind": "LMFDB End=Z (equation not included; see README)"
+}
+]

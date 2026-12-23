@@ -1,0 +1,11 @@
+RES {"id": 80, "d": -1, "cls": "GT", "X": 1000000, "ss_split": [], "ss_inert": [], "n_split": 39168, "n_inert": 39314, "mismatch": [], "m1_false_pos": 10, "m1only": 0, "m2_checked": 10, "sec": 43.0}
+RES {"id": 81, "d": -1, "cls": "GT", "X": 1000000, "ss_split": [], "ss_inert": [], "n_split": 39168, "n_inert": 39314, "mismatch": [], "m1_false_pos": 19, "m1only": 0, "m2_checked": 19, "sec": 42.8}
+RES {"id": 82, "d": -1, "cls": "GT", "X": 1000000, "ss_split": [], "ss_inert": [], "n_split": 39168, "n_inert": 39314, "mismatch": [], "m1_false_pos": 9, "m1only": 0, "m2_checked": 9, "sec": 42.1}
+RES {"id": 83, "d": -1, "cls": "GT", "X": 1000000, "ss_split": [], "ss_inert": [], "n_split": 39168, "n_inert": 39314, "mismatch": [], "m1_false_pos": 13, "m1only": 0, "m2_checked": 13, "sec": 43.4}
+RES {"id": 84, "d": -1, "cls": "GT", "X": 1000000, "ss_split": [], "ss_inert": [], "n_split": 39168, "n_inert": 39314, "mismatch": [], "m1_false_pos": 10, "m1only": 0, "m2_checked": 10, "sec": 43.7}
+RES {"id": 85, "d": -1, "cls": "GT", "X": 1000000, "ss_split": [], "ss_inert": [], "n_split": 39168, "n_inert": 39314, "mismatch": [], "m1_false_pos": 11, "m1only": 0, "m2_checked": 11, "sec": 43.0}
+RES {"id": 86, "d": -1, "cls": "GT", "X": 1000000, "ss_split": [], "ss_inert": [], "n_split": 39168, "n_inert": 39314, "mismatch": [], "m1_false_pos": 12, "m1only": 0, "m2_checked": 12, "sec": 42.5}
+RES {"id": 87, "d": -1, "cls": "GT", "X": 1000000, "ss_split": [], "ss_inert": [[331, [2]]], "n_split": 39169, "n_inert": 39314, "mismatch": [], "m1_false_pos": 7, "m1only": 0, "m2_checked": 8, "sec": 41.8}
+RES {"id": 88, "d": -1, "cls": "GT", "X": 1000000, "ss_split": [], "ss_inert": [], "n_split": 39168, "n_inert": 39314, "mismatch": [], "m1_false_pos": 9, "m1only": 0, "m2_checked": 9, "sec": 41.8}
+RES {"id": 89, "d": -1, "cls": "GT", "X": 1000000, "ss_split": [], "ss_inert": [], "n_split": 39169, "n_inert": 39314, "mismatch": [], "m1_false_pos": 8, "m1only": 0, "m2_checked": 8, "sec": 41.2}
+ALL DONE 80 90

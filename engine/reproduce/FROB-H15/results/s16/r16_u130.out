@@ -1,0 +1,11 @@
+RES {"id": 130, "cls": "D2b", "X": 200000, "pr0": [19], "skip": [599], "ngood": 17980, "nnonord": 2, "hw_checked": 75, "hw_mismatch": [], "ell_checked": 0, "ell_mismatch": [], "sec_c": 270.1}
+RES {"id": 131, "cls": "D2b", "X": 200000, "pr0": [113, 367, 919, 9533], "skip": [11], "ngood": 17980, "nnonord": 5, "hw_checked": 74, "hw_mismatch": [], "ell_checked": 0, "ell_mismatch": [], "sec_c": 224.0}
+RES {"id": 132, "cls": "D2b", "X": 200000, "pr0": [], "skip": [23], "ngood": 17980, "nnonord": 0, "hw_checked": 74, "hw_mismatch": [], "ell_checked": 0, "ell_mismatch": [], "sec_c": 238.2}
+RES {"id": 133, "cls": "D2b", "X": 200000, "pr0": [241], "skip": [23], "ngood": 17980, "nnonord": 2, "hw_checked": 74, "hw_mismatch": [], "ell_checked": 0, "ell_mismatch": [], "sec_c": 238.2}
+RES {"id": 134, "cls": "D2b", "X": 200000, "pr0": [83, 13411], "skip": [7, 13], "ngood": 17979, "nnonord": 2, "hw_checked": 73, "hw_mismatch": [], "ell_checked": 0, "ell_mismatch": [], "sec_c": 270.1}
+RES {"id": 135, "cls": "D2b", "X": 200000, "pr0": [], "skip": [], "ngood": 17981, "nnonord": 0, "hw_checked": 75, "hw_mismatch": [], "ell_checked": 0, "ell_mismatch": [], "sec_c": 270.1}
+RES {"id": 136, "cls": "D2b", "X": 200000, "pr0": [], "skip": [], "ngood": 17981, "nnonord": 0, "hw_checked": 75, "hw_mismatch": [], "ell_checked": 0, "ell_mismatch": [], "sec_c": 270.1}
+RES {"id": 137, "cls": "D2b", "X": 200000, "pr0": [32579], "skip": [647], "ngood": 17980, "nnonord": 5, "hw_checked": 75, "hw_mismatch": [], "ell_checked": 0, "ell_mismatch": [], "sec_c": 270.2}
+RES {"id": 138, "cls": "D2b", "X": 200000, "pr0": [37, 61, 103, 631, 2099, 6449], "skip": [83], "ngood": 17980, "nnonord": 8, "hw_checked": 74, "hw_mismatch": [], "ell_checked": 0, "ell_mismatch": [], "sec_c": 270.1}
+RES {"id": 139, "cls": "D2b", "X": 200000, "pr0": [101, 3539], "skip": [677], "ngood": 17980, "nnonord": 2, "hw_checked": 75, "hw_mismatch": [], "ell_checked": 0, "ell_mismatch": [], "sec_c": 270.1}
+ALL DONE 130 140
