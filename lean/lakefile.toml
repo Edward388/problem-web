@@ -1,0 +1,13 @@
+# Standalone Lean project for problem-web/lean/ (Conjecture Engine).
+# Mathlib pinned to rev fc4f59e577feb1a4956671bc04ac18aaaf8cd842 (tag v4.36.0).
+name = "ProblemWebLean"
+defaultTargets = ["ProblemWebLean"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "ProblemWebLean"
+roots = ["KappaQK3", "Sym2SO3"]

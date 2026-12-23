@@ -1,0 +1,11 @@
+Sym2SO3.lean:56:52: warning: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Sym2SO3.lean:69:52: warning: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ProblemWeb.Sym2SO3.sym2_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProblemWeb.Sym2SO3.disc_sym2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProblemWeb.Sym2SO3.sym2_transpose_mul_disc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProblemWeb.Sym2SO3.sym2_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProblemWeb.Sym2SO3.sym2_SL_mem_SO' depends on axioms: [propext, Classical.choice, Quot.sound]
