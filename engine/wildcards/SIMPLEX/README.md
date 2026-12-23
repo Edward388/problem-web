@@ -136,7 +136,11 @@ local or global maximiser.
   (d = 3, s = 0, N = 24) found a non-spherical 24-point configuration whose energy exceeds the best spherical one by 0.0017; finite-N values are
   far from the continuum, so this is probably a finite-size effect, but it is not settled.
 - Pending: a particle test over N-point laws (d = 2, N <= 160; d = 3, N <= 64; s in {0, 0.5, 1, 1.5}) with predictions fixed before the
-  runs; results will be added here.
+  runs; results will be added here. How it is judged (rule fixed before the results): a value above the sphere at one N is not a
+  counterexample (for s = 0 the N-point maximum is non-increasing in N and never below the continuum value); the comparison is made at the
+  same N against the best spherical configuration and through the N -> infinity extrapolation; a counterexample counts only if the empirical
+  law itself (s > 0, exact formula) or a smoothed continuous law built from the configuration beats the sphere, and then this entry is
+  withdrawn at once.
 
 ## 6. Why it is hard (barrier)
 
