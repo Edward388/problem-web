@@ -969,6 +969,10 @@ Second sealed set, 10 conjectures across number theory, combinatorics, graphs an
 
 **2026-12-23.** Round 22 closed. Published new problems 0 (third round in a row); new heads 5, none promoted (opposing 8-11); new Results 5 (R12-R16). Nine wells closed under the three-round rule; FOCUS and BLIND stay open. Records this round: 10 (refutations, corrections, failed predictions). Change for round 23: half of the non-science-fiction seeds are made at the open cells of the known maps of published Results, where the first case is proved and the place where the proof stops is known.
 
+**2026-12-23.** SIMPLEX-ENTROPY (Wildcards): a second particle test in dimension 3 found no counterexample, either among configurations (sphere configurations stay best at the same size up to 64 points) or among smoothed laws (none above the conjectured value by more than three standard errors). The checked range is raised; the hardest cell (s = 0 at 64 points) is not yet tested because its run ran out of time. Five side predictions about the optimiser failed and are recorded.
+
+**2026-12-23.** Round 23 closed. Published new problems 0 (fourth round in a row); six new heads, none promoted (opposing 9-11); four Result candidates from the heads' first cases are being proved. A blind check of the score table (ten known medium open problems mixed with five of our heads) put the known problems at 15-16 on average and ours at 11-12; the thresholds stay (14 to publish, 12 to promote). Change for round 24: half of the non-science-fiction seeds start from a missing link (a step at which three or more recent papers stop), made new in one of three ways, and seeds are first scored for centrality, reach into other fields and being a missing link.
+
 ## Problem Awards
 
 **Problem Awards.** Awards ranging from US$1 up to US$1,000,000 are offered for new conjectures that prove to be problems of lasting depth. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and whether an award is given, and its amount, is decided by the importance of the problem.
