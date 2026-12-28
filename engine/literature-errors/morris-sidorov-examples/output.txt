@@ -1,0 +1,64 @@
+$ python3 literr_ms_bracket.py 2000
+HMST alpha_* gamma=(3-sqrt5)/2
+  gamma = 0.38196601125010515179  neighbours (Q=2000): ['521/1364', '377/987', '610/1597', '233/610']
+  alpha_gamma in [0.749326546330367557943961948091, 0.749326546330367557943961948091]  width below 1e-80 (working precision 90 digits)
+  printed 0.74932654633036755794396194809...  consistent with bracket: True
+MS Ex 8.11 gamma=sqrt5-2
+  gamma = 0.23606797749978969640  neighbours (Q=2000): ['449/1902', '377/1597', '305/1292', '233/987']
+  alpha_gamma in [0.459670478529402952197126409494, 0.459670478529402952197126409494]  width below 1e-80 (working precision 90 digits)
+  printed 0.4596704785...  consistent with bracket: True
+MS Ex 8.12 gamma=2^(1/3)-1
+  gamma = 0.25992104989487316476  neighbours (Q=2000): ['452/1739', '131/504', '465/1789', '334/1285']
+  alpha_gamma in [0.558733655142443777545299960870, 0.558733655142443777545299960870]  width below 1e-80 (working precision 90 digits)
+  printed 0.5587336687...  consistent with bracket: False
+MS Ex 8.13 gamma=(e-2)/(e-1)
+  gamma = 0.41802329313067357561  neighbours (Q=2000): ['334/799', '719/1720', '385/921', '821/1964']
+  alpha_gamma in [0.789827179451272139203914127082, 0.789827179451272139203914127082]  width below 1e-80 (working precision 90 digits)
+  printed 0.7904851693...  consistent with bracket: False
+
+$ python3 literr_ms_plateau.py table
+1 2 order 0 0.8 1.25
+1 2 order 1 0.8 1.25
+1 3 order 0 0.573433153873582823 0.744472193759242012
+1 3 order 1 0.573433153873582823 0.744472193759242012
+2 5 order 0 0.749400313282983427 0.789681582229248583
+2 5 order 1 0.749400313282983427 0.789681582229248583
+3 7 order 0 0.789827517256961155 0.798104079111674645
+3 7 order 1 0.789827517256961155 0.798104079111674645
+1 4 order 0 0.459671554473528887 0.558733647409789822
+1 4 order 1 0.459671554473528887 0.558733647409789822
+
+$ python3 literr_ms_plateau.py locate 0 0.5587336687 0.5587336688 120
+printed interval [0.5587336687, 0.5587336688] lies inside r^-1(6/23) = [0.5587336551424439296256, 0.5587337988018696730404]
+$ python3 literr_ms_plateau.py locate 0 0.7904851693 0.7904851694 60
+printed interval [0.7904851693, 0.7904851694] lies inside r^-1(3/7) = [0.7898275172569611554646, 0.7981040791116746451939]
+
+$ python3 literr_ms_plateau.py brute 12 0.7904851693 0.789827179451272
+alpha 0.7904851693 best rho^(1/n) over |w|<=12: 1.43975049197299828035 word length, #1s, word: (7, 3, '0010101') ratio 3/7
+alpha 0.789827179451272 best rho^(1/n) over |w|<=12: 1.43923676150202189872 word length, #1s, word: (12, 5, '001010010101') ratio 5/12
+
+$ python3 literr_ms_truncation.py
+8.11 cf [4, 4, 4, 4, 4, 4, 4] printed 0.4596704785
+  N=0 q_N=1 q_N+1=4  rho-version 0.20871215252207  trace-version 3.20000000000000
+  N=1 q_N=4 q_N+1=17  rho-version 0.45967134204088  trace-version 0.22266401639104
+  N=2 q_N=17 q_N+1=72  rho-version 0.45967047852940  trace-version 0.45975078463534
+  N=3 q_N=72 q_N+1=305  rho-version 0.45967047852940  trace-version 0.45967047852940
+  N=4 q_N=305 q_N+1=1292  rho-version 0.45967047852940  trace-version 0.45967047852940
+  N=5 q_N=1292 q_N+1=5473  rho-version 0.45967047852940  trace-version 0.45967047852940
+  N=6 q_N=5473 q_N+1=23184  rho-version 0.45967047852940  trace-version 0.45967047852940
+8.12 cf [3, 1, 5, 1, 1, 4, 1] printed 0.5587336687
+  N=0 q_N=1 q_N+1=3  rho-version 0.26794919243112  trace-version 1.99999999999999
+  N=1 q_N=3 q_N+1=4  rho-version 0.56697851024107  trace-version 0.48828124999999
+  N=2 q_N=4 q_N+1=23  rho-version 0.55873364859951  trace-version 1.48974817136886
+  N=3 q_N=23 q_N+1=27  rho-version 0.55873365514244  trace-version 0.55873349275673
+  N=4 q_N=27 q_N+1=50  rho-version 0.55873365514244  trace-version 0.55873366874660
+  N=5 q_N=50 q_N+1=227  rho-version 0.55873365514244  trace-version 0.55873365514244
+  N=6 q_N=227 q_N+1=277  rho-version 0.55873365514244  trace-version 0.55873365514244
+8.13 cf [2, 2, 1, 1, 4, 1, 1] printed 0.7904851693
+  N=0 q_N=1 q_N+1=2  rho-version 0.38196601125010  trace-version 1.33333333333333
+  N=1 q_N=2 q_N+1=5  rho-version 0.79671766392882  trace-version 0.41152263374485
+  N=2 q_N=5 q_N+1=7  rho-version 0.78974269660577  trace-version 0.84165335732157
+  N=3 q_N=7 q_N+1=12  rho-version 0.78982739268667  trace-version 0.77598207212985
+  N=4 q_N=12 q_N+1=55  rho-version 0.78982717945127  trace-version 0.79048516933871
+  N=5 q_N=55 q_N+1=67  rho-version 0.78982717945127  trace-version 0.78982717945127
+  N=6 q_N=67 q_N+1=122  rho-version 0.78982717945127  trace-version 0.78982717945127
