@@ -1634,6 +1634,8 @@ Round 41 closed. Four results were added (local problems on two-ended groups, fo
 
 **2026-12-28.** R56 added to Results (arose while making the round-55 science head H-MOBILE-DEGRADER): for a steady morphogen L on a half-line with flux eta that induces its own diffusible degrader S (D L'' = phi(L) psi(S), delta S'' = k S - beta(L), monotone kinetics), every family of solutions is weakly robust as eta -> infinity (bounded above and below at each point) when the degrader-load integral int^inf beta Gamma^(-1/2) is finite and there is no dead core, and collapses to 0 when that integral is infinite but int^inf Gamma^(-1/2) is finite and psi is unbounded; for power laws, weakly robust iff p > 2m + 1 and collapse for 1 < p <= 2m + 1; bounded psi or bounded beta give the two exceptions (robust, blow-up). This is the infinite-production limit, not the field's finite-fold robustness. Checked by two AI agents: the proof writer and a fresh-session reader who saw only the statement file, whose proof is published. Convergence of the limit, p <= 1, dead cores, finite domains and d >= 2 stay open. Novelty: partly known (the scalar case and the Keller-Osserman technique are classical); partial search, not claimed as first.
 
+**2026-12-28.** Added to Errors found in the literature: LE-9 (Morris and Sidorov, J. Eur. Math. Soc. 15 (2013) / arXiv:1107.3506, Examples 8.12 and 8.13). The printed parameters 0.5587336687 and 0.7904851693 are not α_γ for γ = 2^(1/3) − 1 and (e − 2)/(e − 1) (α_γ = 0.5587336551424… and 0.7898271794512…); they lie in the rational plateaus r^(-1)(6/23) and r^(-1)(3/7), where the pair has the finiteness property. Both agree with the trace formula (8.16) stopped at n = 4. Example 8.11 and the theorems are not affected. Checked by a concavity bracket and the plateau formula, independent of the product formula; found while checking the first case of the round-56 head. [Issue #9](https://github.com/Edward388/problem-web/issues/9).
+
 ## Problem Awards
 
 **Problem Awards.** Awards ranging from US$1 up to US$1,000,000 are offered for new conjectures that prove to be problems of lasting depth. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and whether an award is given, and its amount, is decided by the importance of the problem.
@@ -1722,6 +1724,17 @@ Errors in outside sources found during audits, novelty searches and independent 
 - Status: confirmed
 - Found: 2026-12-28
 - Links: [Issue #8](https://github.com/Edward388/problem-web/issues/8) · [Our computation](engine/literature-errors/singh-esp/README.md) · [Paper (arXiv)](https://arxiv.org/abs/2504.11757) · [Yildiz, Jaeger, Kiebel 2012 (preprint)](https://www.ai.rug.nl/minds/uploads/2519_Yildizetal12.pdf) · [Yildiz, Jaeger, Kiebel 2012 (journal)](https://doi.org/10.1016/j.neunet.2012.07.005)
+
+### LE-9. Two printed parameters without the finiteness property that lie in rational plateaus
+
+- Source: I. D. Morris and N. Sidorov, On a devil's staircase associated to the joint spectral radii of a family of pairs of matrices, J. Eur. Math. Soc. 15 (2013) 1747–1782; arXiv:1107.3506 v1 (18 Jul 2011), v2, v3 (10 Jun 2013), Sec. 8, Examples 8.12 and 8.13 (same text in all versions).
+- Kind: numerical discrepancy
+- What it says: For {A0, αA1}, A0 = [[1,1],[0,1]], A1 = [[1,0],[1,1]], and irrational γ, Theorems 2.3(iii) and 2.5 give a unique α_γ with r(α_γ) = γ, by the product (2.2); the pair then lacks the finiteness property. The examples are given as "new explicit parameters α such that the system {A0, αA1} does not possess the finiteness property": γ = 2^{1/3} − 1, α = 0.5587336687… (Ex. 8.12) and γ = (e − 2)/(e − 1), α = 0.7904851693… (Ex. 8.13). How the values were computed is not stated.
+- What we found: The printed values are not α_γ: α_γ = 0.5587336551424437775… (off by 1.4e−8) and 0.7898271794512721392… (off by 6.6e−4). The printed values lie inside the rational plateaus r^{-1}(6/23) and r^{-1}(3/7) (Theorem 2.3(ii)), so at those values the pair has the finiteness property. Both agree in all ten digits with the trace formula (8.16) of Remark 8.8 stopped at n = 4, before it has converged (our reconstruction of the cause). Example 8.11 and the theorems are not affected.
+- Evidence: The journal PDF and the TeX source of arXiv v1–v3 opened and Sec. 8 read. Our own checks, standard library only: a bracket of α_γ from the concavity of S alone (exact integer products of Christoffel words, width below 1e−80; it contains HMST's α_* and Example 8.11 and excludes 8.12 and 8.13); the plateau intervals of Theorem 2.3(ii), checked against the paper's Table 1; a brute-force search over all words of length ≤ 12; partial values of (2.2) and (8.16). Two earlier programs of ours (the product (2.2) and a bisection by the plateau formula) give the same α_γ.
+- Status: confirmed
+- Found: 2026-12-28
+- Links: [Issue #9](https://github.com/Edward388/problem-web/issues/9) · [Our computation](engine/literature-errors/morris-sidorov-examples/README.md) · [Paper (arXiv)](https://arxiv.org/abs/1107.3506) · [Paper (journal)](https://doi.org/10.4171/JEMS/402)
 
 ### Unresolved discrepancies
 
