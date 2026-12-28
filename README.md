@@ -1572,6 +1572,8 @@ Round 41 closed. Four results were added (local problems on two-ended groups, fo
 
 **2026-12-28.** R52 added to Results (arose while making the round-54 head HEAD-R54): a solvable group of order 13^6 \* 7^2 (F_13^6 extended by Z_7^2 acting through an element of order 7 of SL_2(F_13) on three blocks) has a non-degenerate cohomology class with no Lagrangian subgroup, which answers the first part of Question 1.4 of Ben David-Ginosar-Meir (arXiv 1309.2438) in the negative; the central extension gives a quasi-monomial character of a solvable group that is not monomial. Proved by the head writer and by a fresh-session reader who saw only the statement file; the adviser's check came after seeing the sketch and is not counted. Novelty: partly known (the question, the nilpotent case, the failure of normal Lagrangians and one direction of the monomial-Lagrangian link are printed); partial search, not claimed as first.
 
+**2026-12-28.** Added to Errors found in the literature: LE-8 (Singh et al., arXiv:2504.11757, Theorem 2.1: a spectral radius below 1/L does not give the echo state property). The tanh example W = [[0, 10], [-0.012, 1.1]] of Yildiz, Jaeger and Kiebel (2012) has spectral radius 0.9772 but fixed points other than the origin at zero input; checked by a certified derivation and an independent forward iteration. [Issue #8](https://github.com/Edward388/problem-web/issues/8).
+
 ## Problem Awards
 
 **Problem Awards.** Awards ranging from US$1 up to US$1,000,000 are offered for new conjectures that prove to be problems of lasting depth. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and whether an award is given, and its amount, is decided by the importance of the problem.
@@ -1649,6 +1651,17 @@ Errors in outside sources found during audits, novelty searches and independent 
 - Status: confirmed
 - Found: 2026-12-21
 - Links: [Issue #7](https://github.com/Edward388/problem-web/issues/7) · [Our computation](engine/literature-errors/borot-eynard-cm/README.md) · [Paper (arXiv)](https://arxiv.org/abs/1205.2261) · [LMFDB 19.a3](https://www.lmfdb.org/EllipticCurve/Q/19/a/3) · [LMFDB 11.a3](https://www.lmfdb.org/EllipticCurve/Q/11/a/3) · [LMFDB 43.a1](https://www.lmfdb.org/EllipticCurve/Q/43/a/1)
+
+### LE-8. Spectral radius below 1/L said to give the echo state property
+
+- Source: P. Singh, A. Kumar, S. Ghosh, Hrishit B P and B. Raman, Dynamics and Computational Principles of Echo State Networks: A Mathematical Perspective, arXiv:2504.11757v1 (16 Apr 2025), Sec. 2, Theorem 2.1.
+- Kind: mathematical error
+- What it says: For x(t+1) = F(W x(t) + W_in u(t+1) + b) with F componentwise and L-Lipschitz in a norm, Theorem 2.1: "If ρ(W_res) < 1/L, then the reservoir system (22) possesses the echo state property" (unique trajectory for every bounded input; trajectories with the same input converge together). ρ is the spectral radius.
+- What we found: False as stated. Take F = tanh (L = 1 in the Euclidean norm), zero input, b = 0 and W = [[0, 10], [−0.012, 1.1]] from Yildiz, Jaeger and Kiebel (Neural Networks 35, 2012, Fig. 6): ρ(W) = 0.9772 < 1, but x ↦ tanh(Wx) has fixed points other than the origin, so the constant solutions 0 and x* never come together. The proof's step "we can choose a norm with ||W_res|| ≤ r < 1/L" changes the norm without changing L. The statement holds with the induced operator norm (e.g. the largest singular value) in place of ρ. No other statement in the paper restricts the theorem.
+- Evidence: The paper opened and Theorem 2.1 with its proof read (pdftotext of v1, pp. 16–17); the Yildiz–Jaeger–Kiebel preprint opened and Sec. 3 read. Two checks of our own: a certified derivation (eigenvalues (1.1 ± √0.73)/2, and sign changes g(0.05) > 0, g(0.3) < 0, g(0.9) > 0 of g(s) = atanh(s) + 0.012 tanh(10s) − 1.1s, which give nonzero fixed points), and forward iteration (from (1,1) the orbit converges to the attracting fixed point (0.9997, 0.4384); for the 4-dimensional example of the same paper, ρ = 0.9547, orbits stay at norm ≥ 1.268).
+- Status: confirmed
+- Found: 2026-12-28
+- Links: [Issue #8](https://github.com/Edward388/problem-web/issues/8) · [Our computation](engine/literature-errors/singh-esp/README.md) · [Paper (arXiv)](https://arxiv.org/abs/2504.11757) · [Yildiz, Jaeger, Kiebel 2012 (preprint)](https://www.ai.rug.nl/minds/uploads/2519_Yildizetal12.pdf) · [Yildiz, Jaeger, Kiebel 2012 (journal)](https://doi.org/10.1016/j.neunet.2012.07.005)
 
 ### Unresolved discrepancies
 

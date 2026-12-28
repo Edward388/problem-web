@@ -1,0 +1,17 @@
+$ python3 literr_singh_certify.py
+trace 1.1 det 0.120 discriminant 0.730
+eigenvalues (real): 0.97720018726587654090  0.12279981273412343690
+rho(W) < 1: True (rho = 0.97720018726587654090)
+g(0.05) = 5.87135165611385304897e-04
+g(0.3) = -8.53973875264751880465e-03
+g(0.9) = 4.94219489217700702621e-01
+nonzero fixed point exists: True (zeros of g in (0.05, 0.3) and (0.3, 0.9); oddness gives two more)
+sigma_max(W) = 10.060318 (not below 1)
+
+$ python3 literr_singh_iterate.py
+W2 eigenvalues 0.9772+0.0000i, 0.1228+0.0000i | rho 0.9772 | sigma_max 10.0603
+W4 eigenvalues 0.2546-0.9201i, 0.2546+0.9201i, -0.4896-0.5668i, -0.4896+0.5668i | rho 0.9547 | sigma_max 4.3311
+W2 from (1,1) after 5000 steps: (0.99969, 0.43837) | from the origin: (0, 0)
+W2 fixed-point residual 0.000e+00 | Jacobian eigenvalue moduli there 6.794e-05, 0.8886
+W2 distance between the two zero-input solutions: 1.0916 (constant, does not tend to 0)
+W4 min ||x_t|| over t in [20000, 22000] for 5 random starts: 1.2682, 1.2682, 1.2682, 1.2682, 1.2682
