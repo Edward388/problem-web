@@ -1513,6 +1513,8 @@ Second sealed set, 10 conjectures across number theory, combinatorics, graphs an
 
 **2026-12-26.** R49: source-check labels added. Original PDF checked for arXiv 2607.05212 v1 and arXiv 2510.19397 v3 (the cited passages were read in the PDF text); original PDF not checked for arXiv 1906.06748, 2002.01371 and 2508.20010 (HTML or abstract pages only). No statement changed.
 
+2026-12-27: Round 46 closed. Tail well: the class was made exact (semisimple groups, reducibility data, bounded average orbit count); the elementary reduction L45 was checked by two AI agents; the first case (binary quintic forms, maximal family, GRH) agreed with the tail prediction, while a committed trend clause on the top 1% of fibres failed. Science: a dependency map of quantum thermalization (91 papers) gave a new well on forced gap coincidences in random Pauli chains versus free-fermion solvability; the claw-free part is due to Chapman-Flammia and Chapman-Elman-Mann, and the converse is open (scores 13 and 13; not published). The distinct-gaps question for translation-invariant chains is Collected (Huang).
+
 2026-12-27: The front Dependency graph block now shows two field maps side by side: arithmetic statistics and quantum many-body thermalization (round 46: 185 nodes, 164 edges, 92 papers; main meeting point: level and gap separation). Each has a title, its neighbourhood figure and a link to its whole graph.
 
 2026-12-26: The dependency graph of arithmetic statistics is now shown at the top of this page, above the lists: the figure of the neighbourhood of its main meeting point, linking to the whole graph.
