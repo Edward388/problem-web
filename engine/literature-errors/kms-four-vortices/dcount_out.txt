@@ -1,0 +1,35 @@
+(a) N=4 generic Gamma>0 | sum Gamma = 119/10 | L == 0: False | rank dJ = 3 | rank B = 2 | d = 4
+   B equals +-(eps_abc L_c) entrywise: True
+(a) N=4 generic Gamma>0 | sum Gamma = 25 | L == 0: False | rank dJ = 3 | rank B = 2 | d = 4
+   B equals +-(eps_abc L_c) entrywise: True
+(a) N=4 generic Gamma>0 | sum Gamma = 167/12 | L == 0: False | rank dJ = 3 | rank B = 2 | d = 4
+   B equals +-(eps_abc L_c) entrywise: True
+(a) N=4 generic Gamma>0 | sum Gamma = 739/60 | L == 0: False | rank dJ = 3 | rank B = 2 | d = 4
+   B equals +-(eps_abc L_c) entrywise: True
+(a) N=4 generic Gamma>0 | sum Gamma = 97/4 | L == 0: False | rank dJ = 3 | rank B = 2 | d = 4
+   B equals +-(eps_abc L_c) entrywise: True
+(b) N=4 sum Gamma = 0 | sum Gamma = 0 | L == 0: False | rank dJ = 3 | rank B = 2 | d = 4
+   B equals +-(eps_abc L_c) entrywise: True
+(b) N=4 sum Gamma = 0 | sum Gamma = 0 | L == 0: False | rank dJ = 3 | rank B = 2 | d = 4
+   B equals +-(eps_abc L_c) entrywise: True
+(b) N=4 sum Gamma = 0 | sum Gamma = 0 | L == 0: False | rank dJ = 3 | rank B = 2 | d = 4
+   B equals +-(eps_abc L_c) entrywise: True
+(b) N=4 sum Gamma = 0 | sum Gamma = 0 | L == 0: False | rank dJ = 3 | rank B = 2 | d = 4
+   B equals +-(eps_abc L_c) entrywise: True
+(b) N=4 sum Gamma = 0 | sum Gamma = 0 | L == 0: False | rank dJ = 3 | rank B = 2 | d = 4
+   B equals +-(eps_abc L_c) entrywise: True
+(c) N=4 L = 0 | sum Gamma = 20 | L == 0: True | rank dJ = 3 | rank B = 0 | d = 2
+   B equals +-(eps_abc L_c) entrywise: True
+(c) N=4 L = 0 | sum Gamma = 20 | L == 0: True | rank dJ = 3 | rank B = 0 | d = 2
+   B equals +-(eps_abc L_c) entrywise: True
+(c) N=4 L = 0 | sum Gamma = 52/3 | L == 0: True | rank dJ = 3 | rank B = 0 | d = 2
+   B equals +-(eps_abc L_c) entrywise: True
+(d) N=3 generic Gamma>0 | sum Gamma = 28/3 | L == 0: False | rank dJ = 3 | rank B = 2 | d = 2
+   B equals +-(eps_abc L_c) entrywise: True
+(d) N=3 generic Gamma>0 | sum Gamma = 29/3 | L == 0: False | rank dJ = 3 | rank B = 2 | d = 2
+   B equals +-(eps_abc L_c) entrywise: True
+(d) N=3 generic Gamma>0 | sum Gamma = 151/30 | L == 0: False | rank dJ = 3 | rank B = 2 | d = 2
+   B equals +-(eps_abc L_c) entrywise: True
+SUMMARY d values: {'a': [4], 'b': [4], 'c': [2], 'd': [2]}
+PRED KMS-1 (b) sum Gamma = 0, L != 0 gives d = 4 = HELD
+PRED KMS-2 (c) L = 0 gives d = 2 = HELD

@@ -1,0 +1,20 @@
+group (surface, N, alpha_deg; -1 = generic) | orbits | chaotic | regular | undecided | median rho | median lam(T) | max lam(T) among regular | min lam(T) among chaotic
+('s2', 4, -1.0) | 24 | 13 | 11 | 0 | 0.4206 | 0.2309 | 0.00622 | 0.1211
+('s2', 3, -1.0) | 24 | 0 | 24 | 0 | 0.5875 | 0.004471 | 0.006018 | nan
+('rp2', 4, 0.0) | 24 | 0 | 23 | 1 | 1.365e-17 | 0.005044 | 0.006405 | nan
+('rp2', 4, 0.5) | 24 | 4 | 19 | 1 | 0.003235 | 0.005124 | 0.005723 | 0.0793
+MISSING ORBITS (counted undecided): ('rp2', 4, 1.0) 2
+('rp2', 4, 1.0) | 22 | 3 | 19 | 2 | 0.006075 | 0.005605 | 0.006221 | 0.5608
+('rp2', 4, 2.0) | 24 | 5 | 19 | 0 | 0.01267 | 0.005332 | 0.006121 | 0.3686
+('rp2', 4, 5.0) | 24 | 7 | 16 | 1 | 0.029 | 0.005279 | 0.006885 | 0.08089
+('s2z', 4, -1.0) | 24 | 20 | 4 | 0 | 0.4995 | 0.6247 | 0.005332 | 0.0797
+PRED K1 s2 N=4 generic >= 1 chaotic (known chaos) = HELD {'regular': 11, 'chaotic': 13, 'undecided': 0}
+PRED K2 s2 N=3 generic 0 chaotic (known integrable) = HELD {'regular': 24, 'undecided': 0}
+PRED K3 rp2 N=4 L=0 0 chaotic (known integrable) = HELD {'regular': 23, 'undecided': 1}
+PRED Q1 rp2 N=4 alpha=0.5 >= 1 chaotic = HELD {'regular': 19, 'chaotic': 4, 'undecided': 1}
+PRED Q2 rp2 N=4 alpha=1 >= 1 chaotic = HELD {'regular': 19, 'chaotic': 3, 'undecided': 2}
+PRED Q3 rp2 N=4 alpha=2 >= 1 chaotic = HELD {'chaotic': 5, 'regular': 19, 'undecided': 0}
+PRED Q4 rp2 N=4 alpha=5 >= 1 chaotic = HELD {'chaotic': 7, 'regular': 16, 'undecided': 1}
+PRED Z s2 N=4 zero total circulation, generic L: >= 1 chaotic = HELD {'chaotic': 20, 'regular': 4, 'undecided': 0}
+UNDECIDED total: 5
+CHUNK_STOPPED rp2 4 1 2052 rc=124

@@ -1674,6 +1674,12 @@ Round 41 closed. Four results were added (local problems on two-ended groups, fo
 
 **2026-12-28.** R58 added to Results (arose in the round-58 dig of the science head H-MOBILE-DEGRADER-D, raising its ladder cell): for the point-source system -Delta L + L^p S^q = eta delta_0, -Delta S + S = L^m on R^d, d >= 3 (p > 1, q, m > 0, decay at infinity), a solution exists for every eta > 0 when m(d-2) < d and p(d-2) + q max(m(d-2) - 2, 0) < d, one of them below eta Gamma_0; with R57 (A), a solution exists for some eta iff for every eta iff a > d-2 and m(d-2) < d. The q = 0 slice is classical (Benilan-Brezis 1975) and the Schauder method for systems with diffuse data is Orsina-Ponce's (2008). Checked by two AI agents: the proof writer and a fresh-session reader who saw only the statement file, whose proof is published. Uniqueness, eta -> inf and d = 2 stay open. Novelty: partly known (the scalar slice and the techniques are classical); partial search, not claimed as first.
 
+2026-12-28: Rounds 55-58 closed. One new problem was published (H-JSR-2x2, final score 16: does every finite set of 2x2 matrices with algebraic entries attain its joint spectral radius on a periodic product?); three heads became wells (a self-induced mobile degrader, 13; ESS-TURAN on coexisting stable polymorphisms, 12; H-ARG-BAD on arguments of algebraic numbers, 12). Results R52-R58 were added, each checked by two AI agents, and two literature errors were confirmed (LE-8, LE-9). Records kept: the numerical evidence that one allele pattern is not realisable was found unreliable (a near-zero margin is not evidence), a published N = 3200 figure for H-LV-BAND was withdrawn, a committed certification method failed on 7 of 13 hardest-case pairs (they were certified by methods added afterwards, marked as such), and one rung theorem was reduced to a two-line argument and not counted.
+
+**2026-12-28.** Correction to 2026-12-28 (H-LV-BAND): the N = 3200 runs at kappa = 1.5 were completed (76 of 80 instances) with a checkpointed search; multiple end states are now observed at N = 3200 (5/76); the trend with N remains undecided.
+
+**2026-12-28.** New entry LE-10 in Errors found in the literature (unresolved discrepancy): a survey remark by Khesin, Misiolek and Shnirelman (ARMA 2023, Sec. 10.2) states integrability of four vortices on the sphere at zero total vorticity, while the integrability theorem it summarises (Modin and Viviani, Theorem 2) needs zero momentum, as the same paper says two sentences later; non-integrability at zero total vorticity is not proved (exact reduction count and numerics only). [Issue #10](https://github.com/Edward388/problem-web/issues/10).
+
 ## Problem Awards
 
 **Problem Awards.** Awards ranging from US$1 up to US$1,000,000 are offered for new conjectures that prove to be problems of lasting depth. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and whether an award is given, and its amount, is decided by the importance of the problem.
@@ -1797,6 +1803,17 @@ Errors in outside sources found during audits, novelty searches and independent 
 - Status: unresolved discrepancy
 - Found: 2026-12-14
 - Links: [Issue #4](https://github.com/Edward388/problem-web/issues/4)
+
+### LE-10. Four vortices on the sphere: 'zero total vorticity' where the integrability theorem needs zero momentum
+
+- Source: B. Khesin, G. Misiolek and A. Shnirelman, Geometric hydrodynamics in open problems, Arch. Ration. Mech. Anal. 247 (2023) 15, Sec. 10.2, pp. 25-26 (journal-layout author PDF); same sentence in arXiv:2205.01143v2, Sec. 10.2.
+- Kind: condition differs from the source theorem
+- What it says: In a survey remark (not a theorem): integrability "still holds for 4 vortices at zero total vorticity on the sphere S^2", and in the same sentence "at zero total vorticity and momentum on the plane R^2", followed by a citation [80, 81, 158] for non-integrability of N >= 4 generic vortices. In the same sentence, 'total vorticity' on the plane is the circulation, listed separately from the momentum.
+- What we found: The integrability theorem for N = 4 on S^2 (Modin and Viviani, arXiv:2003.00716, Theorem 2) needs zero momentum J = sum Gamma_i x_i = 0, not zero circulation sum Gamma_i = 0; on S^2 neither condition implies the other. The same paper, two sentences later, states the sphere condition as zero angular momentum. At sum Gamma_i = 0 with J != 0, SO(3) reduction leaves a 4-dimensional reduced space (no integrability from symmetry), and our numerics show chaotic orbits. Non-integrability at sum Gamma_i = 0 is not proved, so we record a discrepancy; a wording slip carried over from the planar case is our guess at the cause, not confirmed.
+- Evidence: Journal-layout PDF, arXiv v2 and Modin-Viviani v3 opened and the passages read. Exact rational count of the reduced dimension (bracket matrix of the SO(3) momentum map, rank 2 when J != 0, 0 when J = 0, independent of sum Gamma_i); separate numerics with a decision rule committed first (S^2, N = 4, strengths summing to zero, generic positions: 20 of 24 orbits chaotic). An independent reader, given only the statement, proved integrability on {J = 0} and could not decide the case sum Gamma_i = 0. Cited works [80, 81, 158] not opened.
+- Status: unresolved discrepancy
+- Found: 2026-12-28
+- Links: [Issue #10](https://github.com/Edward388/problem-web/issues/10) · [Our computation](engine/literature-errors/kms-four-vortices/README.md) · [Paper (arXiv)](https://arxiv.org/abs/2205.01143) · [Paper (journal)](https://doi.org/10.1007/s00205-023-01848-x) · [Modin-Viviani (arXiv)](https://arxiv.org/abs/2003.00716)
 
 ## Archive
 
