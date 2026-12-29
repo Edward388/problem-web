@@ -1688,6 +1688,8 @@ Round 41 closed. Four results were added (local problems on two-ended groups, fo
 
 **2026-12-28.** H-LAGRANGE-ONLY, more open-side evidence: with the prediction and judging rule committed before the runs, 23 configurations on the slice (n = 4, no dominance, c in the Z-span) chosen by a fixed rule plus 3 controls were run to T = 1e7: 21 grow, 0 flat, 2 undecided (both near dominance), controls passed. Together with the first three: 24 growing, 0 flat, 2 undecided (numerics only, one writer; Q-independence of the solved lambda_1 not proved).
 
+**2026-12-28.** New Wildcard H-DOWNSET-LATTICE (New, partial search; round-62 mathematics head from MathOverflow question 26358 and Tao's blog): if a finite down-set of N^d tiles Z^d by translations, must it also tile by the translates of a lattice? Final score 15 (both scorers 15). Evidence: every down-set with |D| <= 12 in d = 3 and |D| <= 10 in d = 4 decided by exact certificates from two independent implementations, no counterexample. The non-lattice polycube tiles of Gambini and Vuillon (2012) were checked and are not down-sets. Open first cases include three one-sided error balls of sizes 22, 26 and 33 (Wei-Schwartz, Buzaglo-Etzion) with no lattice tiling.
+
 ## Problem Awards
 
 **Problem Awards.** Awards ranging from US$1 up to US$1,000,000 are offered for new conjectures that prove to be problems of lasting depth. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and whether an award is given, and its amount, is decided by the importance of the problem.
