@@ -1,0 +1,32 @@
+# Outputs of the checks, 2026-12-29 (each run under 30 s on a laptop unless marked)
+## checkcert.py (second code of the well agent) on every certificate
+B(10,2,1,0) |B|=56 cert_10_2_1_-3_4_10_2.txt: equations 363, orbits touched 603, sum y = 198197/65536, max = 197531/65536, gap = 333/32768 -> VALID (no tiling)
+B(4,2,1,0) |B|=11 cert_4_2_1_-1_2_6_4.txt: equations 30, orbits touched 34, sum y = 59/16, max = 29/8, gap = 1/16 -> VALID (no tiling)
+B(4,2,2,0) |B|=33 cert_4_2_2_-2_3_6_6.txt: equations 97, orbits touched 173, sum y = 9, max = 69/8, gap = 3/8 -> VALID (no tiling)
+B(5,2,2,0) |B|=51 cert_5_2_2_-2_3_7_7.txt: equations 158, orbits touched 328, sum y = 283/32, max = 491/64, gap = 75/64 -> VALID (no tiling)
+B(5,3,1,0) |B|=26 cert_5_3_1_-1_2_8_8.txt: equations 52, orbits touched 61, sum y = 77/16, max = 71/16, gap = 3/8 -> VALID (no tiling)
+B(5,3,1,0) |B|=26 cert_5_3_1_-2_3_8_8.txt: equations 249, orbits touched 235, sum y = 1459/256, max = 77/16, gap = 227/256 -> VALID (no tiling)
+B(6,2,1,0) |B|=22 cert_6_2_1_-1_2_8_8.txt: equations 58, orbits touched 72, sum y = 941/256, max = 397/128, gap = 147/256 -> VALID (no tiling)
+B(6,2,2,0) |B|=73 cert_6_2_2_-2_3_99_1.txt: equations 12, orbits touched 65, sum y = 323/64, max = 5, gap = 3/64 -> VALID (no tiling)
+B(7,2,1,0) |B|=29 cert_7_2_1_-1_2_9_9.txt: equations 78, orbits touched 100, sum y = 919/256, max = 851/256, gap = 17/64 -> VALID (no tiling)
+B(7,2,2,0) |B|=99 cert_7_2_2_-2_3_99_2.txt: equations 153, orbits touched 351, sum y = 6323/1024, max = 24903/4096, gap = 389/4096 -> VALID (no tiling)
+B(8,2,1,0) |B|=37 cert_8_2_1_-1_2_10_10.txt: equations 91, orbits touched 127, sum y = 3289/1024, max = 3253/1024, gap = 9/256 -> VALID (no tiling)
+B(9,2,1,0) |B|=46 cert_9_2_1_-2_3_9_9.txt: equations 1551, orbits touched 1865, sum y = 214289/65536, max = 49693/16384, gap = 15517/65536 -> VALID (no tiling)
+## symcheck.py (results writer; no S_n averaging, one variable per pair {d,-d}, equations expanded over all coordinate permutations)
+cert_10_2_1_-3_4_10_2.txt: over 30 s on a laptop, not run to the end (not counted)
+B(4,2,1,0) cert_4_2_1_-1_2_6_4.txt: certificate equations 30, expanded equations 235, pair variables 301, gap = 1/16 -> VALID (no tiling)
+B(4,2,2,0) cert_4_2_2_-2_3_6_6.txt: certificate equations 97, expanded equations 1047, pair variables 2244, gap = 3/8 -> VALID (no tiling)
+B(5,2,2,0) cert_5_2_2_-2_3_7_7.txt: certificate equations 158, expanded equations 4873, pair variables 13408, gap = 75/64 -> VALID (no tiling)
+B(5,3,1,0) cert_5_3_1_-1_2_8_8.txt: certificate equations 52, expanded equations 1008, pair variables 1542, gap = 3/8 -> VALID (no tiling)
+B(5,3,1,0) cert_5_3_1_-2_3_8_8.txt: certificate equations 249, expanded equations 7705, pair variables 8403, gap = 227/256 -> VALID (no tiling)
+B(6,2,1,0) cert_6_2_1_-1_2_8_8.txt: certificate equations 58, expanded equations 3201, pair variables 6128, gap = 147/256 -> VALID (no tiling)
+B(6,2,2,0) cert_6_2_2_-2_3_99_1.txt: certificate equations 12, expanded equations 142, pair variables 3629, gap = 3/64 -> VALID (no tiling)
+B(7,2,1,0) cert_7_2_1_-1_2_9_9.txt: certificate equations 78, expanded equations 11448, pair variables 27008, gap = 17/64 -> VALID (no tiling)
+B(7,2,2,0) cert_7_2_2_-2_3_99_2.txt: certificate equations 153, expanded equations 32441, pair variables 171551, gap = 389/4096 -> VALID (no tiling)
+B(8,2,1,0) cert_8_2_1_-1_2_10_10.txt: certificate equations 91, expanded equations 38899, pair variables 114820, gap = 9/256 -> VALID (no tiling)
+cert_9_2_1_-2_3_9_9.txt: over 30 s on a laptop, not run to the end (not counted)
+## lpcert.py re-run by the results writer for the four new cases (the written certificate files are byte-identical to those in certs/)
+B(9,2,1,0) |B|=46 V: entries [-2,3] supp<=9 big<=9  vars=2476 eqs=2002 INFEASIBLE (phase-1 value 0.2698); EXACT Farkas certificate: gap 15517/65536 = 0.2368, denominator 65536, 1551 equations used
+B(10,2,1,0) |B|=56 V: entries [-3,4] supp<=10 big<=2  vars=1701 eqs=1016 INFEASIBLE (phase-1 value 0.02426); EXACT Farkas certificate: gap 333/32768 = 0.01016, denominator 65536, 363 equations used
+B(5,2,2,0) |B|=51 V: entries [-2,3] supp<=7 big<=7  vars=474 eqs=252 INFEASIBLE (phase-1 value 2.863); EXACT Farkas certificate: gap 75/64 = 1.172, denominator 64, 158 equations used
+B(7,2,2,0) |B|=99 V: entries [-2,3] supp<=99 big<=2  vars=680 eqs=246 INFEASIBLE (phase-1 value 0.1742); EXACT Farkas certificate: gap 389/4096 = 0.09497, denominator 4096, 153 equations used

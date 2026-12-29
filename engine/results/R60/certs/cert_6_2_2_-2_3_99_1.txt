@@ -1,0 +1,14 @@
+# B(6,2,2,0) |B|=73 V: entries [-2,3] supp<=99 big<=1  vars=277 eqs=91
+# Farkas certificate for the pair-correlation LP; gap 3/64
+EQ  1
+EQ 1 1
+EQ 2 1
+EQ 1,1 1
+EQ 1,2 1
+EQ 1,1,1 1
+EQ -1,-1,-1,-1 -3/128
+EQ -2,1,1,1,1 -3/4
+EQ 1,1,1,1,1 -13/128
+EQ -1,1,1,1,1,1 -13/128
+EQ 1,1,1,1,1,1 5/128
+EQ 1,1,1,1,1,2 -1/64
