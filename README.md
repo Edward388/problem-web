@@ -1750,6 +1750,8 @@ Round 41 closed. Four results were added (local problems on two-ended groups, fo
 
 **2026-12-29.** New result R62 (two AI agents with independent exact computations, a third computation and a fresh-session reading; not yet peer reviewed): for the Coxeter group W(D_5) there are positive weights on the 20 reflections for which the spectral gap of the weighted reflection walk lies only on an irreducible representation with c_chi = 12 > h = 8, so the first part of Question 9.3 of Chapuy and Douvropoulos has a negative answer. Found while testing the round-67 head H-SIGNED-ALDOUS, whose first form was refuted at n = 5..
 
+**2026-12-29.** H-SYM-RIGID published as a Wildcard (final score 16 by two uninvolved scorers plus a third on the split cell): is every matrix family invariant under a transitive group action non-rigid in Valiant's sense over C? Sharpened from the open question in Dvir-Liu (Theory of Computing 2020, Sec. 9) and the reverse of their Conjecture 9.1. First case: Johnson schemes (exact, not the hardest side); the hardest side (non-commutative centraliser algebras such as SL_2(F_p) circulants) has no evidence yet. Round 68 also: H-QS-RING 13 (well)..
+
 ## Problem Awards
 
 **Problem Awards.** Awards ranging from US$1 up to US$1,000,000 are offered for new conjectures that prove to be problems of lasting depth. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and whether an award is given, and its amount, is decided by the importance of the problem.
