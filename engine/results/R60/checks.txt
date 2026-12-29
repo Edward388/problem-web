@@ -30,3 +30,7 @@ B(9,2,1,0) |B|=46 V: entries [-2,3] supp<=9 big<=9  vars=2476 eqs=2002 INFEASIBL
 B(10,2,1,0) |B|=56 V: entries [-3,4] supp<=10 big<=2  vars=1701 eqs=1016 INFEASIBLE (phase-1 value 0.02426); EXACT Farkas certificate: gap 333/32768 = 0.01016, denominator 65536, 363 equations used
 B(5,2,2,0) |B|=51 V: entries [-2,3] supp<=7 big<=7  vars=474 eqs=252 INFEASIBLE (phase-1 value 2.863); EXACT Farkas certificate: gap 75/64 = 1.172, denominator 64, 158 equations used
 B(7,2,2,0) |B|=99 V: entries [-2,3] supp<=99 big<=2  vars=680 eqs=246 INFEASIBLE (phase-1 value 0.1742); EXACT Farkas certificate: gap 389/4096 = 0.09497, denominator 4096, 153 equations used
+
+symcheck.py on a cluster node (2026-12-29):
+B(10,2,1,0): equations 363, expanded 1660991, pair variables 6977755, gap = 333/32768 -> VALID (412 s)
+B(9,2,1,0): equations 1551, expanded 8653834, pair variables 17163870, gap = 15517/65536 -> VALID (2382 s)
