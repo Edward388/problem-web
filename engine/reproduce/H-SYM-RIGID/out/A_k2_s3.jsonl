@@ -1,0 +1,24 @@
+{"code": "A", "n": 5, "k": 2, "seed": 3, "s": 0, "N": 10, "c": [469, -71, -722], "d": ["-111"], "rank": 5, "changes": 10, "pred_rank": 5, "pred_changes": 10}
+{"code": "A", "n": 5, "k": 2, "seed": 3, "s": 1, "N": 10, "c": [469, -71, -722], "d": ["1191", "651"], "rank": 1, "changes": 70, "pred_rank": 1, "pred_changes": 70}
+{"code": "A", "n": 6, "k": 2, "seed": 3, "s": 0, "N": 15, "c": [-512, -370, 306], "d": ["534"], "rank": 6, "changes": 15, "pred_rank": 6, "pred_changes": 15}
+{"code": "A", "n": 6, "k": 2, "seed": 3, "s": 1, "N": 15, "c": [-512, -370, 306], "d": ["-818", "-676"], "rank": 1, "changes": 135, "pred_rank": 1, "pred_changes": 135}
+{"code": "A", "n": 7, "k": 2, "seed": 3, "s": 0, "N": 21, "c": [308, -322, -444], "d": ["508"], "rank": 7, "changes": 21, "pred_rank": 7, "pred_changes": 21}
+{"code": "A", "n": 7, "k": 2, "seed": 3, "s": 1, "N": 21, "c": [308, -322, -444], "d": ["752", "122"], "rank": 1, "changes": 231, "pred_rank": 1, "pred_changes": 231}
+{"code": "A", "n": 8, "k": 2, "seed": 3, "s": 0, "N": 28, "c": [-833, 900, 344], "d": ["-2289"], "rank": 8, "changes": 28, "pred_rank": 8, "pred_changes": 28}
+{"code": "A", "n": 8, "k": 2, "seed": 3, "s": 1, "N": 28, "c": [-833, 900, 344], "d": ["-1177", "556"], "rank": 1, "changes": 364, "pred_rank": 1, "pred_changes": 364}
+{"code": "A", "n": 9, "k": 2, "seed": 3, "s": 0, "N": 36, "c": [-226, 933, 422], "d": ["-1670"], "rank": 9, "changes": 36, "pred_rank": 9, "pred_changes": 36}
+{"code": "A", "n": 9, "k": 2, "seed": 3, "s": 1, "N": 36, "c": [-226, 933, 422], "d": ["-648", "511"], "rank": 1, "changes": 540, "pred_rank": 1, "pred_changes": 540}
+{"code": "A", "n": 10, "k": 2, "seed": 3, "s": 0, "N": 45, "c": [-651, 937, 448], "d": ["-2077"], "rank": 10, "changes": 45, "pred_rank": 10, "pred_changes": 45}
+{"code": "A", "n": 10, "k": 2, "seed": 3, "s": 1, "N": 45, "c": [-651, 937, 448], "d": ["-1099", "489"], "rank": 1, "changes": 765, "pred_rank": 1, "pred_changes": 765}
+{"code": "A", "n": 11, "k": 2, "seed": 3, "s": 0, "N": 55, "c": [-607, 130, -6], "d": ["-873"], "rank": 11, "changes": 55, "pred_rank": 11, "pred_changes": 55}
+{"code": "A", "n": 11, "k": 2, "seed": 3, "s": 1, "N": 55, "c": [-607, 130, -6], "d": ["-601", "136"], "rank": 1, "changes": 1045, "pred_rank": 1, "pred_changes": 1045}
+{"code": "A", "n": 12, "k": 2, "seed": 3, "s": 0, "N": 66, "c": [198, -641, 225], "d": ["1705"], "rank": 12, "changes": 66, "pred_rank": 12, "pred_changes": 66}
+{"code": "A", "n": 12, "k": 2, "seed": 3, "s": 1, "N": 66, "c": [198, -641, 225], "d": ["-27", "-866"], "rank": 1, "changes": 1386, "pred_rank": 1, "pred_changes": 1386}
+{"code": "A", "n": 13, "k": 2, "seed": 3, "s": 0, "N": 78, "c": [-612, 416, 181], "d": ["-1263"], "rank": 13, "changes": 78, "pred_rank": 13, "pred_changes": 78}
+{"code": "A", "n": 13, "k": 2, "seed": 3, "s": 1, "N": 78, "c": [-612, 416, 181], "d": ["-793", "235"], "rank": 1, "changes": 1794, "pred_rank": 1, "pred_changes": 1794}
+{"code": "A", "n": 14, "k": 2, "seed": 3, "s": 0, "N": 91, "c": [-743, -917, -979], "d": ["112"], "rank": 14, "changes": 91, "pred_rank": 14, "pred_changes": 91}
+{"code": "A", "n": 14, "k": 2, "seed": 3, "s": 1, "N": 91, "c": [-743, -917, -979], "d": ["236", "62"], "rank": 1, "changes": 2275, "pred_rank": 1, "pred_changes": 2275}
+{"code": "A", "n": 15, "k": 2, "seed": 3, "s": 0, "N": 105, "c": [953, 12, 321], "d": ["1250"], "rank": 15, "changes": 105, "pred_rank": 15, "pred_changes": 105}
+{"code": "A", "n": 15, "k": 2, "seed": 3, "s": 1, "N": 105, "c": [953, 12, 321], "d": ["632", "-309"], "rank": 1, "changes": 2835, "pred_rank": 1, "pred_changes": 2835}
+{"code": "A", "n": 16, "k": 2, "seed": 3, "s": 0, "N": 120, "c": [-231, -35, -986], "d": ["-1147"], "rank": 16, "changes": 120, "pred_rank": 16, "pred_changes": 120}
+{"code": "A", "n": 16, "k": 2, "seed": 3, "s": 1, "N": 120, "c": [-231, -35, -986], "d": ["755", "951"], "rank": 1, "changes": 3480, "pred_rank": 1, "pred_changes": 3480}

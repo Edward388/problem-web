@@ -1,0 +1,12 @@
+{"code": "A", "n": 7, "k": 3, "seed": 2, "s": 0, "N": 35, "c": [500, 291, 295, 433], "d": ["79"], "rank": 21, "changes": 35, "pred_rank": 21, "pred_changes": 35}
+{"code": "A", "n": 7, "k": 3, "seed": 2, "s": 1, "N": 35, "c": [500, 291, 295, 433], "d": ["481", "134"], "rank": 7, "changes": 455, "pred_rank": 7, "pred_changes": 455}
+{"code": "A", "n": 7, "k": 3, "seed": 2, "s": 2, "N": 35, "c": [500, 291, 295, 433], "d": ["67", "-142", "-138"], "rank": 1, "changes": 1085, "pred_rank": 1, "pred_changes": 1085}
+{"code": "A", "n": 8, "k": 3, "seed": 2, "s": 0, "N": 56, "c": [-316, 342, -421, -141], "d": ["-2464"], "rank": 28, "changes": 56, "pred_rank": 28, "pred_changes": 56}
+{"code": "A", "n": 8, "k": 3, "seed": 2, "s": 1, "N": 56, "c": [-316, 342, -421, -141], "d": ["665", "1043"], "rank": 8, "changes": 896, "pred_rank": 8, "pred_changes": 896}
+{"code": "A", "n": 8, "k": 3, "seed": 2, "s": 2, "N": 56, "c": [-316, 342, -421, -141], "d": ["-175", "483", "-280"], "rank": 1, "changes": 2576, "pred_rank": 1, "pred_changes": 2576}
+{"code": "A", "n": 9, "k": 3, "seed": 2, "s": 0, "N": 84, "c": [-38, -808, 119, 52], "d": ["2691"], "rank": 36, "changes": 84, "pred_rank": 36, "pred_changes": 84}
+{"code": "A", "n": 9, "k": 3, "seed": 2, "s": 1, "N": 84, "c": [-38, -808, 119, 52], "d": ["-291", "-994"], "rank": 9, "changes": 1596, "pred_rank": 9, "pred_changes": 1596}
+{"code": "A", "n": 9, "k": 3, "seed": 2, "s": 2, "N": 84, "c": [-38, -808, 119, 52], "d": ["-90", "-860", "67"], "rank": 1, "changes": 5376, "pred_rank": 1, "pred_changes": 5376}
+{"code": "A", "n": 10, "k": 3, "seed": 2, "s": 0, "N": 120, "c": [-631, -413, 911, 635], "d": ["2706"], "rank": 45, "changes": 120, "pred_rank": 45, "pred_changes": 120}
+{"code": "A", "n": 10, "k": 3, "seed": 2, "s": 1, "N": 120, "c": [-631, -413, 911, 635], "d": ["-2094", "-1600"], "rank": 10, "changes": 2640, "pred_rank": 10, "pred_changes": 2640}
+{"code": "A", "n": 10, "k": 3, "seed": 2, "s": 2, "N": 120, "c": [-631, -413, 911, 635], "d": ["-1266", "-1048", "276"], "rank": 1, "changes": 10200, "pred_rank": 1, "pred_changes": 10200}
