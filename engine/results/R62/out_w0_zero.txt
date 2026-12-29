@@ -1,0 +1,22 @@
+all weights positive: False
+weights (all > 0): {'+12': '13', '+13': '0', '+14': '10', '+15': '0', '+23': '0', '+24': '0', '+25': '0', '+34': '3', '+35': '25', '+45': '12', '-12': '19', '-13': '0', '-14': '0', '-15': '0', '-23': '17', '-24': '0', '-25': '2', '-34': '0', '-35': '3', '-45': '23'}
+separator q = 109/5
+block (4, 1) () dim 4 c=10 : roots in (-1,0]: 0, roots in (-1,q]: 0, p(0)!=0: True
+block (3, 2) () dim 5 c=16 : roots in (-1,0]: 0, roots in (-1,q]: 0, p(0)!=0: True
+block (3, 1, 1) () dim 6 c=20 : roots in (-1,0]: 0, roots in (-1,q]: 0, p(0)!=0: True
+block (2, 2, 1) () dim 5 c=24 : roots in (-1,0]: 0, roots in (-1,q]: 0, p(0)!=0: True
+block (2, 1, 1, 1) () dim 4 c=30 : roots in (-1,0]: 0, roots in (-1,q]: 0, p(0)!=0: True
+block (1, 1, 1, 1, 1) () dim 1 c=40 : roots in (-1,0]: 0, roots in (-1,q]: 0, p(0)!=0: True
+block (4,) (1,) dim 5 c=8 : roots in (-1,0]: 0, roots in (-1,q]: 0, p(0)!=0: True
+block (3, 1) (1,) dim 15 c=16 : roots in (-1,0]: 0, roots in (-1,q]: 0, p(0)!=0: True
+block (2, 2) (1,) dim 10 c=20 : roots in (-1,0]: 0, roots in (-1,q]: 0, p(0)!=0: True
+block (2, 1, 1) (1,) dim 15 c=24 : roots in (-1,0]: 0, roots in (-1,q]: 0, p(0)!=0: True
+block (1, 1, 1, 1) (1,) dim 5 c=32 : roots in (-1,0]: 0, roots in (-1,q]: 0, p(0)!=0: True
+block (3,) (2,) dim 10 c=12 : roots in (-1,0]: 0, roots in (-1,q]: 1, p(0)!=0: True
+block (3,) (1, 1) dim 10 c=16 : roots in (-1,0]: 0, roots in (-1,q]: 0, p(0)!=0: True
+block (2, 1) (2,) dim 20 c=18 : roots in (-1,0]: 0, roots in (-1,q]: 0, p(0)!=0: True
+block (2, 1) (1, 1) dim 20 c=22 : roots in (-1,0]: 0, roots in (-1,q]: 0, p(0)!=0: True
+block (1, 1, 1) (2,) dim 10 c=24 : roots in (-1,0]: 0, roots in (-1,q]: 0, p(0)!=0: True
+block (1, 1, 1) (1, 1) dim 10 c=28 : roots in (-1,0]: 0, roots in (-1,q]: 0, p(0)!=0: True
+RESULT: HOLDS (c=12 block alone has an eigenvalue <= q; all other non-trivial blocks have all eigenvalues > q)
+mac30: elapsed 0.5 s (limit 30 s), exit 0

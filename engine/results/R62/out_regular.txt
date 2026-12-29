@@ -1,0 +1,4 @@
+lowest eigenvalues: [0.       8.687803 8.687803] ...
+smallest positive 8.687803 multiplicity 10; next 9.341593
+sum_chi d_chi chi(t) over reflections all zero: True
+mac30: elapsed 0.5 s (limit 30 s), exit 0

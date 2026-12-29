@@ -1,0 +1,21 @@
+B_5: sum d^2 = 3840 (expect 3840 ) relations ok: True
+(5,) () dim 1 c_chi 0
+(4, 1) () dim 4 c_chi 10
+(3, 2) () dim 5 c_chi 16
+(3, 1, 1) () dim 6 c_chi 20
+(2, 2, 1) () dim 5 c_chi 24
+(2, 1, 1, 1) () dim 4 c_chi 30
+(1, 1, 1, 1, 1) () dim 1 c_chi 40
+(4,) (1,) dim 5 c_chi 8
+(3, 1) (1,) dim 15 c_chi 16
+(2, 2) (1,) dim 10 c_chi 20
+(2, 1, 1) (1,) dim 15 c_chi 24
+(1, 1, 1, 1) (1,) dim 5 c_chi 32
+(3,) (2,) dim 10 c_chi 12
+(3,) (1, 1) dim 10 c_chi 16
+(2, 1) (2,) dim 20 c_chi 18
+(2, 1) (1, 1) dim 20 c_chi 22
+(1, 1, 1) (2,) dim 10 c_chi 24
+(1, 1, 1) (1, 1) dim 10 c_chi 28
+D_5: sum d^2 = 1920 #irreps 18
+mac30: elapsed 0.1 s (limit 30 s), exit 0
