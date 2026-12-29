@@ -1680,6 +1680,8 @@ Round 41 closed. Four results were added (local problems on two-ended groups, fo
 
 **2026-12-28.** New entry LE-10 in Errors found in the literature (unresolved discrepancy): a survey remark by Khesin, Misiolek and Shnirelman (ARMA 2023, Sec. 10.2) states integrability of four vortices on the sphere at zero total vorticity, while the integrability theorem it summarises (Modin and Viviani, Theorem 2) needs zero momentum, as the same paper says two sentences later; non-integrability at zero total vorticity is not proved (exact reduction count and numerics only). [Issue #10](https://github.com/Edward388/problem-web/issues/10).
 
+**2026-12-28.** New Wildcard H-LAGRANGE-ONLY (Sharpened; round-61 science head from MathOverflow question 278996): in Lagrange's linear secular theory, for n >= 4 rationally independent frequencies, is the remainder arg z(t) - ct bounded only when one term dominates the sum of the others? The bounded-remainder question is Lagrange's original problem (n = 3 settled by Bohl 1909 and Bernstein 1912); the conjectured answer for n >= 4 is ours. Final score 14 (scorers 14 and 17, split cells decided by a third). Evidence: numerics at n = 4 on the open piece only (3 configurations); the argument narrowing the open piece has been checked by one writer; novelty from a partial search.
+
 ## Problem Awards
 
 **Problem Awards.** Awards ranging from US$1 up to US$1,000,000 are offered for new conjectures that prove to be problems of lasting depth. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and whether an award is given, and its amount, is decided by the importance of the problem.
