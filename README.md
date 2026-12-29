@@ -1752,6 +1752,8 @@ Round 41 closed. Four results were added (local problems on two-ended groups, fo
 
 **2026-12-29.** H-SYM-RIGID published as a Wildcard (final score 16 by two uninvolved scorers plus a third on the split cell): is every matrix family invariant under a transitive group action non-rigid in Valiant's sense over C? Sharpened from the open question in Dvir-Liu (Theory of Computing 2020, Sec. 9) and the reverse of their Conjecture 9.1. First case: Johnson schemes (exact, not the hardest side); the hardest side (non-commutative centraliser algebras such as SL_2(F_p) circulants) has no evidence yet. Round 68 also: H-QS-RING 13 (well)..
 
+**2026-12-29.** Correction to 2026-12-29 (H-QS-RING 13): that score was given before the mu = 0.5 case of the first-case table was settled. That case is now counted undecided (sizes up to 22 cannot separate exponential from power-law decay); rescored by two new uninvolved scorers plus a third on the split cell: final 12, still a well, not published..
+
 ## Problem Awards
 
 **Problem Awards.** Awards ranging from US$1 up to US$1,000,000 are offered for new conjectures that prove to be problems of lasting depth. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and whether an award is given, and its amount, is decided by the importance of the problem.
