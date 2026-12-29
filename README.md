@@ -1686,6 +1686,8 @@ Round 41 closed. Four results were added (local problems on two-ended groups, fo
 
 **2026-12-28.** H-LV-BAND, evidence completed: the last 4 of the 80 instances at N = 3200, kappa = 1.5 finished, all with a unique end state; multiple end states 12/80, 6/80, 5/80 at N = 800, 1600, 3200 (none at kappa = 1.6, N = 3200); the trend with N, and the distance between distinct end states, stay undecided by the rules committed before the runs.
 
+**2026-12-28.** H-LAGRANGE-ONLY, more open-side evidence: with the prediction and judging rule committed before the runs, 23 configurations on the slice (n = 4, no dominance, c in the Z-span) chosen by a fixed rule plus 3 controls were run to T = 1e7: 21 grow, 0 flat, 2 undecided (both near dominance), controls passed. Together with the first three: 24 growing, 0 flat, 2 undecided (numerics only, one writer; Q-independence of the solved lambda_1 not proved).
+
 ## Problem Awards
 
 **Problem Awards.** Awards ranging from US$1 up to US$1,000,000 are offered for new conjectures that prove to be problems of lasting depth. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and whether an award is given, and its amount, is decided by the importance of the problem.
