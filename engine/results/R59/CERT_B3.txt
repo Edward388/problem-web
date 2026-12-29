@@ -1,0 +1,12 @@
+NON-TILING CERTIFICATE (window 6, H-DOWNSET-LATTICE well, 2026-12-28 PST)
+Ball B(4,2,2,0) = {x in Z^4 : x_i in [0,2], at most 2 nonzero coordinates}, 33 points:
+(0,0,0,0) (1,0,0,0) (2,0,0,0) (0,1,0,0) (1,1,0,0) (2,1,0,0) (0,2,0,0) (1,2,0,0) (2,2,0,0) (0,0,1,0) (1,0,1,0) (2,0,1,0) (0,1,1,0) (0,2,1,0) (0,0,2,0) (1,0,2,0) (2,0,2,0) (0,1,2,0) (0,2,2,0) (0,0,0,1) (1,0,0,1) (2,0,0,1) (0,1,0,1) (0,2,0,1) (0,0,1,1) (0,0,2,1) (0,0,0,2) (1,0,0,2) (2,0,0,2) (0,1,0,2) (0,2,0,2) (0,0,1,2) (0,0,2,2)
+Window W = {0,1,2}^4 (81 cells), i.e. prod [0,L_i) with L = (3,3,3,3).
+Claim: no family of pairwise disjoint translates t + B (t in Z^4; translates may stick out of W) covers every cell of W
+exactly once. Hence B(4,2,2,0) does not tile Z^4 by translations (a tiling restricted to the translates meeting W would be such
+a family). Exhaustive searches:
+ (1) balls.c: IMPOSSIBLE, 1799 nodes, 513 translates
+ (2) recheck/verify_box.py: impossible, 1799 nodes (MRV); impossible, 117,786 nodes (ORDER=rev)
+ (3) check3.py: impossible, 11,037 nodes
+ also {0,1,2,3}^4: IMPOSSIBLE (balls.c 1106 nodes). The window 2x3x3x3 CAN be covered.
+Reproduce: code/balls/run_balls.sh (outputs boxes_balls_c.txt, verify_box_recheck_code.txt, check3.txt).

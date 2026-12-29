@@ -1,0 +1,12 @@
+NON-TILING CERTIFICATE (window 6, H-DOWNSET-LATTICE well, 2026-12-28 PST)
+Ball B(5,3,1,0) = {x in Z^5 : x_i in [0,1], at most 3 nonzero coordinates}, 26 points:
+(0,0,0,0,0) (1,0,0,0,0) (0,1,0,0,0) (1,1,0,0,0) (0,0,1,0,0) (1,0,1,0,0) (0,1,1,0,0) (1,1,1,0,0) (0,0,0,1,0) (1,0,0,1,0) (0,1,0,1,0) (1,1,0,1,0) (0,0,1,1,0) (1,0,1,1,0) (0,1,1,1,0) (0,0,0,0,1) (1,0,0,0,1) (0,1,0,0,1) (1,1,0,0,1) (0,0,1,0,1) (1,0,1,0,1) (0,1,1,0,1) (0,0,0,1,1) (1,0,0,1,1) (0,1,0,1,1) (0,0,1,1,1)
+Window W = {0,1} x {0,1,2}^4 (162 cells), i.e. prod [0,L_i) with L = (2,3,3,3,3).
+Claim: no family of pairwise disjoint translates t + B (t in Z^5; translates may stick out of W) covers every cell of W
+exactly once. Hence B(5,3,1,0) does not tile Z^5 by translations (a tiling restricted to the translates meeting W would be such
+a family). Exhaustive searches:
+ (1) balls.c: IMPOSSIBLE, 4157 nodes, 753 translates
+ (2) recheck/verify_box.py: impossible, 4157 nodes (MRV); ORDER=rev: root branches 0-3 impossible, branch 4 > 30 s (not finished on the Mac)
+ (3) check3.py: > 30 s on the Mac (not finished; not counted)
+ also {0,1,2}^5: IMPOSSIBLE (balls.c 528 nodes; verify_box.py 528 nodes). The windows 2x2x3x3x3 and 2x2x2x3x3 CAN be covered.
+Reproduce: code/balls/run_balls.sh (outputs boxes_balls_c.txt, verify_box_recheck_code.txt, check3.txt).

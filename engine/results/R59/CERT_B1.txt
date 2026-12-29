@@ -1,0 +1,12 @@
+NON-TILING CERTIFICATE (window 6, H-DOWNSET-LATTICE well, 2026-12-28 PST)
+Ball B(6,2,1,0) = {x in Z^6 : x_i in [0,1], at most 2 nonzero coordinates}, 22 points:
+(0,0,0,0,0,0) (1,0,0,0,0,0) (0,1,0,0,0,0) (1,1,0,0,0,0) (0,0,1,0,0,0) (1,0,1,0,0,0) (0,1,1,0,0,0) (0,0,0,1,0,0) (1,0,0,1,0,0) (0,1,0,1,0,0) (0,0,1,1,0,0) (0,0,0,0,1,0) (1,0,0,0,1,0) (0,1,0,0,1,0) (0,0,1,0,1,0) (0,0,0,1,1,0) (0,0,0,0,0,1) (1,0,0,0,0,1) (0,1,0,0,0,1) (0,0,1,0,0,1) (0,0,0,1,0,1) (0,0,0,0,1,1)
+Window W = {0,1}^6 (64 cells), i.e. prod [0,L_i) with L = (2,2,2,2,2,2).
+Claim: no family of pairwise disjoint translates t + B (t in Z^6; translates may stick out of W) covers every cell of W
+exactly once. Hence B(6,2,1,0) does not tile Z^6 by translations (a tiling restricted to the translates meeting W would be such
+a family). Exhaustive searches:
+ (1) balls.c (DLX, MRV first tie): IMPOSSIBLE, 4076 nodes, 496 translates meeting W
+ (2) recheck/verify_box.py (other writer, Python): impossible, 4076 nodes (MRV); impossible, 2,892,552 nodes (ORDER=rev, no MRV)
+ (3) check3.py (MRV last tie, reversed options; split over the 22 root branches, all impossible)
+ also {0,1,2}^6: IMPOSSIBLE (balls.c, 3108 nodes). The window 1x2x2x2x2x2 CAN be covered.
+Reproduce: code/balls/run_balls.sh (outputs boxes_balls_c.txt, verify_box_recheck_code.txt, check3.txt).

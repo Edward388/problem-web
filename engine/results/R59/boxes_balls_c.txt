@@ -1,0 +1,48 @@
+BALL B(6,2,1,0) size=22
+BOX 2 2 2 2 2 2 cells=64 placements=496 result=IMPOSSIBLE nodes=4076
+mac30: elapsed 0.0 s (limit 30 s), exit 0
+BALL B(6,2,1,0) size=22
+BOX 3 3 3 3 3 3 cells=729 placements=3402 result=IMPOSSIBLE nodes=3108
+mac30: elapsed 0.0 s (limit 30 s), exit 0
+BALL B(5,3,1,0) size=26
+BOX 2 3 3 3 3 cells=162 placements=753 result=IMPOSSIBLE nodes=4157
+mac30: elapsed 0.0 s (limit 30 s), exit 0
+BALL B(5,3,1,0) size=26
+BOX 3 3 3 3 3 cells=243 placements=1008 result=IMPOSSIBLE nodes=528
+mac30: elapsed 0.0 s (limit 30 s), exit 0
+BALL B(4,2,2,0) size=33
+BOX 3 3 3 3 cells=81 placements=513 result=IMPOSSIBLE nodes=1799
+mac30: elapsed 0.0 s (limit 30 s), exit 0
+BALL B(4,2,2,0) size=33
+BOX 4 4 4 4 cells=256 placements=1152 result=IMPOSSIBLE nodes=1106
+mac30: elapsed 0.0 s (limit 30 s), exit 0
+BALL B(6,2,1,0) size=22
+BOX 1 2 2 2 2 2 cells=32 placements=304 result=COVERED nodes=46
+mac30: elapsed 0.0 s (limit 30 s), exit 0
+BALL B(5,3,1,0) size=26
+BOX 2 2 3 3 3 cells=108 placements=562 result=COVERED nodes=4525
+mac30: elapsed 0.0 s (limit 30 s), exit 0
+BALL B(4,2,2,0) size=33
+BOX 2 3 3 3 cells=54 placements=396 result=COVERED nodes=1594
+mac30: elapsed 0.0 s (limit 30 s), exit 0
+BALL B(3,2,1,0) size=7
+BOX 3 3 3 cells=27 placements=63 result=COVERED nodes=9
+mac30: elapsed 0.0 s (limit 30 s), exit 0
+BALL B(3,2,1,0) size=7
+BOX 5 5 5 cells=125 placements=215 result=COVERED nodes=31
+mac30: elapsed 0.0 s (limit 30 s), exit 0
+BALL B(3,2,2,0) size=19
+BOX 5 5 5 cells=125 placements=335 result=COVERED nodes=18
+mac30: elapsed 0.0 s (limit 30 s), exit 0
+BALL B(5,2,1,0) size=16
+BOX 3 3 3 3 3 cells=243 placements=918 result=COVERED nodes=60
+mac30: elapsed 0.0 s (limit 30 s), exit 0
+BALL B(4,2,1,0) size=11
+BOX 3 3 3 3 cells=81 placements=243 result=IMPOSSIBLE nodes=181
+mac30: elapsed 0.0 s (limit 30 s), exit 0
+BALL B(7,2,1,0) size=29
+BOX 2 2 2 2 2 2 2 cells=128 placements=1248 result=IMPOSSIBLE nodes=56212
+mac30: elapsed 0.7 s (limit 30 s), exit 0
+BALL B(8,2,1,0) size=37
+BOX 2 2 2 2 2 2 2 2 cells=256 placements=3072 result=IMPOSSIBLE nodes=734037
+mac30: elapsed 19.6 s (limit 30 s), exit 0

@@ -1,0 +1,24 @@
+BALL B(6,2,1,0) size=22
+HNF_COUNT 11160828 LATTICE_TILINGS 0
+mac30: elapsed 2.6 s (limit 30 s), exit 0
+BALL B(5,3,1,0) size=26
+HNF_COUNT 959171 LATTICE_TILINGS 0
+mac30: elapsed 0.2 s (limit 30 s), exit 0
+BALL B(4,2,2,0) size=33
+HNF_COUNT 58560 LATTICE_TILINGS 0
+mac30: elapsed 0.0 s (limit 30 s), exit 0
+BALL B(3,2,1,0) size=7
+HNF_COUNT 57 LATTICE_TILINGS 2
+FIRST_H [7,0,0][3,1,0][5,0,1]
+mac30: elapsed 0.0 s (limit 30 s), exit 0
+BALL B(5,2,1,0) size=16
+HNF_COUNT 200787 LATTICE_TILINGS 6
+FIRST_H [2,0,0,0,0][0,2,0,0,0][0,0,2,0,0][0,0,0,2,0][1,1,1,1,1]
+mac30: elapsed 0.0 s (limit 30 s), exit 0
+BALL B(3,2,2,0) size=19
+HNF_COUNT 381 LATTICE_TILINGS 2
+FIRST_H [19,0,0][8,1,0][12,0,1]
+mac30: elapsed 0.0 s (limit 30 s), exit 0
+BALL B(4,2,1,0) size=11
+HNF_COUNT 1464 LATTICE_TILINGS 0
+mac30: elapsed 0.0 s (limit 30 s), exit 0
