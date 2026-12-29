@@ -1,0 +1,84 @@
+connected: True  2-connected: True
+perfect matchings: 4 [(3, 0, 1, 4, 2), (3, 1, 0, 4, 2), (4, 0, 1, 2, 3), (4, 1, 0, 2, 3)]
+|Aut(G)| = 8
+degree>2 vertices: ['r3', 'r4', 'c0', 'c1']
+rotation systems: 1296  planar ones: 8
+distinct face sets (embeddings up to mirror): 4
+embedding types modulo Aut(G): 1
+ type 0: 4 face sets, face lengths [4, 4, 4, 4, 6, 6]
+    face r4-c1-r3-c2
+    face r2-c1-r4-c0
+    face r3-c1-r1-c0
+    face c4-r3-c0-r4-c3-r0
+    face c2-r3-c4-r0-c3-r4
+    face r2-c0-r1-c1
+max E over all 2^14 signings: 15.0984915980   min: 11.9324434198
+switching classes (by fluxes of embedding type 0): 32
+best class: E=15.0984915980 e=(14, 65, 120, 84, 16)
+all classes sorted by E (E, e_k, #signings, E spread within class):
+  15.0984915980 (14, 65, 120, 84, 16) 512 spread=3.6e-15 fluxes(type0)=(-1, 1, -1, -1, 1, -1)
+  15.0984915980 (14, 65, 120, 84, 16) 512 spread=0.0e+00 fluxes(type0)=(-1, -1, 1, -1, 1, -1)
+  15.0575420093 (14, 65, 116, 76, 16) 512 spread=1.8e-15 fluxes(type0)=(-1, 1, 1, 1, 1, -1)
+  15.0575420093 (14, 65, 116, 76, 16) 512 spread=3.6e-15 fluxes(type0)=(-1, -1, -1, 1, 1, -1)
+  15.0575420093 (14, 65, 116, 76, 16) 512 spread=1.8e-15 fluxes(type0)=(1, -1, -1, -1, 1, -1)
+  15.0575420093 (14, 65, 116, 76, 16) 512 spread=7.1e-15 fluxes(type0)=(1, 1, 1, -1, 1, -1)
+  14.8679568004 (14, 57, 96, 68, 16) 512 spread=0.0e+00 fluxes(type0)=(1, -1, 1, 1, 1, -1)
+  14.8679568004 (14, 57, 96, 68, 16) 512 spread=0.0e+00 fluxes(type0)=(1, 1, -1, 1, 1, -1)
+  14.5793961978 (14, 69, 140, 96, 0) 512 spread=3.6e-15 fluxes(type0)=(-1, -1, -1, 1, -1, 1)
+  14.4721359550 (14, 69, 136, 80, 0) 512 spread=1.8e-15 fluxes(type0)=(-1, -1, -1, -1, 1, 1)
+  14.4124584868 (14, 65, 124, 84, 0) 512 spread=1.8e-15 fluxes(type0)=(-1, -1, 1, 1, -1, -1)
+  14.4124584868 (14, 65, 124, 84, 0) 512 spread=1.8e-15 fluxes(type0)=(-1, 1, -1, 1, -1, -1)
+  14.1995425653 (14, 65, 112, 60, 0) 512 spread=5.3e-15 fluxes(type0)=(-1, 1, 1, -1, -1, -1)
+  14.1995425653 (14, 65, 112, 60, 0) 512 spread=5.3e-15 fluxes(type0)=(-1, -1, -1, -1, -1, -1)
+  14.1995425653 (14, 65, 112, 60, 0) 512 spread=3.6e-15 fluxes(type0)=(1, 1, 1, 1, -1, -1)
+  14.1995425653 (14, 65, 112, 60, 0) 512 spread=1.8e-15 fluxes(type0)=(1, -1, -1, 1, -1, -1)
+  13.9820306264 (14, 61, 96, 48, 0) 512 spread=1.8e-15 fluxes(type0)=(1, -1, -1, 1, 1, 1)
+  13.8821933048 (14, 61, 92, 40, 0) 512 spread=0.0e+00 fluxes(type0)=(-1, -1, 1, 1, 1, 1)
+  13.8821933048 (14, 61, 92, 40, 0) 512 spread=0.0e+00 fluxes(type0)=(1, -1, 1, -1, 1, 1)
+  13.8821933048 (14, 61, 92, 40, 0) 512 spread=1.8e-15 fluxes(type0)=(-1, 1, -1, 1, 1, 1)
+  13.8821933048 (14, 61, 92, 40, 0) 512 spread=0.0e+00 fluxes(type0)=(1, 1, -1, -1, 1, 1)
+  13.7487957645 (14, 57, 84, 36, 0) 512 spread=1.8e-15 fluxes(type0)=(1, -1, 1, -1, -1, -1)
+  13.7487957645 (14, 57, 84, 36, 0) 512 spread=0.0e+00 fluxes(type0)=(1, 1, -1, -1, -1, -1)
+  13.6576475094 (14, 61, 88, 24, 0) 512 spread=0.0e+00 fluxes(type0)=(-1, -1, 1, -1, -1, 1)
+  13.6576475094 (14, 61, 88, 24, 0) 512 spread=1.8e-15 fluxes(type0)=(1, 1, -1, 1, -1, 1)
+  13.6576475094 (14, 61, 88, 24, 0) 512 spread=0.0e+00 fluxes(type0)=(1, -1, 1, 1, -1, 1)
+  13.6576475094 (14, 61, 88, 24, 0) 512 spread=1.8e-15 fluxes(type0)=(-1, 1, -1, -1, -1, 1)
+  13.2111025509 (14, 53, 56, 16, 0) 512 spread=3.6e-15 fluxes(type0)=(-1, 1, 1, -1, 1, 1)
+  13.0367474396 (14, 45, 48, 16, 0) 512 spread=0.0e+00 fluxes(type0)=(1, 1, 1, 1, 1, 1)
+  12.7556042373 (14, 61, 84, 0, 0) 512 spread=0.0e+00 fluxes(type0)=(1, -1, -1, -1, -1, 1)
+  12.3959036528 (14, 53, 60, 0, 0) 512 spread=1.8e-15 fluxes(type0)=(-1, 1, 1, 1, -1, 1)
+  11.9324434198 (14, 45, 36, 0, 0) 512 spread=0.0e+00 fluxes(type0)=(1, 1, 1, -1, -1, 1)
+type 0 Lieb-rule signings: 512, E values [np.float64(15.0575420093)], e_k (sampled) [(15.0575420093, (14, 65, 116, 76, 16))]
+   gap to max: 0.0409495887
+--- per face set ---
+|Aut| preserving sides: 8  swapping sides: 0
+ face set 0 lengths [4, 4, 4, 4, 6, 6]; Lieb signings 512; E values [15.0575420093]; e_k [(14, 65, 116, 76, 16)]
+     4 r4-c1-r3-c2
+     4 r2-c1-r1-c0
+     4 r3-c1-r2-c0
+     6 c4-r3-c0-r4-c3-r0
+     6 c2-r3-c4-r0-c3-r4
+     4 r4-c0-r1-c1
+ face set 1 lengths [4, 4, 4, 4, 6, 6]; Lieb signings 512; E values [15.0575420093]; e_k [(14, 65, 116, 76, 16)]
+     4 r4-c1-r3-c2
+     4 r2-c1-r4-c0
+     4 r3-c1-r1-c0
+     6 c4-r3-c0-r4-c3-r0
+     6 c2-r3-c4-r0-c3-r4
+     4 r2-c0-r1-c1
+ face set 2 lengths [4, 4, 4, 4, 6, 6]; Lieb signings 512; E values [15.0575420093]; e_k [(14, 65, 116, 76, 16)]
+     6 r4-c1-r3-c4-r0-c3
+     4 r2-c1-r1-c0
+     4 r3-c1-r2-c0
+     6 c4-r3-c2-r4-c3-r0
+     4 c2-r3-c0-r4
+     4 r4-c0-r1-c1
+ face set 3 lengths [4, 4, 4, 4, 6, 6]; Lieb signings 512; E values [15.0575420093]; e_k [(14, 65, 116, 76, 16)]
+     6 r4-c1-r3-c4-r0-c3
+     4 r2-c1-r4-c0
+     4 r3-c1-r1-c0
+     6 c4-r3-c2-r4-c3-r0
+     4 c2-r3-c0-r4
+     4 r2-c0-r1-c1
+embedding types modulo side-preserving Aut: 1
+numpy char-poly cross-check of all 32 class e_k: OK
