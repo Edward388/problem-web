@@ -1754,6 +1754,8 @@ Round 41 closed. Four results were added (local problems on two-ended groups, fo
 
 **2026-12-29.** Correction to 2026-12-29 (H-QS-RING 13): that score was given before the mu = 0.5 case of the first-case table was settled. That case is now counted undecided (sizes up to 22 cannot separate exponential from power-law decay); rescored by two new uninvolved scorers plus a third on the split cell: final 12, still a well, not published..
 
+**2026-12-29.** Correction to 2026-12-29 (H-SYM-RIGID published): the known map missed a preprint posted two days earlier, Peng-Wu (Zenodo, 2026-12-27, not refereed), which claims that for fixed n the GL_n, SL_n, PGL_n, PSL_n(F_q)-circulants of class functions are not rigid. It is now in the map as claimed; the random 0-1 case of Dvir-Liu Conjecture 9.1, arbitrary values, and the other groups stay open, so the head is unchanged. First evidence on the hardest side (SL_2(F_p), AGL(1,q), generic and 0-1 values, exact): nothing separates the two sides at these sizes..
+
 ## Problem Awards
 
 **Problem Awards.** Awards ranging from US$1 up to US$1,000,000 are offered for new conjectures that prove to be problems of lasting depth. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and whether an award is given, and its amount, is decided by the importance of the problem.
