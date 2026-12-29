@@ -1,0 +1,1 @@
+Code C vs Code B weak, N<=6, lam in {0,1}: equal 282 differ 0

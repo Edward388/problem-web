@@ -1,0 +1,39 @@
+L1_detail fails(a*x outside [0.15,0.55]) = [((5, 6, '11/10'), 0.559), ((6, 7, '11/10'), 0.653), ((7, 8, '11/10'), 0.769), ((8, 9, '11/10'), 0.902), ((9, 10, '11/10'), 1.059), ((10, 11, '11/10'), 1.235), ((11, 12, '11/10'), 1.423), ((12, 13, '11/10'), 1.635)] n_units=57
+L1w_detail near-balanced weak a*x, x*sqrtN = [(0.371, 0.18), (0.374, 0.171), (0.372, 0.155)]
+PRED L1 = NO
+L2_detail min star edge 0.7822, weak increasing b>=5: True, weak edge b=40: 0.8814697265625
+PRED L2 = NO
+L3_detail [(2, 160, 0.328), (3, 120, 0.296), (4, 80, 0.281)]
+PRED L3 = YES
+L4_detail yes=29 no=0 no_pairs=[]
+PRED L4 = YES
+L5_detail D(1/2)<0 on M1: 32/32 brackets; star decreasing in r (2..10): False; star >= 0.70: True; a>=2 up 3/2->2: [(2, 4, True), (2, 6, True), (3, 5, True), (3, 6, True), (4, 6, True)]
+PRED L5 = NO
+PRED L6 = YES
+PRED A1A2 = YES
+PRED A3 = YES
+B1_detail [(2, True, 0.0025431315104166297), (3, True, 0.0013061523437499778), (4, None, 0.0010550362723213969)] missing 1
+PRED B1 = UNDECIDED
+LIMIT_CMP (2, 8, 'w') 0.65051 0.66667
+LIMIT_CMP (2, 16, 'w') 0.65198 0.66667
+LIMIT_CMP (2, 20, 'w') 0.65344 0.66667
+LIMIT_CMP (2, 80, 'w') 0.6618 0.66667
+LIMIT_CMP (2, 160, 'w') 0.66412 0.66667
+LIMIT_CMP (3, 12, 'w') 0.59729 0.6
+LIMIT_CMP (3, 24, 'w') 0.59607 0.6
+LIMIT_CMP (3, 30, 'w') 0.59656 0.6
+LIMIT_CMP (3, 60, 'w') 0.59772 0.6
+LIMIT_CMP (3, 120, 'w') 0.59869 0.6
+LIMIT_CMP (4, 16, 'w') 0.57141 0.57143
+LIMIT_CMP (4, 32, 'w') 0.56995 0.57143
+LIMIT_CMP (4, 40, 'w') 0.56995 0.57143
+LIMIT_CMP (4, 80, 'w') 0.57037 0.57143
+LIMIT_CMP (5, 20, '1001/1000') 0.5564 0.55556
+LIMIT_CMP (5, 20, 'w') 0.5564 0.55556
+LIMIT_CMP (6, 30, '1001/1000') 0.54565 0.54545
+LIMIT_CMP (6, 30, 'w') 0.54565 0.54545
+LIMIT_CMP (7, 42, '1001/1000') 0.53882 0.53846
+LIMIT_CMP (7, 42, 'w') 0.53882 0.53846
+LIMIT_CMP (8, 56, '1001/1000') 0.53345 0.53333
+LIMIT_CMP (8, 56, 'w') 0.53345 0.53333
+UNDECIDED total = 3

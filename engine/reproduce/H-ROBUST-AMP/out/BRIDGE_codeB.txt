@@ -1,0 +1,10 @@
+lam 0 r 1001/1000 codeB D = -3.6006101333175026e-05 sign -1 equal to code A: True 7.1 s
+lam 1/2 r 1001/1000 codeB D = 1.9980944666868552e-07 sign 1 equal to code A: True 15.2 s
+lam 1 r 1001/1000 codeB D = 1.5617910325881428e-05 sign 1 equal to code A: True 2.8 s
+lam 520557/1048576 r 1001/1000 codeB D = -1.3743787399410071e-11 sign -1 equal to code A: True 27.6 s
+lam 260279/524288 r 1001/1000 codeB D = 3.99516528638376e-11 sign 1 equal to code A: True 28.8 s
+lam 0 r 101/100 codeB D = -0.00036400877062056457 sign -1 equal to code A: True 4.4 s
+lam 1/2 r 101/100 codeB D = 8.504401236556066e-07 sign 1 equal to code A: True 9.6 s
+lam 1 r 101/100 codeB D = 0.0001573333731939632 sign 1 equal to code A: True 2.2 s
+lam 522713/1048576 r 101/100 codeB D = -3.525961162635032e-10 sign -1 equal to code A: True 21.5 s
+lam 261357/524288 r 101/100 codeB D = 1.881738791824492e-10 sign 1 equal to code A: True 20.6 s
