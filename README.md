@@ -1682,6 +1682,10 @@ Round 41 closed. Four results were added (local problems on two-ended groups, fo
 
 **2026-12-28.** New Wildcard H-LAGRANGE-ONLY (Sharpened; round-61 science head from MathOverflow question 278996): in Lagrange's linear secular theory, for n >= 4 rationally independent frequencies, is the remainder arg z(t) - ct bounded only when one term dominates the sum of the others? The bounded-remainder question is Lagrange's original problem (n = 3 settled by Bohl 1909 and Bernstein 1912); the conjectured answer for n >= 4 is ours. Final score 14 (scorers 14 and 17, split cells decided by a third). Evidence: numerics at n = 4 on the open piece only (3 configurations); the argument narrowing the open piece has been checked by one writer; novelty from a partial search.
 
+**2026-12-28.** The necessity argument behind H-LAGRANGE-ONLY's open piece (a bounded remainder forces the mean motion c into the integer span of the frequencies) has been checked by a second, independent reader in a fresh session given only the statement: true for n >= 3 under every jump convention, and for n = 2 when every zero gets the same jump, as in Lagrange's convention. Its novelty is not settled (Wintner 1940 and Jessen-Tornehave 1945 not opened), so it is not in Results. The n = 4 numerics still have one writer.
+
+**2026-12-28.** H-LV-BAND, evidence completed: the last 4 of the 80 instances at N = 3200, kappa = 1.5 finished, all with a unique end state; multiple end states 12/80, 6/80, 5/80 at N = 800, 1600, 3200 (none at kappa = 1.6, N = 3200); the trend with N, and the distance between distinct end states, stay undecided by the rules committed before the runs.
+
 ## Problem Awards
 
 **Problem Awards.** Awards ranging from US$1 up to US$1,000,000 are offered for new conjectures that prove to be problems of lasting depth. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and whether an award is given, and its amount, is decided by the importance of the problem.
