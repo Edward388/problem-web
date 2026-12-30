@@ -1953,6 +1953,8 @@ Round 41 closed. Four results were added (local problems on two-ended groups, fo
 
 **2026-12-30.** Errors found in the literature: LE-15 and LE-16 added from the round-75 literature hunt. LE-15: both items of Theorem 2 of an overparameterized LQR policy-optimization preprint fail at explicit points (exact arithmetic). LE-16: a proof step of Theorem 3 of a federated policy-gradient preprint fails by a factor of 52 at an explicit example; its conclusion is not refuted. Each checked by two independent agents.
 
+**2026-12-30.** Errors found in the literature: LE-14 added as an unresolved discrepancy: in a 2024 preprint on the secrecy gain of lattices from Z4 codes, a table row gives 1.478 to the length-10 Lee-distance-6 code for which an example in the same paper gives 1.379; under the paper's own definition two independent computations reproduce 1.379, and 1.478 belongs to a different code; cause not confirmed.
+
 ## Problem Awards
 
 **Problem Awards.** Awards ranging from US$1 up to US$1,000,000 are offered for new conjectures that prove to be problems of lasting depth. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and whether an award is given, and its amount, is decided by the importance of the problem.
@@ -2172,6 +2174,19 @@ First published 2026-12-28
 - Status: unresolved discrepancy
 - Found: 2026-12-28
 - Links: [Issue #10](https://github.com/Edward388/problem-web/issues/10) · [Our computation](engine/literature-errors/kms-four-vortices/README.md) · [Paper (arXiv)](https://arxiv.org/abs/2205.01143) · [Paper (journal)](https://doi.org/10.1007/s00205-023-01848-x) · [Modin-Viviani (arXiv)](https://arxiv.org/abs/2003.00716)
+
+### LE-14. Secrecy gain of Construction A4 lattices: the length-10 code cited from Gulliver-Harada is given 1.379 in Example 30 and 1.478 in Table I
+
+First published 2026-12-30
+
+- Source: M. F. Bollauf, H.-Y. Lin, O. Ytrehus, Secrecy Gain of Formally Unimodular Lattices from Codes over the Integers Modulo 4, arXiv:2303.08083v3 (13 Feb 2024), Example 30 (p. 20), Table I (p. 32), Table II (p. 37). Journal version not checked.
+- Kind: numerical mismatch
+- What it says: Example 30 gives secrecy gain about 1.379 for the Construction A4 lattice of the length-10 optimal formally self-dual Z4 code of Gulliver and Harada [27]. Table I lists the row [10, 2^10, 6] (d_Lee = 6), reference [27, p. 127], with secrecy gain 1.478. Table II gives 1.478 to a different code, [10, 2^10, 4, 8] from [37, p. 229], whose symmetrized weight enumerator is printed.
+- What we found: With the paper's own definitions (Construction A4 lattice (1/2)(C + 4Z^n) of volume 1, secrecy function Theta_{Z^n}(i tau)/Theta_Lambda(i tau), secrecy gain its supremum), we enumerated all length-10 formally self-dual double circulant Z4 codes (pure: 1024 circulants; bordered: 16384). The largest Lee distance is 6, reached only by pure double circulant codes, all with one symmetrized weight enumerator. Their secrecy gain is 1.3787068570 (two methods agree to 40 digits; maximum at tau = 1), matching Example 30. The value 1.478 (1.4775922501) is reproduced exactly for the d_Lee = 4 code with the Table II enumerator of [37, p. 229]. So the Table I row's code parameters and reference ([10, 2^10, 6], [27]) do not match its value 1.478. A table slip pairing one code's label with another code's value is our guess at the cause, not confirmed; we did not open [27]. Only double circulant codes (standard pure and bordered forms) were enumerated; a formally self-dual [10, 2^10, 6] code that is not double circulant was not searched. The value 1.478 is also the largest secrecy gain over all 7168 formally self-dual double circulant codes of length 10, so the paper's best value for n = 10 stands.
+- Evidence: arXiv v3 PDF opened (Definitions 6 and 27, Theorem 28 and its proof, Examples 29-30, Tables I and II). Two independent methods: symmetrized weight enumerator through Jacobi theta functions (mpmath jtheta) and direct theta summation over the lattice cosets, agreeing to 40 digits; exhaustive enumeration of double circulant codes for the code identification. Gulliver and Harada, AAECC-14, LNCS 2227 (2001) 122-128, DOI 10.1007/3-540-45624-4_13, not opened. Second independent check (own code, double precision, same two methods): codes, values and identification all agree.
+- Status: unresolved discrepancy
+- Found: 2026-12-30
+- Links: [Issue](https://github.com/Edward388/problem-web/issues/16) · [Paper (arXiv)](https://arxiv.org/abs/2303.08083) · [Our computation](https://github.com/Edward388/problem-web/tree/main/engine/reproduce/LE-14)
 
 ## Archive
 
