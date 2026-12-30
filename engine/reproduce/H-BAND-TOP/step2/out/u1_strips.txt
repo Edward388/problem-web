@@ -1,0 +1,31 @@
+SUB 10 classes 1 tried 366637 best_random_relD -0.04201 opt_relD -0.04201 w [1.0] t 3.6
+SUB 11 classes 2 tried 89061 best_random_relD -0.00114 opt_relD -0.00114 w [1.0] t 3.6
+SUB 10,11 classes 2 tried 73168 best_random_relD -0.0012 opt_relD -0.00114 w [1e-05, 1.0] t 3.6
+SUB 21 classes 19 tried 4435 best_random_relD -0.01365 opt_relD -0.01365 w [1.0] t 3.6
+SUB 10,21 classes 19 tried 3647 best_random_relD -0.01366 opt_relD -0.01365 w [1e-05, 1.0] t 3.7
+SUB 11,21 classes 20 tried 3311 best_random_relD -0.00127 opt_relD -0.00114 w [1.0, 1e-05] t 3.7
+SUB 10,11,21 classes 20 tried 3285 best_random_relD -0.00146 opt_relD -0.00114 w [1e-05, 1.0, 1e-05] t 3.7
+SUB 31 classes 38 tried 913 best_random_relD -0.01204 opt_relD -0.01204 w [1.0] t 3.7
+SUB 10,31 classes 38 tried 749 best_random_relD -0.01204 opt_relD -0.01204 w [1e-05, 1.0] t 4.0
+SUB 11,31 classes 38 tried 758 best_random_relD -0.00128 opt_relD -0.00114 w [1.0, 1e-05] t 4.1
+SUB 10,11,31 classes 38 tried 724 best_random_relD -0.00157 opt_relD -0.00114 w [1e-05, 1.0, 1e-05] t 4.1
+SUB 21,31 classes 72 tried 208 best_random_relD -0.01204 opt_relD -0.01204 w [1e-05, 1.0] t 5.5
+SUB 10,21,31 classes 72 tried 209 best_random_relD -0.01206 opt_relD -0.01204 w [1e-05, 1e-05, 1.0] t 5.5
+SUB 11,21,31 classes 72 tried 209 best_random_relD -0.00174 opt_relD -0.00114 w [1.0, 1e-05, 1e-05] t 5.8
+SUB 10,11,21,31 classes 72 tried 195 best_random_relD -0.00358 opt_relD -0.00114 w [1e-05, 1.0, 1e-05, 1e-05] t 6.2
+SUB 32 classes 55 tried 478 best_random_relD -0.01072 opt_relD -0.01072 w [1.0] t 3.8
+SUB 10,32 classes 55 tried 377 best_random_relD -0.01073 opt_relD -0.01072 w [1e-05, 1.0] t 4.5
+SUB 11,32 classes 56 tried 371 best_random_relD -0.00137 opt_relD -0.00114 w [1.0, 1e-05] t 4.5
+SUB 10,11,32 classes 56 tried 364 best_random_relD -0.00172 opt_relD -0.00114 w [1e-05, 1.0, 1e-05] t 4.8
+SUB 21,32 classes 107 tried 100 best_random_relD -0.01073 opt_relD -0.01072 w [1e-05, 1.0] t 6.7
+SUB 10,21,32 classes 107 tried 98 best_random_relD -0.01075 opt_relD -0.01072 w [1e-05, 1e-05, 1.0] t 7.6
+SUB 11,21,32 classes 108 tried 97 best_random_relD -0.00384 opt_relD -0.00114 w [1.0, 1e-05, 1e-05] t 7.4
+SUB 10,11,21,32 classes 108 tried 93 best_random_relD -0.00412 opt_relD -0.00114 w [1e-05, 1.0, 1e-05, 1e-05] t 8.6
+SUB 31,32 classes 176 tried 37 best_random_relD -0.01073 opt_relD -0.01072 w [1e-05, 1.0] t 11.4
+SUB 10,31,32 classes 176 tried 36 best_random_relD -0.01078 opt_relD -0.01072 w [1e-05, 1e-05, 1.0] t 14.4
+SUB 11,31,32 classes 176 tried 36 best_random_relD -0.00648 opt_relD -0.00114 w [1.0, 1e-05, 1e-05] t 15.0
+SUB 10,11,31,32 classes 176 tried 35 best_random_relD -0.00662 opt_relD -0.00114 w [1e-05, 1.0, 1e-05, 1e-05] t 18.0
+SUB 21,31,32 classes 196 tried 28 best_random_relD -0.01077 opt_relD -0.01072 w [1e-05, 1e-05, 1.0] t 17.7
+SUB 10,21,31,32 classes 196 tried 28 best_random_relD -0.01095 opt_relD -0.01072 w [1e-05, 1e-05, 1e-05, 1.0] t 20.9
+SUB 11,21,31,32 classes 196 tried 28 best_random_relD -0.00856 opt_relD -0.00114 w [1.0, 1e-05, 1e-05, 1e-05] t 22.9
+SUB 10,11,21,31,32 classes 196 tried 27 best_random_relD -0.00979 opt_relD -0.00115 w [1e-05, 1.0, 1e-05, 1e-05, 1e-05] t 23.1

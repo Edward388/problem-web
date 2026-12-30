@@ -1,0 +1,4 @@
+{"part": "K2", "fam": "PMM", "eps": 0.003, "code": "B", "res": 80, "gmax": 298.57366209793116, "bw": 4.159282694152978, "SG4": 298.5736620979296, "SGH": 298.5736620979296, "kstar": [3.141592653589793, 3.1415911294803998], "d4_over_b": 0.0, "dH_over_b": 0.0, "dM_over_b": 2.425695437657523e-07, "margin4": 3.6899927754354457e-13, "marginH": 3.6899927754354457e-13, "gap_over_bw": 0.0008291953379466948, "off4": false, "offH": false, "sym_keep": 8.670113217410743e-15, "sym_brk": 2.146901912339283e-09, "nfail_shift": 0, "cache_hits": 306, "evals": 393, "t": 139.7}
+PRED K2_PMM_3e-3_B80 = json_lines 1
+UNDECIDED K2_PMM_3e-3_B80 = 0
+ALL DONE

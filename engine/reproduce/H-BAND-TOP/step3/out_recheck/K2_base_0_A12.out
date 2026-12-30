@@ -1,0 +1,4 @@
+{"part": "K2", "fam": "base", "eps": 0.0, "code": "A", "res": 12, "gmax": 298.34572114250943, "bw": 4.116342492257104, "SG4": 298.34572114250943, "SGH": 298.34572114250943, "kstar": [3.141592653589793, 3.141592653589793], "d4_over_b": 0.0, "dH_over_b": 0.0, "dM_over_b": 0.0, "margin4": 0.0, "marginH": 0.0, "gap_over_bw": 0.025804705469481635, "off4": false, "offH": false, "sym_keep": 2.602719437307834e-14, "sym_brk": 1.0603671781624508e-14, "nfail_shift": 0, "cache_hits": 315, "evals": 330, "t": 17.1}
+PRED K2_base_0_A12 = json_lines 1
+UNDECIDED K2_base_0_A12 = 0
+ALL DONE

@@ -1,0 +1,4 @@
+{"part": "K1", "set": "und5.jsonl", "idx": 1, "src": "vset.jsonl:10", "grp": "p4", "fam": "R", "code": "B", "res": 160, "SG": 0.001654541328200006, "gmax": 0.001654541328200006, "lam1min": 4.8465069414291295e-11, "bw": 0.0016545412797349366, "kstar": [3.141592653589793, 3.141592653589793], "dist_over_b": 0.0, "gap_over_bw": 1.4525125158655452, "margin": 0.0, "gridrel": -3.9447904192975353e-07, "verdict": "yes", "symerr": 1.6259803837595582e-10, "nfail_shift": 0, "cache_hits": 221, "evals": 271, "t": 366.0}
+PRED K1_u1_B160 = json_lines 1
+UNDECIDED K1_u1_B160 = 0
+ALL DONE

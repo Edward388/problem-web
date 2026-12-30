@@ -1,0 +1,94 @@
+K1_u0_A16	python3 -I kverify.py . ../out/und5.jsonl 0 A 16
+K1_u0_A20	python3 -I kverify.py . ../out/und5.jsonl 0 A 20
+K1_u0_B120	python3 -I kverify.py . ../out/und5.jsonl 0 B 120
+K1_u0_B160	python3 -I kverify.py . ../out/und5.jsonl 0 B 160
+K1s_u0_B40	python3 -I kverify.py . ../out/und5.jsonl 0 B 40
+K1s_u0_B80	python3 -I kverify.py . ../out/und5.jsonl 0 B 80
+K1_u1_A16	python3 -I kverify.py . ../out/und5.jsonl 1 A 16
+K1_u1_A20	python3 -I kverify.py . ../out/und5.jsonl 1 A 20
+K1_u1_B120	python3 -I kverify.py . ../out/und5.jsonl 1 B 120
+K1_u1_B160	python3 -I kverify.py . ../out/und5.jsonl 1 B 160
+K1s_u1_B40	python3 -I kverify.py . ../out/und5.jsonl 1 B 40
+K1s_u1_B80	python3 -I kverify.py . ../out/und5.jsonl 1 B 80
+K1_u2_A16	python3 -I kverify.py . ../out/und5.jsonl 2 A 16
+K1_u2_A20	python3 -I kverify.py . ../out/und5.jsonl 2 A 20
+K1_u2_B108	python3 -I kverify.py . ../out/und5.jsonl 2 B 108
+K1_u2_B144	python3 -I kverify.py . ../out/und5.jsonl 2 B 144
+K1s_u2_B36	python3 -I kverify.py . ../out/und5.jsonl 2 B 36
+K1s_u2_B72	python3 -I kverify.py . ../out/und5.jsonl 2 B 72
+K1_u3_A16	python3 -I kverify.py . ../out/und5.jsonl 3 A 16
+K1_u3_A20	python3 -I kverify.py . ../out/und5.jsonl 3 A 20
+K1_u3_B108	python3 -I kverify.py . ../out/und5.jsonl 3 B 108
+K1_u3_B144	python3 -I kverify.py . ../out/und5.jsonl 3 B 144
+K1s_u3_B36	python3 -I kverify.py . ../out/und5.jsonl 3 B 36
+K1s_u3_B72	python3 -I kverify.py . ../out/und5.jsonl 3 B 72
+K1_u4_A16	python3 -I kverify.py . ../out/und5.jsonl 4 A 16
+K1_u4_A20	python3 -I kverify.py . ../out/und5.jsonl 4 A 20
+K1_u4_B108	python3 -I kverify.py . ../out/und5.jsonl 4 B 108
+K1_u4_B144	python3 -I kverify.py . ../out/und5.jsonl 4 B 144
+K1s_u4_B36	python3 -I kverify.py . ../out/und5.jsonl 4 B 36
+K1s_u4_B72	python3 -I kverify.py . ../out/und5.jsonl 4 B 72
+K2_base_0_A12	python3 -I ksym.py . ../out/base_nm3.jsonl base 0 A 12
+K2_base_0_A16	python3 -I ksym.py . ../out/base_nm3.jsonl base 0 A 16
+K2_base_0_B80	python3 -I ksym.py . ../out/base_nm3.jsonl base 0 B 80
+K2_base_0_B120	python3 -I ksym.py . ../out/base_nm3.jsonl base 0 B 120
+K2_CMM_1e-3_A12	python3 -I ksym.py . ../out/base_nm3.jsonl CMM 1e-3 A 12
+K2_CMM_1e-3_A16	python3 -I ksym.py . ../out/base_nm3.jsonl CMM 1e-3 A 16
+K2_CMM_1e-3_B80	python3 -I ksym.py . ../out/base_nm3.jsonl CMM 1e-3 B 80
+K2_CMM_1e-3_B120	python3 -I ksym.py . ../out/base_nm3.jsonl CMM 1e-3 B 120
+K2_CMM_3e-3_A12	python3 -I ksym.py . ../out/base_nm3.jsonl CMM 3e-3 A 12
+K2_CMM_3e-3_A16	python3 -I ksym.py . ../out/base_nm3.jsonl CMM 3e-3 A 16
+K2_CMM_3e-3_B80	python3 -I ksym.py . ../out/base_nm3.jsonl CMM 3e-3 B 80
+K2_CMM_3e-3_B120	python3 -I ksym.py . ../out/base_nm3.jsonl CMM 3e-3 B 120
+K2_CMM_1e-2_A12	python3 -I ksym.py . ../out/base_nm3.jsonl CMM 1e-2 A 12
+K2_CMM_1e-2_A16	python3 -I ksym.py . ../out/base_nm3.jsonl CMM 1e-2 A 16
+K2_CMM_1e-2_B80	python3 -I ksym.py . ../out/base_nm3.jsonl CMM 1e-2 B 80
+K2_CMM_1e-2_B120	python3 -I ksym.py . ../out/base_nm3.jsonl CMM 1e-2 B 120
+K2_CMM_3e-2_A12	python3 -I ksym.py . ../out/base_nm3.jsonl CMM 3e-2 A 12
+K2_CMM_3e-2_A16	python3 -I ksym.py . ../out/base_nm3.jsonl CMM 3e-2 A 16
+K2_CMM_3e-2_B80	python3 -I ksym.py . ../out/base_nm3.jsonl CMM 3e-2 B 80
+K2_CMM_3e-2_B120	python3 -I ksym.py . ../out/base_nm3.jsonl CMM 3e-2 B 120
+K2_CMM_1e-1_A12	python3 -I ksym.py . ../out/base_nm3.jsonl CMM 1e-1 A 12
+K2_CMM_1e-1_A16	python3 -I ksym.py . ../out/base_nm3.jsonl CMM 1e-1 A 16
+K2_CMM_1e-1_B80	python3 -I ksym.py . ../out/base_nm3.jsonl CMM 1e-1 B 80
+K2_CMM_1e-1_B120	python3 -I ksym.py . ../out/base_nm3.jsonl CMM 1e-1 B 120
+K2_PMM_1e-3_A12	python3 -I ksym.py . ../out/base_nm3.jsonl PMM 1e-3 A 12
+K2_PMM_1e-3_A16	python3 -I ksym.py . ../out/base_nm3.jsonl PMM 1e-3 A 16
+K2_PMM_1e-3_B80	python3 -I ksym.py . ../out/base_nm3.jsonl PMM 1e-3 B 80
+K2_PMM_1e-3_B120	python3 -I ksym.py . ../out/base_nm3.jsonl PMM 1e-3 B 120
+K2_PMM_3e-3_A12	python3 -I ksym.py . ../out/base_nm3.jsonl PMM 3e-3 A 12
+K2_PMM_3e-3_A16	python3 -I ksym.py . ../out/base_nm3.jsonl PMM 3e-3 A 16
+K2_PMM_3e-3_B80	python3 -I ksym.py . ../out/base_nm3.jsonl PMM 3e-3 B 80
+K2_PMM_3e-3_B120	python3 -I ksym.py . ../out/base_nm3.jsonl PMM 3e-3 B 120
+K2_PMM_1e-2_A12	python3 -I ksym.py . ../out/base_nm3.jsonl PMM 1e-2 A 12
+K2_PMM_1e-2_A16	python3 -I ksym.py . ../out/base_nm3.jsonl PMM 1e-2 A 16
+K2_PMM_1e-2_B80	python3 -I ksym.py . ../out/base_nm3.jsonl PMM 1e-2 B 80
+K2_PMM_1e-2_B120	python3 -I ksym.py . ../out/base_nm3.jsonl PMM 1e-2 B 120
+K2_PMM_3e-2_A12	python3 -I ksym.py . ../out/base_nm3.jsonl PMM 3e-2 A 12
+K2_PMM_3e-2_A16	python3 -I ksym.py . ../out/base_nm3.jsonl PMM 3e-2 A 16
+K2_PMM_3e-2_B80	python3 -I ksym.py . ../out/base_nm3.jsonl PMM 3e-2 B 80
+K2_PMM_3e-2_B120	python3 -I ksym.py . ../out/base_nm3.jsonl PMM 3e-2 B 120
+K2_PMM_1e-1_A12	python3 -I ksym.py . ../out/base_nm3.jsonl PMM 1e-1 A 12
+K2_PMM_1e-1_A16	python3 -I ksym.py . ../out/base_nm3.jsonl PMM 1e-1 A 16
+K2_PMM_1e-1_B80	python3 -I ksym.py . ../out/base_nm3.jsonl PMM 1e-1 B 80
+K2_PMM_1e-1_B120	python3 -I ksym.py . ../out/base_nm3.jsonl PMM 1e-1 B 120
+K2_P2_1e-3_A12	python3 -I ksym.py . ../out/base_nm3.jsonl P2 1e-3 A 12
+K2_P2_1e-3_A16	python3 -I ksym.py . ../out/base_nm3.jsonl P2 1e-3 A 16
+K2_P2_1e-3_B80	python3 -I ksym.py . ../out/base_nm3.jsonl P2 1e-3 B 80
+K2_P2_1e-3_B120	python3 -I ksym.py . ../out/base_nm3.jsonl P2 1e-3 B 120
+K2_P2_3e-3_A12	python3 -I ksym.py . ../out/base_nm3.jsonl P2 3e-3 A 12
+K2_P2_3e-3_A16	python3 -I ksym.py . ../out/base_nm3.jsonl P2 3e-3 A 16
+K2_P2_3e-3_B80	python3 -I ksym.py . ../out/base_nm3.jsonl P2 3e-3 B 80
+K2_P2_3e-3_B120	python3 -I ksym.py . ../out/base_nm3.jsonl P2 3e-3 B 120
+K2_P2_1e-2_A12	python3 -I ksym.py . ../out/base_nm3.jsonl P2 1e-2 A 12
+K2_P2_1e-2_A16	python3 -I ksym.py . ../out/base_nm3.jsonl P2 1e-2 A 16
+K2_P2_1e-2_B80	python3 -I ksym.py . ../out/base_nm3.jsonl P2 1e-2 B 80
+K2_P2_1e-2_B120	python3 -I ksym.py . ../out/base_nm3.jsonl P2 1e-2 B 120
+K2_P2_3e-2_A12	python3 -I ksym.py . ../out/base_nm3.jsonl P2 3e-2 A 12
+K2_P2_3e-2_A16	python3 -I ksym.py . ../out/base_nm3.jsonl P2 3e-2 A 16
+K2_P2_3e-2_B80	python3 -I ksym.py . ../out/base_nm3.jsonl P2 3e-2 B 80
+K2_P2_3e-2_B120	python3 -I ksym.py . ../out/base_nm3.jsonl P2 3e-2 B 120
+K2_P2_1e-1_A12	python3 -I ksym.py . ../out/base_nm3.jsonl P2 1e-1 A 12
+K2_P2_1e-1_A16	python3 -I ksym.py . ../out/base_nm3.jsonl P2 1e-1 A 16
+K2_P2_1e-1_B80	python3 -I ksym.py . ../out/base_nm3.jsonl P2 1e-1 B 80
+K2_P2_1e-1_B120	python3 -I ksym.py . ../out/base_nm3.jsonl P2 1e-1 B 120

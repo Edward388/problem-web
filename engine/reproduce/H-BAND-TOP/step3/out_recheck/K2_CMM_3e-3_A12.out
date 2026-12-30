@@ -1,0 +1,4 @@
+{"part": "K2", "fam": "CMM", "eps": 0.003, "code": "A", "res": 12, "gmax": 298.61171697175723, "bw": 4.1494339449335484, "SG4": 298.61171697175723, "SGH": 298.61171697175723, "kstar": [3.141592653589793, 3.141592653589793], "d4_over_b": 0.0, "dH_over_b": 0.0, "dM_over_b": 0.0, "margin4": 0.0, "marginH": 0.0, "gap_over_bw": 0.014001051889943428, "off4": false, "offH": false, "sym_keep": 9.054078310329735e-15, "sym_brk": 1.1861712727957408e-05, "nfail_shift": 0, "cache_hits": 323, "evals": 360, "t": 30.0}
+PRED K2_CMM_3e-3_A12 = json_lines 1
+UNDECIDED K2_CMM_3e-3_A12 = 0
+ALL DONE

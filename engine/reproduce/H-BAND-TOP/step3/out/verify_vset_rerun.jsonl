@@ -1,0 +1,4 @@
+{"set":"vset.jsonl","idx":10,"code":"B","res":40,"verdict":"failed","err":"time limit: stopped at 30 s (elapsed 31.0 s), exit 124"}
+{"set":"vset.jsonl","idx":10,"code":"B","res":80,"verdict":"failed","err":"time limit: stopped at 30 s (elapsed 31.0 s), exit 124"}
+{"set":"vset.jsonl","idx":26,"code":"B","res":36,"verdict":"failed","err":"time limit: stopped at 30 s (elapsed 31.0 s), exit 124"}
+{"set":"vset.jsonl","idx":26,"code":"B","res":72,"verdict":"failed","err":"time limit: stopped at 30 s (elapsed 31.0 s), exit 124"}

@@ -1,0 +1,14 @@
+GEN 11 planar classes 2 pieceOrbits 1 starts 48281 best relD -0.002337 logw [-0.45] t 20.0
+GEN 21 planar classes 19 pieceOrbits 5 starts 372 best relD -0.0 logw [-4.125, 6.35, 4.063, 7.386, 5.922] t 20.0
+GEN 10,11 planar classes 2 pieceOrbits 2 starts 14374 best relD -0.002337 logw [-4.125, 6.35] t 20.0
+GEN 10,21 planar classes 19 pieceOrbits 6 starts 353 best relD -0.0 logw [-7.096, -8.481, 7.987, 5.841, 6.145, 5.394] t 20.0
+GEN 11,21 planar classes 20 pieceOrbits 7 starts 238 best relD -0.0 logw [-5.587, -7.488, 7.509, 8.347, 19.236, 7.327, 7.464] t 20.1
+GEN 10,11,21 planar classes 20 pieceOrbits 8 starts 244 best relD -0.0 logw [-4.125, -9.829, -8.136, 7.386, 5.922, 6.939, 7.077, 6.119] t 20.0
+GEN 31 planar classes 38 pieceOrbits 10 starts 36 best relD -0.0 logw [-6.608, 6.543, 3.07, 2.598, 6.84, -10.897, 5.518, -9.518, 5.217, 4.968] t 20.4
+GEN 10,31 planar classes 38 pieceOrbits 12 starts 32 best relD -0.0 logw [-4.077, -8.952, 7.896, 5.754, -13.019, 6.257, 4.212, -4.111, 4.553, -8.668, 2.057, 4.571] t 20.3
+GEN 11,31 planar classes 38 pieceOrbits 12 starts 25 best relD -0.0 logw [-4.779, -9.829, 8.389, 7.386, 8.227, 6.939, -9.102, 23.77, -5.966, 5.981, 6.813, 7.19] t 20.1
+GEN 32 planar classes 55 pieceOrbits 14 starts 14 best relD -0.0 logw [-4.291, 7.76, 6.762, -4.109, 7.621, 4.454, 6.261, 7.53, 6.534, 7.865, 7.806, 6.296, 4.149, 2.209] t 20.5
+GEN 10,32 planar classes 55 pieceOrbits 16 starts 12 best relD -0.0 logw [-9.754, -8.825, 6.593, 7.495, -8.792, -4.069, 6.967, 6.809, 7.759, 2.171, 6.146, 7.177, 6.853, 2.232, 6.638, 6.231] t 20.5
+GEN 10,11,21,31,32 bridges classes 1 pieceOrbits 5 starts 6168 best relD 0.000165 logw [-8.796, -0.859, -9.598, -0.496, -0.064] t 20.0
+GEN 21,31 bridges classes 1 pieceOrbits 2 starts 18735 best relD -0.011067 logw [-2.156, -2.006] t 20.0
+GEN 11,21 bridges classes 1 pieceOrbits 2 starts 19067 best relD -0.032205 logw [0.336, -0.045] t 20.0
