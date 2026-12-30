@@ -1,0 +1,5 @@
+FP 2 = 2142124348833125952
+PAIR 1 2 A_DEG 0
+PRED A_r2 = pairs 1 nonzero_gcd_deg 0
+UNDECIDED A_r2 = 0
+ALL DONE

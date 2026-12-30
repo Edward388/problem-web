@@ -1,0 +1,7 @@
+rows 2-60: coprime 1770 / common factor 0 / undecided 0 (pairs planned 1770)
+rows 61-80: coprime 1390 / common factor 0 / undecided 0 (pairs planned 1390)
+PRED P1 = YES
+PRED P2 = YES
+PRED P3 = YES
+PRED N_checked = 80
+UNDECIDED total = 0

@@ -1,0 +1,6 @@
+FP 3 = 361828632601936884
+PAIR 1 3 A_DEG 0
+PAIR 2 3 A_DEG 0
+PRED A_r3 = pairs 2 nonzero_gcd_deg 0
+UNDECIDED A_r3 = 0
+ALL DONE
