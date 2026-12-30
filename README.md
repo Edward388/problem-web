@@ -1905,6 +1905,8 @@ Round 41 closed. Four results were added (local problems on two-ended groups, fo
 
 2026-12-29. Results: R63 added (checked independently by two AI agents; not yet peer reviewed). For the Adler-Moser polynomials of Liu-Wei with all parameters -1/2 (the Umemura polynomials of Painleve III at mu = 1/2), every A_n has simple roots and is coprime to A\_{n-1} and A\_{n-2}; so Liu-Wei's assumption (A) and the conjecture of their Remark 1.3 hold for every N. Partly known: the identification with Umemura polynomials lets printed results (Amdeberhan 2006, Clarkson-Law-Lin) settle these; a second, self-contained proof was written by a fresh-session reader. Not claimed: their Theorem 1.1 for N > 34, whose written proof uses coprimality of all pairs; that remains open (checked by them to N = 34 and by us for all pairs with n <= 11). The head H-AM-PAIRS (all-pairs coprimality for every non-integer mu) was dropped before publication: exact resultants give common roots at non-integer mu for gaps 3 to 6.
 
+2026-12-29. Errors found in the literature: LE-12 added (confirmed, mathematical error). Guzzetti-Rachenkov (arXiv:2606.30357v3, Sec. 4.2, p. 23) recall without proof or source that two generalised Hermite polynomials with different indices never share a root; every H\_{m,n} with mn odd vanishes at t = 0, so such pairs share t = 0 (smallest case H\_{1,1} = 2t, H\_{1,3} = 8t^3 + 12t). In an exact computation for 0 <= m, n <= 7 no pair shares a nonzero root, so the intended statement is presumably 'no common nonzero roots' (not proved by us). No claim about the paper's main results; issue #12.
+
 ## Problem Awards
 
 **Problem Awards.** Awards ranging from US$1 up to US$1,000,000 are offered for new conjectures that prove to be problems of lasting depth. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and whether an award is given, and its amount, is decided by the importance of the problem.
@@ -2031,6 +2033,19 @@ First published 2026-12-29
 - Status: confirmed
 - Found: 2026-12-29
 - Links: [Issue](https://github.com/Edward388/problem-web/issues/11) · [Purcell et al. 2010 (journal)](https://doi.org/10.1098/rsif.2010.0183) · [Purcell et al. 2010 (PMC full text)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2988261/) · [Mallet-Paret and Smith 1990 (journal)](https://doi.org/10.1007/BF01054041) · [Mallet-Paret and Smith 1990 (author copy)](https://math.la.asu.edu/~halsmith/cyclicfeedback.pdf)
+
+### LE-12. Generalised Hermite polynomials: 'no common roots' recalled for all index pairs, but all H_{m,n} with mn odd vanish at t = 0
+
+First published 2026-12-29
+
+- Source: D. Guzzetti and D. Rachenkov, Generalized Hermite Polynomials and Spectral Degeneracies of a Singular Sextic Oscillator, arXiv:2606.30357v3 [math-ph] (3 July 2026), Sec. 4.2 (Poles of rational solutions), p. 23, first line.
+- Kind: mathematical error
+- What it says: Recalled without proof or source: "H_mn and H_m'n' do not have common roots for (m, n) ≠ (m', n')" (arXiv:2606.30357v3, Sec. 4.2, p. 23), for the Noumi-Yamada generalised Hermite polynomials defined there by H_{0,0} = H_{1,0} = H_{0,1} = 1, H_{1,1} = 2t and the two Toda-type recurrences in m and n (m, n >= 0). The next sentence cites Masoero-Roffelsen (SIGMA 14 (2018)), Thm 2.2, H.3, which characterises the zeros of a single H_{m,n}.
+- What we found: The statement is false as written. With the paper's own definition, H_{m,n} has parity (-1)^{mn} (it is proportional to the Wronskian of the Hermite polynomials He_m, ..., He_{m+n-1}), so every H_{m,n} with mn odd vanishes at t = 0. Hence any two distinct index pairs with mn and m'n' odd share the root t = 0; the smallest case is H_{1,1} = 2t and H_{1,3} = 8t^3 + 12t. In our exact computation for 0 <= m, n <= 7, these 120 pairs are the only pairs with a common root, the common factor is exactly t, and no pair shares a nonzero root. So the intended statement is presumably 'no common nonzero roots', which our computation supports in that range but which we have not proved. The cited source (Masoero-Roffelsen) does not state either version. We have not checked whether any later step of the paper uses the sentence at t = 0, and we make no claim about the paper's main results.
+- Evidence: arXiv:2606.30357v3 opened (PDF, Sec. 1 p. 3 and Sec. 4.2 pp. 22-23). Two independent exact implementations in pure Python rational arithmetic: (A) the paper's recurrences from the paper's seeds, (B) Wronskians of Hermite polynomials; they agree up to constants for all 0 <= m, n <= 7, and the common-root test (gcd over Q, and value at 0) gives the same 120 pairs, all with gcd t. A short parity argument covers all m, n. Masoero-Roffelsen (arXiv:1707.05222, Thm 2.2) was opened by the gate adviser: no statement on common roots of different H_{m,n}.
+- Status: confirmed
+- Found: 2026-12-29
+- Links: [Issue](https://github.com/Edward388/problem-web/issues/12) · [Paper (arXiv)](https://arxiv.org/abs/2606.30357v3) · [Masoero-Roffelsen (arXiv)](https://arxiv.org/abs/1707.05222) · [Our computation](https://github.com/Edward388/problem-web/tree/main/engine/reproduce/LE-12)
 
 ### Unresolved discrepancies
 
