@@ -1,0 +1,23 @@
+downset True
+A ([0, 1, 11, 12, 2, 8, 10, 4, 14, 18], True, True)
+time 0.00s
+B a1=0 injective_count=0 []
+time 0.34s
+B a1=1 injective_count=0 []
+time 0.34s
+B a1=2 injective_count=0 []
+time 0.34s
+B a1=3 injective_count=0 []
+time 0.34s
+B a1=4 injective_count=0 []
+time 0.34s
+B a1=5 injective_count=0 []
+time 0.34s
+B a1=6 injective_count=0 []
+time 0.34s
+B a1=7 injective_count=0 []
+time 0.34s
+B a1=8 injective_count=0 []
+time 0.34s
+B a1=9 injective_count=0 []
+time 0.34s
