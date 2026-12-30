@@ -1961,6 +1961,8 @@ Round 41 closed. Four results were added (local problems on two-ended groups, fo
 
 **2026-12-30.** Errors found in the literature: LE-17 added from the round-76 literature hunt: a convergence bound for FedAvg with large steps on heterogeneous devices fails at explicit admissible parameters (its proof uses a lemma outside the lemma's range); checked by two independent agents.
 
+**2026-12-30.** Refuted and withdrawn: H-DOWNSET-LATTICE refuted by the engine. The down-set of N^6 made of three unit squares glued at the origin in orthogonal coordinate planes (10 points) tiles Z^6 periodically (period index 20) but has no lattice tiling (a parity argument over Z_10); checked by two independent agents; moved out of Wildcards. Results R59 and R60, the periodic tiling question for down-sets, and the question of Wei and Schwartz are not affected.
+
 ## Problem Awards
 
 **Problem Awards.** Awards ranging from US$1 up to US$1,000,000 are offered for new conjectures that prove to be problems of lasting depth. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and whether an award is given, and its amount, is decided by the importance of the problem.
