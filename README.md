@@ -1947,6 +1947,8 @@ Round 41 closed. Four results were added (local problems on two-ended groups, fo
 
 **2026-12-30.** Results: R65 added (checked independently by two AI agents; not yet peer reviewed). In every planar periodic medium with two perpendicular families of mirror lines (wallpaper groups p2mm and p4mm), for the whole scalar class -div(a grad) + V with weight rho, the lowest Bloch band reaches its top at the zone corner M. Partly known: the reflection mechanism is in Ammari-Lee-Zhang (3D bubbly crystals) and related capacitance results; the statement for this planar class was not found in print. It settles two of the 17 groups in the open dichotomy behind H-BAND-TOP', whose hardest open case is p6mm.
 
+**2026-12-30.** Errors found in the literature: LE-13 added (confirmed, mathematical error in a proof). In Sharma, Suttle and Sivaranjani (NeurIPS 2025), the proof of Theorem 4.1 (gradient dominance for PID policy gradients) applies the chain rule in the wrong direction (Appendix A.3, eq. (97)): the reparametrisation from PID gains to the full gain is not invertible, so the constant in (27) is undefined, and the inequality used fails at an explicit stationary point. Two independent readings agree; we do not claim that the conclusion of the theorem is false. Found while checking the engineering head H-PID-CONN (dropped: a stable third-order plant has a disconnected stabilising PI set); issue #13.
+
 ## Problem Awards
 
 **Problem Awards.** Awards ranging from US$1 up to US$1,000,000 are offered for new conjectures that prove to be problems of lasting depth. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and whether an award is given, and its amount, is decided by the importance of the problem.
@@ -2086,6 +2088,19 @@ First published 2026-12-29
 - Status: confirmed
 - Found: 2026-12-29
 - Links: [Issue](https://github.com/Edward388/problem-web/issues/12) · [Paper (arXiv)](https://arxiv.org/abs/2606.30357v3) · [Masoero-Roffelsen (arXiv)](https://arxiv.org/abs/1707.05222) · [Our computation](https://github.com/Edward388/problem-web/tree/main/engine/reproduce/LE-12)
+
+### LE-13. PID policy gradient (NeurIPS 2025): the gradient-dominance proof applies the chain rule in the wrong direction
+
+First published 2026-12-30
+
+- Source: V. Sharma, W. Suttle, S. Sivaranjani, Globally Optimal Policy Gradient Algorithms for Reinforcement Learning with PID Control Policies, Advances in Neural Information Processing Systems 38 (NeurIPS 2025), Theorem 4.1 (p. 7, eq. (27)) and its proof in Appendix A.3 (p. 20, eqs. (95)-(98)).
+- Kind: mathematical error
+- What it says: Theorem 4.1 states gradient dominance of the PID cost J(K~) on the stabilising PID set (26), with constant alpha~ = ||Sigma_K*|| [sigma_min(Sigma_K)^2 R]^{-1} ||M_PID||^2, where M_PID stacks grad_K K_P, grad_K K_I, grad_K K_D. The proof in Appendix A.3 takes Lemma 3 of Fazel et al. (2018) in the full gain K (eq. (96), with K* obtained from K~* by (6)), then writes, 'using the chain rule', grad_K J(K) = grad_K~ J(K~)^T M_PID (eq. (97)) and bounds ||grad_K J(K)|| <= ||M_PID|| ||grad_K~ J(K~)||.
+- What we found: The chain rule is used in the wrong direction. The gain K = phi(K~) of eq. (6) is a map from R^3 into R^{1x(n+1)}; it is not invertible (the paper notes on p. 4 that K need not decompose into PID gains), so grad_K K_P etc. and hence M_PID and the constant alpha~ are not defined. The valid chain rule is grad_K~ J = Dphi(K~)^T grad_K J, which bounds ||grad_K~ J|| by a multiple of ||grad_K J||, the opposite of what the proof needs. The inequality ||grad_K J|| <= ||M_PID|| ||grad_K~ J|| fails for every finite M_PID: for G(s) = (20 s^2 + s + 1)/(s+1)^3 (zero-order hold, tau = 0.05, Y = R = 1, x_0 ~ N(0, I)), J(phi(.)) has an interior strict local minimum at K~ = (0.8442, 0.0057, 0.0250) with grad_K~ J = 0 up to 1e-4, while ||grad_K J|| = 132.97 there. Separately, eq. (96) uses Lemma 3 with the optimal gain replaced by phi(K~*), which is not the optimal gain in general (here J = 1998.37 versus an infimum of 1940.49 over all gains); in this augmented problem the integral state is not penalised, so the unrestricted optimum has zero integral gain and lies outside the stabilising set. Hence (27) is not proved. We do not claim that the conclusion of Theorem 4.1 (every stationary point in (26) is globally optimal) is false: small numerical searches found no counterexample. Results that rely on Theorem 4.1 (Theorems 4.4 and 4.7) inherit the gap.
+- Evidence: Proceedings PDF opened (main text pp. 3-7 and Appendix A.3 pp. 20-23); Fazel, Ge, Kakade, Mesbahi, arXiv:1801.05039v3, Lemma 3 and Section 2 opened. Two readers derived the chain-rule error independently (adviser and second checker). Our numpy computation of J, grad_K J = 2 E_K Sigma_K (checked against central finite differences) and grad_K~ J (finite differences and Dphi^T grad_K J) at the stationary point above.
+- Status: confirmed
+- Found: 2026-12-30
+- Links: [Issue](https://github.com/Edward388/problem-web/issues/13) · [Paper (NeurIPS proceedings)](https://proceedings.neurips.cc/paper_files/paper/2025/hash/e40e65df08fc9b925c1da59fc25a2bd6-Abstract-Conference.html) · [OpenReview](https://openreview.net/forum?id=wW2qRfhT9d) · [Fazel et al. 2018 (arXiv)](https://arxiv.org/abs/1801.05039) · [Our computation](https://github.com/Edward388/problem-web/tree/main/engine/reproduce/LE-13)
 
 ### Unresolved discrepancies
 
