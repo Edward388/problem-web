@@ -1,0 +1,100 @@
+rep5_1    k=1.1  A=YES          B=YES          point=YES periodA=11.06409409 periodB=11.06409409
+rep5_1    k=3    A=YES          B=YES          point=YES periodA=15.01524201 periodB=15.01524201
+rep5_1    k=20   A=YES          B=YES          point=YES periodA=23.88232549 periodB=23.88232549
+rep5_1    continuation: folds=[] mcross=[] stop=end reached steps=27
+rep7_1    k=1.1  A=YES          B=YES          point=YES periodA=22.53505408 periodB=22.53505407
+rep7_1    k=3    A=YES          B=YES          point=YES periodA=26.64486478 periodB=26.64486477
+rep7_1    k=20   A=YES          B=YES          point=YES periodA=42.27125575 periodB=42.27125575
+rep7_1    continuation: folds=[] mcross=[] stop=end reached steps=43
+rep9_1    k=1.1  A=YES          B=YES          point=YES periodA=30.03317662 periodB=30.03317659
+rep9_1    k=3    A=YES          B=YES          point=YES periodA=30.60584702 periodB=30.60584702
+rep9_1    k=20   A=YES          B=YES          point=YES periodA=45.32999851 periodB=45.32999851
+rep9_1    continuation: folds=[] mcross=[] stop=end reached steps=47
+gw4_1     k=1.1  A=YES          B=YES          point=YES periodA=7.948636683 periodB=7.948636684
+gw4_1     k=3    A=YES          B=YES          point=YES periodA=8.513272574 periodB=8.513272574
+gw4_1     k=20   A=YES          B=YES          point=YES periodA=10.49660905 periodB=10.49660905
+gw4_1     continuation: folds=[] mcross=[] stop=end reached steps=21
+gw5_1     k=1.1  A=YES          B=YES          point=YES periodA=9.771898371 periodB=9.771898372
+gw5_1     k=3    A=YES          B=YES          point=YES periodA=10.28387481 periodB=10.28387481
+gw5_1     k=20   A=YES          B=YES          point=YES periodA=13.13790167 periodB=13.13790167
+gw5_1     continuation: folds=[] mcross=[] stop=end reached steps=20
+gw6_1     k=1.1  A=YES          B=YES          point=YES periodA=11.87211906 periodB=11.87211906
+gw6_1     k=3    A=YES          B=YES          point=YES periodA=12.24321008 periodB=12.24321008
+gw6_1     k=20   A=YES          B=YES          point=YES periodA=15.45036324 periodB=15.45036323
+gw6_1     continuation: folds=[] mcross=[] stop=end reached steps=20
+gw7_1     k=1.1  A=YES          B=YES          point=YES periodA=20.19191406 periodB=20.19191406
+gw7_1     k=3    A=YES          B=YES          point=YES periodA=20.6950298 periodB=20.6950298
+gw7_1     k=20   A=YES          B=YES          point=YES periodA=25.87073189 periodB=25.87073189
+gw7_1     continuation: folds=[] mcross=[] stop=end reached steps=22
+gw9_1     k=1.1  A=YES          B=YES          point=YES periodA=24.78654458 periodB=24.78654458
+gw9_1     k=3    A=YES          B=YES          point=YES periodA=24.9590285 periodB=24.9590285
+gw9_1     k=20   A=YES          B=YES          point=YES periodA=30.21191812 periodB=30.21191812
+gw9_1     continuation: folds=[] mcross=[] stop=end reached steps=22
+mix4_1    k=1.1  A=YES          B=YES          point=YES periodA=8.092179552 periodB=8.092179552
+mix4_1    k=3    A=YES          B=YES          point=YES periodA=10.65502645 periodB=10.65502645
+mix4_1    k=20   A=YES          B=YES          point=YES periodA=18.0733326 periodB=18.0733326
+mix4_1    continuation: folds=[] mcross=[] stop=end reached steps=20
+mix6a_1   k=1.1  A=YES          B=YES          point=YES periodA=12.19713817 periodB=12.19713817
+mix6a_1   k=3    A=YES          B=YES          point=YES periodA=13.95683556 periodB=13.95683556
+mix6a_1   k=20   A=YES          B=YES          point=YES periodA=21.34579319 periodB=21.34579319
+mix6a_1   continuation: folds=[] mcross=[] stop=end reached steps=21
+mix6b_1   k=1.1  A=YES          B=YES          point=YES periodA=13.53866155 periodB=13.53866155
+mix6b_1   k=3    A=YES          B=YES          point=YES periodA=18.1537698 periodB=18.1537698
+mix6b_1   k=20   A=YES          B=YES          point=YES periodA=27.45498701 periodB=27.45498701
+mix6b_1   continuation: folds=[3.6901759348087917] mcross=[3.6901759348087917] stop=end reached steps=32
+rep5_2    k=1.1  A=YES          B=YES          point=YES periodA=9.904884594 periodB=9.904884593
+rep5_2    k=3    A=YES          B=YES          point=YES periodA=11.74643799 periodB=11.74643799
+rep5_2    k=20   A=YES          B=YES          point=YES periodA=22.42906537 periodB=22.42906537
+rep5_2    continuation: folds=[] mcross=[] stop=end reached steps=32
+rep7_2    k=1.1  A=YES          B=YES          point=YES periodA=14.70947976 periodB=14.70947976
+rep7_2    k=3    A=YES          B=YES          point=YES periodA=15.93325548 periodB=15.93325548
+rep7_2    k=20   A=YES          B=YES          point=YES periodA=28.26252552 periodB=28.26252552
+rep7_2    continuation: MISSING
+rep9_2    k=1.1  A=YES          B=YES          point=YES periodA=21.7264171 periodB=21.7264171
+rep9_2    k=3    A=YES          B=YES          point=YES periodA=24.45781025 periodB=24.45781024
+rep9_2    k=20   A=YES          B=YES          point=YES periodA=40.20742809 periodB=40.20742809
+rep9_2    continuation: folds=[] mcross=[] stop=end reached steps=52
+gw4_2     k=1.1  A=YES          B=YES          point=YES periodA=4.273450207 periodB=4.273450207
+gw4_2     k=3    A=YES          B=YES          point=YES periodA=4.54343665 periodB=4.54343665
+gw4_2     k=20   A=YES          B=YES          point=YES periodA=5.981865178 periodB=5.981865176
+gw4_2     continuation: folds=[] mcross=[] stop=end reached steps=20
+gw5_2     k=1.1  A=YES          B=YES          point=YES periodA=9.731099555 periodB=9.731099555
+gw5_2     k=3    A=YES          B=YES          point=YES periodA=10.19596597 periodB=10.19596597
+gw5_2     k=20   A=YES          B=YES          point=YES periodA=13.59436718 periodB=13.59436718
+gw5_2     continuation: folds=[] mcross=[] stop=end reached steps=20
+gw6_2     k=1.1  A=YES          B=YES          point=YES periodA=12.96062055 periodB=12.96062055
+gw6_2     k=3    A=YES          B=YES          point=YES periodA=13.15471966 periodB=13.15471966
+gw6_2     k=20   A=YES          B=YES          point=YES periodA=16.88253393 periodB=16.88253393
+gw6_2     continuation: folds=[] mcross=[] stop=end reached steps=21
+gw7_2     k=1.1  A=YES          B=YES          point=YES periodA=14.04183655 periodB=14.04183655
+gw7_2     k=3    A=YES          B=YES          point=YES periodA=14.1186224 periodB=14.1186224
+gw7_2     k=20   A=YES          B=YES          point=YES periodA=17.98246077 periodB=17.98246077
+gw7_2     continuation: folds=[] mcross=[] stop=end reached steps=19
+gw9_2     k=1.1  A=YES          B=YES          point=YES periodA=21.71471865 periodB=21.71471865
+gw9_2     k=3    A=YES          B=YES          point=YES periodA=21.30987713 periodB=21.30987713
+gw9_2     k=20   A=YES          B=YES          point=YES periodA=25.48071839 periodB=25.48071839
+gw9_2     continuation: folds=[] mcross=[] stop=end reached steps=21
+mix4_2    k=1.1  A=YES          B=YES          point=YES periodA=4.292643899 periodB=4.292643899
+mix4_2    k=3    A=YES          B=YES          point=YES periodA=4.706813913 periodB=4.706813913
+mix4_2    k=20   A=YES          B=YES          point=YES periodA=8.607923096 periodB=8.607923096
+mix4_2    continuation: folds=[] mcross=[] stop=end reached steps=20
+mix6a_2   k=1.1  A=YES          B=YES          point=YES periodA=12.7452084 periodB=12.7452084
+mix6a_2   k=3    A=YES          B=YES          point=YES periodA=13.94251244 periodB=13.94251244
+mix6a_2   k=20   A=YES          B=YES          point=YES periodA=22.26086191 periodB=22.26086191
+mix6a_2   continuation: folds=[] mcross=[] stop=end reached steps=23
+mix6b_2   k=1.1  A=YES          B=YES          point=YES periodA=13.01344108 periodB=13.01344108
+mix6b_2   k=3    A=YES          B=YES          point=YES periodA=14.44624254 periodB=14.44624253
+mix6b_2   k=20   A=YES          B=YES          point=YES periodA=24.28973787 periodB=24.28973787
+mix6b_2   continuation: folds=[] mcross=[] stop=end reached steps=31
+counts: YES 66, NO-candidate 0, UNDECIDED 0, OUT OF SCOPE 0; level>=3 cycles found (code A): 0
+PRED L1 = held (22 of 22 configs with a Hopf gain)
+UNDECIDED L1 = 0
+PRED L2 = YES 66 NO 0 UND 0 OUT 0
+UNDECIDED L2 = 0
+PRED L3 = held (22 of 22 with l1 < 0)
+UNDECIDED L3 = 0
+PRED L4 = folds 1 mcross 1
+UNDECIDED L4 = 1
+PRED L5 = max nontrivial |mu| at kappa>=3 YES points 0.2289
+UNDECIDED L5 = 0
+UNDECIDED total = 1
