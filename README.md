@@ -1955,6 +1955,8 @@ Round 41 closed. Four results were added (local problems on two-ended groups, fo
 
 **2026-12-30.** Errors found in the literature: LE-14 added as an unresolved discrepancy: in a 2024 preprint on the secrecy gain of lattices from Z4 codes, a table row gives 1.478 to the length-10 Lee-distance-6 code for which an example in the same paper gives 1.379; under the paper's own definition two independent computations reproduce 1.379, and 1.478 belongs to a different code; cause not confirmed.
 
+**2026-12-30.** Wildcards: H-BAND-TOP' published (science: where the lowest Bloch band of a planar periodic operator with hexagonal mirror symmetry peaks; a 17-group dichotomy). Rescored after the cluster recheck by two new scorers, 17 and 17. Evidence: planar continua for p6mm 23 yes / 0 no / 2 undecided; p2mm and p4mm proved (Result R65).
+
 ## Problem Awards
 
 **Problem Awards.** Awards ranging from US$1 up to US$1,000,000 are offered for new conjectures that prove to be problems of lasting depth. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and whether an award is given, and its amount, is decided by the importance of the problem.
