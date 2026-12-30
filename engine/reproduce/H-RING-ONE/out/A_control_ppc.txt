@@ -1,0 +1,4 @@
+h=2 aH=6.520506640058592 a=6.455301573658006 ncycles=0 (all 6 starts fail: converge to x*, which is stable there)
+h=3 aH=6.032248581904515 a=5.971926096085469 ncycles=1 (a spurious point at radius 0, i.e. the equilibrium; no seeds generated)
+h=4 aH=6.064972629818035 a=6.004322903519855 ncycles=0
+h=6 aH=6.469156116791956 a=6.404464555624036 ncycles=0
