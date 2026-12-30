@@ -1884,6 +1884,8 @@ Round 41 closed. Four results were added (local problems on two-ended groups, fo
 
 **2026-12-29.** Wildcards: H-RING-ONE published (science, Sharpened; final score 16 from two fresh scorers, 16 and 15, with a third scorer on the split cell C5). It asks whether every cyclic repressor ring with an unstable equilibrium has exactly one slow periodic orbit, and whether it is orbitally asymptotically stable; Hastings (1977) proved this only in a narrow corner of the three-gene Goodwin case. Evidence: the first cases outside that corner, computed by two independent codes with shooting, Newton and continuation (one orbit within the range searched; not a proof).
 
+**2026-12-29.** Errors found in the literature: LE-11 added (confirmed; citation does not support the claim). A 2010 review of synthetic genetic oscillators states that Goodwin-type oscillations can be proved to have a unique limit cycle, citing Mallet-Paret and Smith (1990); that paper proves existence and finiteness of periodic orbits, not uniqueness. Uniqueness may still be true; only the citation does not support it. Found while building H-RING-ONE; authors not contacted.
+
 ## Problem Awards
 
 **Problem Awards.** Awards ranging from US$1 up to US$1,000,000 are offered for new conjectures that prove to be problems of lasting depth. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and whether an award is given, and its amount, is decided by the importance of the problem.
@@ -1997,6 +1999,19 @@ First published 2026-12-28
 - Status: confirmed
 - Found: 2026-12-28
 - Links: [Issue #9](https://github.com/Edward388/problem-web/issues/9) · [Our computation](engine/literature-errors/morris-sidorov-examples/README.md) · [Paper (arXiv)](https://arxiv.org/abs/1107.3506) · [Paper (journal)](https://doi.org/10.4171/JEMS/402)
+
+### LE-11. Goodwin oscillator: 'unique limit cycle' cited to a theorem that gives existence and finiteness only
+
+First published 2026-12-29
+
+- Source: O. Purcell, N. J. Savery, C. S. Grierson and M. di Bernardo, A comparative analysis of synthetic genetic oscillators, J. R. Soc. Interface 7 (2010) 1503-1524 (published online 30 June 2010; open-access full text, PMC2988261), Sec. 2.1 (the Goodwin oscillator).
+- Kind: citation does not support the claim
+- What it says: In a review sentence (not a theorem of the paper), Goodwin-type oscillations "can be proved to be associated with a unique limit cycle" (Purcell et al. 2010, Sec. 2.1), and hence are globally asymptotically stable; the sentence cites Mallet-Paret and Smith (J. Dyn. Diff. Eq. 2 (1990) 367-421) as the proof.
+- What we found: Mallet-Paret and Smith 1990 do not prove uniqueness. Their Sec. 4 gives a Poincare-Bendixson alternative (Thm 4.1), existence of an orbitally stable periodic orbit (Thm 4.2), and, for analytic systems, "at least one, but no more than a finite number of, nontrivial periodic orbits" (Mallet-Paret and Smith 1990, Thm 4.3, p. 415). Their application to the single-gene cascade (4.1), which is the Goodwin model, states exactly this conclusion (p. 418): a nonempty finite set of periodic orbits, at least one orbitally asymptotically stable. Nowhere in the paper is uniqueness proved, for any sub-case; the word appears only in the title of a cited work (Hastings 1977). Uniqueness for the Goodwin system is proved only in special parameter ranges (Hastings, Rocky Mountain J. Math. 7 (1977), Thm 2: large Hill exponent and rates near a special value), and Hastings (p. 514) describes uniqueness in general as suggested by numerical evidence. So the claim may well be true, but the cited source does not establish it; as far as we know it is open in general.
+- Evidence: Mallet-Paret and Smith 1990 (author copy, full text) opened three times independently: by the round-72 head maker (Secs. 1, 4), by the gate adviser (Sec. 4, Thms 4.1-4.3 and the gene-model applications), and by this entry's writer (Sec. 4 and pp. 415-418; full-text search: no uniqueness result). Purcell et al. 2010, Sec. 2.1, opened in full text by the head maker and by the adviser, who both recorded the sentence and its citation; this entry's writer could not re-open it (the PMC, Europe PMC and publisher pages returned an automated-access challenge, which we did not work around), so the quotation rests on those two readings. Hastings 1977 opened by the head maker (scan, Secs. 1-4). No computation is needed: this is a citation check. The Purcell et al. 2010 sentence was also read directly in the open-access full text (PMC2988261) on 2026-12-29.
+- Status: confirmed
+- Found: 2026-12-29
+- Links: [Issue](https://github.com/Edward388/problem-web/issues/11) · [Purcell et al. 2010 (journal)](https://doi.org/10.1098/rsif.2010.0183) · [Purcell et al. 2010 (PMC full text)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2988261/) · [Mallet-Paret and Smith 1990 (journal)](https://doi.org/10.1007/BF01054041) · [Mallet-Paret and Smith 1990 (author copy)](https://math.la.asu.edu/~halsmith/cyclicfeedback.pdf)
 
 ### Unresolved discrepancies
 
