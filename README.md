@@ -2007,6 +2007,8 @@ Round 41 closed. Four results were added (local problems on two-ended groups, fo
 
 **2026-12-31.** Result R67 published: in the three-gene Hill-repression ring with unequal degradation rates (delta = (1, 1/2, 80), h = (13, 13, 10), u = (56, 600, u_3)) the Hopf bifurcation at u_3 = 63820791/368819209 is nondegenerate and subcritical (l1 = b sqrt(241/2) > 0, computed exactly); two AI agents with independent codes, an exact certificate and a fresh-session reading; novelty partly known (partial search). The Wildcard H-RING-ONE is not contradicted (it claims nothing where the equilibrium is linearly stable); its card now notes R67.
 
+**2026-12-31.** Wildcard H-RING-ONE refuted and withdrawn (Refuted by: the engine): a three-gene Hill-repression ring in its class has a Bautin point with l2 > 0, and just past the Hopf curve (equilibrium linearly unstable) two slow cycles coexist, one stable and one of saddle type; found by two codes and rechecked by an uninvolved agent with its own code (numerical, sign margins about 10^5 times the error). The search started from Result R67.
+
 ## Problem Awards
 
 **Problem Awards.** Awards ranging from US$1 up to US$1,000,000 are offered for new conjectures that prove to be problems of lasting depth. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and whether an award is given, and its amount, is decided by the importance of the problem.
