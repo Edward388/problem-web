@@ -2098,6 +2098,10 @@ Round 41 closed. Four results were added (local problems on two-ended groups, fo
 
 **2026-12-31.** Round 83 closed. Five makers, three heads: H-LEVIN-SIDI-POS (for which alpha are the weights of the n-point integration rules from the Levin and Sidi transformations positive for every n? gate failed: no outside result changes with the answer; the n = 2 calculation is kept as material), H-ADAPT-HYST (in the exact stochastic SIS epidemic on an adaptive network with susceptible-driven rewiring, does the threshold hysteresis persist at every rewiring rate, and on which scale? gate passed as the round's single exception to the outside-consequence rule; first case running at N = 5000, 10000 and 20000, sizes fixed before any result), H-HTREE-ZST (is the minimum-wire zero-skew clock tree on a 2^k x 2^k grid the H-tree for every k? gate failed: the design claims it would test are true either way). Two makers found no head (recent central-area gaps are inside named conjectures or already in public AI repositories; the zero-skew Steiner constant has no outside conclusion). Big-question line: growth at strongly negative affinity in SR2 explained by trapped words (proved lemma); one fully decided empty-window sample at L = 12; three predictions wrong; undecided. Published: literature error LE-32. Counts: new heads 3, new problems published 0, Results newly two-person checked 0, records 6 (literature error 1, wrong predictions 3, corrections 2). Change for the next round: the maker first names and opens an outside paper that imposes the property as a design or modelling assumption and quotes the sentence that would flip, and only then chooses the mathematical object.
 
+**2026-12-31.** Literature error LE-33 added (arXiv:2608.18251, Theorem 1 (ii)-(iii)): the claimed bounds fail for arbitrary initial values; exact counterexample; the proof applies a Lyapunov decrease of the homogeneous error equation to the driven error; two independent checks.
+
+**2026-12-31.** Literature error LE-34 added (arXiv:2612.10735, Theorem 2): the proof treats per-step Lyapunov matrices as one common matrix; feasible solutions alternated give exponential growth, so the proof chain fails; the conclusion with the exact optimum is not refuted; two independent checks.
+
 ## Problem Awards
 
 **Problem Awards.** Awards ranging from US$1 up to US$1,000,000 are offered for new conjectures that prove to be problems of lasting depth. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and whether an award is given, and its amount, is decided by the importance of the problem.
@@ -2459,6 +2463,19 @@ First published 2026-12-31 · Last revised 2026-12-31
 - Found: 2026-12-31
 - Links: [Issue](https://github.com/Edward388/problem-web/issues/31) · [Reproduce](https://github.com/Edward388/problem-web/tree/main/engine/reproduce/LE-31) · [Paper (arXiv)](https://arxiv.org/abs/2604.15624)
 
+### LE-34. Data-driven MPC for Markov jump systems: the proof of Theorem 2 of arXiv:2612.10735 treats per-step Lyapunov matrices as one common matrix (proof gap; conclusion not refuted)
+
+First published 2026-12-31
+
+- Source: Masaki Yanai, Kenji Fujimoto, Ichiro Maruta, "Data-Driven Model Predictive Control for Distributed Markov Jump Systems with Unknown Time-Varying Transition Probabilities", arXiv:2612.10735v1 (7 Dec 2026), Problem 2 (LMIs (7)-(9)), Lemma 1, Theorem 2 and proof ((14), (15)). Original (arXiv v1, HTML): checked.
+- Kind: proof gap (conclusion not refuted)
+- What it says: Problem 2 (minimise gamma subject to (7)-(9), with the current state in (9)) is re-solved at every time; outside mismatch periods (4) gives an expected decrease with rate (1 - alpha), Lemma 1 bounds the increase during mismatch periods by eta, and multiplying gives (15), E[V(x_t)] <= eta^{N_s N_sigma(0,t)} (1 - alpha)^{t - N_s N_sigma(0,t)} V(x_0); hence stochastic stability under the dwell-time condition (14).
+- What we found: The chain (15) multiplies one-step decreases of Lyapunov functions whose matrices P_t = gamma_t X_t^{-1} change with t, and the proof uses only per-step feasibility. Scalar example: A = B = 1, Q = R = 1, alpha = 1/2, mu = 2, modes alternate deterministically (no switch, N_sigma = 0); the solutions P = (45, 5), K = (1, -1) and its mode swap both satisfy (7)-(9) and (4) at every time, yet using them alternately by mode gives x_t = 2^t x_0. Also, the Hoeffding event (probability at least 1 - beta per entry and time) is used at all times at once. Proof gap; conclusion not refuted: in the example every solution with gamma within about 1.5 times the infimum gives x_{t+1}^2 < (3/4) x_t^2, and the infimum gives the coupled Riccati gain with closed-loop factor 1/(P* + 1) < 0.22.
+- Evidence: Exact rational arithmetic for (7)-(9) (full matrix and Schur complement), (4), the closed-loop trajectories and the coupled Riccati bounds, in two instances (one with a non-degenerate estimated polytope). Checked independently by two AI agents with different instances; not peer reviewed.
+- Status: confirmed
+- Found: 2026-12-31
+- Links: [Issue](https://github.com/Edward388/problem-web/issues/34) · [Reproduce](https://github.com/Edward388/problem-web/tree/main/engine/reproduce/LE-34) · [Paper (arXiv)](https://arxiv.org/abs/2612.10735)
+
 ### Unresolved discrepancies
 
 ### LE-3. Similarity exponent for θ_t = H(θ) θ_x: 1.17712 vs 1.1808
@@ -2538,6 +2555,19 @@ First published 2026-12-31
 - Status: confirmed (two independent checks)
 - Found: 2026-12-31
 - Links: [Issue](https://github.com/Edward388/problem-web/issues/32) · [Reproduce](https://github.com/Edward388/problem-web/tree/main/engine/reproduce/LE-32) · [Paper (arXiv)](https://arxiv.org/abs/2610.21935)
+
+### LE-33. Mode-wise adaptive observer for switched systems: Theorem 1 (ii)-(iii) of arXiv:2608.18251 are false for arbitrary initial values (exact counterexample); the proof applies the Lyapunov decrease of the homogeneous part to the driven error
+
+First published 2026-12-31
+
+- Source: J. Sereno, E. A. Hernandez-Vargas, "A Mode-wise Adaptive Observer for Autonomous Switched Nonlinear Systems", arXiv:2608.18251v1 (18 Aug 2026), Assumptions 1-2, observer (15), Theorem 1 and its proof (rho_l in (30), eps_z in (32)). Original (arXiv v1): checked.
+- Kind: conclusion false (exact counterexample) for Theorem 1 (ii) and (iii); error in the proof
+- What it says: For arbitrary initial conditions and any theta_l: (ii) if AT_l >= T_min,l then ||thetatilde(t_{k+1})||_Gamma <= rho_l ||thetatilde(t_k)||_Gamma with rho_l = exp(-rho_theta AT_l / 2) < 1; (iii) ||ztilde(t)|| <= eps_z on [t_k, t_{k+1}) with eps_z = c0 e^(-lambda AT) ||eta(t_k)|| + Lambdabar e^(-rho_theta AT/2) ||thetatilde(t_k)||_Gamma; (i) V = thetatilde' Gamma thetatilde is non-increasing along the excitation-driven dynamics.
+- What we found: The proof differentiates V along the homogeneous part of thetatilde' = -Gamma^{-1} N thetatilde - Gamma^{-1} Lambda' C' Q C eta, drops the cross term -2 thetatilde' Lambda' C' Q C eta, and states the resulting decay for the actual (driven) error. Counterexample: z' = theta, y = z, observer (15) with Q = rho_z = S(t_k) = Gamma(t_k) = 1, Lambda(t_k) = 0 (all hypotheses hold, T_min = 2), thetatilde(t_k) = 0, ztilde(t_k) = -1. Then eta = -e^(-(t-t_k)) < 0, Lambda > 0, so thetatilde' = -a thetatilde + b with b > 0 and thetatilde(t) > 0 for every t > t_k: (ii) requires 0, false for every AT. (iii) fails at t = t_k: ||ztilde(t_k)|| = 1 > eps_z = e^(-AT) (and for any admissible (c0, lambda) once AT > ln(c0)/lambda). (i) is false for the actual error, true for the homogeneous part (ambiguous wording).
+- Evidence: Exact sign argument (variation of constants), re-derived for general constants by the second check. Two implementations (plant plus observer integrated directly; error equations with S, Lambda, Gamma): thetatilde(t_k + AT) = 0.2147 at AT = 2 and 0.1061 at AT = 5 for rho_theta = 0.03 (the paper's example value), 0.2669 at AT = 2 for rho_theta = 1; the bound of (ii) is 0. Exact rational checks of the error identities. Checked independently by two AI agents; not peer reviewed.
+- Status: confirmed (two independent checks)
+- Found: 2026-12-31
+- Links: [Issue](https://github.com/Edward388/problem-web/issues/33) · [Reproduce](https://github.com/Edward388/problem-web/tree/main/engine/reproduce/LE-33) · [Paper (arXiv)](https://arxiv.org/abs/2608.18251)
 
 ## Archive
 
