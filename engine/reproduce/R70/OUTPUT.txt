@@ -1,0 +1,6 @@
+(A) symbolic: cubic expansion and closed form 16 l1 = Q/(e t^2 S^2): identities hold: True
+(B) direct exact l1 (original field, Q(omega)) = closed form at 1036 rational Hopf points (213 with l1 < 0); M of the second proof = Q/(8 beta) at all of them; named points: l1 = 5, 15/8, 17/6 (LE-27 points, q <= 2) and -275/3072, -1475/3672 (q = 4, 6); the independent reading point (4, 231/8000, 4/33, 33/400): l1 < 0
+(C) family m = X/2, a = (q-2)/(8q^2): Q (2+q)^4 (8q^2)^4 = H(q-2), H has zero constant term and 11 negative coefficients; admissible and l1 < 0 at q = 2.01, 2.5, 3, 4, 10, 100, 10^6
+(D) q = 2: l1 > 0 at a = 10^-1 .. 10^-8 (m/X = 0.01, 0.5, 0.99), l1 -> 0+ as a -> 0+ (last value 5.001e-08)
+(E) m* = 7/60, 359/3450, 645521/3337125, 3602/19125: l1 = 0 there, l1 < 0 just below, > 0 just above
+PASS
