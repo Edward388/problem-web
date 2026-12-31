@@ -2104,6 +2104,8 @@ Round 41 closed. Four results were added (local problems on two-ended groups, fo
 
 **2026-12-31.** Literature error LE-35 added (Bai et al., MobiHoc 2006, Lemma 3.4 and Theorem 4.1): the step from two neighbours within communication range to a bound on every Voronoi cell area is false (two exact configurations); the strip-optimality theorems are not refuted - whether they hold is the open question behind our new head H-CONN-COVER; two independent checks.
 
+2026-12-31: Wildcards: two new problems from round 84. H-QCELL-TRI (is the triangular lattice optimal for the Q-cell fraction and the mean interference-to-signal ratio of Voronoi cells?; scorers 13 and 14, split cell C5 settled by a third scorer at 1, final 14) and H-CONN-COVER (is the strip lattice's density the least for unit-disc coverings with centres linked by steps of at most rho, and when does the local two-neighbour rule force the same bound?; scorers 14 and 15, split cell C3 settled at 2, final 15). Correction before publication: the one-sentence version of H-CONN-COVER first called the strip lattice itself a linked covering; it now states the infimum form. Science head H-PHYLLO-UNIFORM kept as a well (final 12); its first prediction failed and its notion was revised post hoc, then passed a new pre-registered test.
+
 ## Problem Awards
 
 **Problem Awards.** Awards ranging from US$1 up to US$1,000,000 are offered for new conjectures that prove to be problems of lasting depth. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and whether an award is given, and its amount, is decided by the importance of the problem.
