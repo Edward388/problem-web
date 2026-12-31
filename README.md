@@ -2094,6 +2094,8 @@ Round 41 closed. Four results were added (local problems on two-ended groups, fo
 
 **2026-12-31.** Round 82 closed. Nine makers, four heads: H-FEJER-SIMPLEX (when the D-optimal design for degree-n polynomial regression on a simplex can be minimally supported; gate closed until two load-bearing originals are opened), H-APDGF-GROWTH (started from LE-31; both directions proved at the gate, published as R71), H-BUMPY-ESCAPE (escape to unbounded speed of a ball on a bumpy incline; gate closed: originals not obtainable, novelty partly known), H-TMD-ARRAY (are the n+1 response peaks of the best array of n parallel tuned mass dampers always equal? gate passed for part (A); first case n = 3 shows four equal peaks with one method, the second method is running, so undecided). Four makers found no head (MathOverflow questions with outside uses are already covered by public AI open-problem repositories; our science literature errors are used up as starts). Wells: H-HE-SHAPE outside-consequence search again found none. Big-question line: kinetic version SR2 of the self-replication question posed, first case undecided. Published: Results R70 and R71, literature error LE-31. Counts: new heads 4, new problems published 0, Results newly two-person checked 2, records 8 (literature error 1, corrections 3, wrong predictions 3, our own head settled by proof at the gate 1). Change for the next round: MathOverflow starts only when paired with one of our literature errors; the literature hunt looks for errors whose false step is a class-level reasoning pattern; heads start from proof gaps whose conclusion we can test on small cases.
 
+**2026-12-31.** Literature error LE-32 added (arXiv:2610.21935, Lemma 5 and Theorem 1): the conclusion of Lemma 5 fails when the constant in its sample-size condition is absolute (two exact counterexample families); Theorem 1 has a proof gap and its conclusion is not refuted; two independent checks.
+
 ## Problem Awards
 
 **Problem Awards.** Awards ranging from US$1 up to US$1,000,000 are offered for new conjectures that prove to be problems of lasting depth. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and whether an award is given, and its amount, is decided by the importance of the problem.
@@ -2521,6 +2523,19 @@ First published 2026-12-31
 - Status: unresolved discrepancy
 - Found: 2026-12-31
 - Links: [Issue](https://github.com/Edward388/problem-web/issues/18) · [Paper (arXiv)](https://arxiv.org/abs/2502.02531)
+
+### LE-32. Defense filters for partially observed systems: the conclusion of Lemma 5 of arXiv:2610.21935 fails if the constant in the sample-size condition (11) is absolute (does not depend on the dimension and the other parameters; our two families need independence of the dimension together with either the attack probability or the bound h); Theorem 1: proof gap (conclusion not refuted)
+
+First published 2026-12-31
+
+- Source: J. Kim, J. Lavaei, "Defense Filters for Robust Learning of Partially Observed Dynamical Systems", arXiv:2610.21935v2 (6 Nov 2026), Section 3.1 (Lemmas 5 and 6), Section 3.2 (Theorem 1 and proof), Appendices B.3 and B.4. Original (arXiv v2): checked.
+- Kind: conclusion false under a stated reading (Lemma 5); proof gap, conclusion not refuted (Theorem 1)
+- What it says: For fixed K, if T = Omega(X) with X the bracket of (11), then with probability at least 1 - delta, Psi_T(K) = inf over Qs of f_T(K, Qs) >= c_* ||K||_F T - rho^s h T. The proof bounds f_T(K, Qs) for one fixed Qs and then takes the infimum over Qs.
+- What we found: The infimum over all Qs (e^2 (s-1) free entries) is taken after a bound for one fixed Qs, with no uniform argument. At K = 0, with Hadamard attacks and the data-matched Qs = sum w_(j+1) w_j^T/(c^2 e), Psi_T(0) <= -c sqrt(e) N exactly (N = attacked consecutive pairs); with p = 2/5, delta = 1/10, rho^s h = eta e^(1/4), T = e, condition (11) holds for every fixed constant C0 once e is large, and the conclusion fails with probability > 1 - delta. So the conclusion of Lemma 5 is false when the constant hidden in (11) does not depend on the dimension e (this family also needs it not to depend on h; the first check's family keeps h fixed and needs it not to depend on p); if it may depend on e, only the proof step fails. Theorem 1: proof gap only (data-dependent h = ||H-hat|| + ||H*|| fed into the fixed-h Lemma 6, which rests on Lemma 5); its conclusion is not refuted.
+- Evidence: Exact rational arithmetic for the identity f_T(0, Qs) = -c sqrt(e) N at e = 16 and 64; Hoeffding bounds for C0 = 1, 10, 100, 1000, 10^4 (dimensions 4^8 to 4^19). A second family (Gaussian attacks, p tending to 0) in the first check. Checked independently by two AI agents with different constructions; not peer reviewed.
+- Status: confirmed (two independent checks)
+- Found: 2026-12-31
+- Links: [Issue](https://github.com/Edward388/problem-web/issues/32) · [Reproduce](https://github.com/Edward388/problem-web/tree/main/engine/reproduce/LE-32) · [Paper (arXiv)](https://arxiv.org/abs/2610.21935)
 
 ## Archive
 
