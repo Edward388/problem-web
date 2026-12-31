@@ -1984,6 +1984,8 @@ Round 41 closed. Four results were added (local problems on two-ended groups, fo
 
 **2026-12-31.** Errors found in the literature: LE-18 added as an unresolved discrepancy: in deep linear networks at d = 1024 our two codes find a three-layer minus two-layer exponent gap of 0.05-0.08 that grows with width, while Bordelon-Pehlevan eq. (21) (approximate DMFT, d to infinity first) gives no depth dependence; finite-size effects and an error on our side are not excluded.
 
+**2026-12-31.** Errors found in the literature: LE-19, LE-20 and LE-21 added from the round-77 literature hunt, each checked by two independent agents. LE-19: an exact-recovery theorem for graph fractional Fourier transform sampling fails on a 3-vertex path (conclusion false). LE-20: a strong structural controllability theorem for leader selection in matrix-weighted networks fails on a 4-node path (conclusion false). LE-21: a convexity step in a Choco-Gossip rate lemma fails on a 4-node ring; the conclusion is not refuted (proof only).
+
 ## Problem Awards
 
 **Problem Awards.** Awards ranging from US$1 up to US$1,000,000 are offered for new conjectures that prove to be problems of lasting depth. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and whether an award is given, and its amount, is decided by the importance of the problem.
@@ -2175,6 +2177,45 @@ First published 2026-12-30
 - Status: confirmed
 - Found: 2026-12-30
 - Links: [Issue](https://github.com/Edward388/problem-web/issues/17) · [Paper (arXiv)](https://arxiv.org/abs/2610.05915v1) · [Our computation](https://github.com/Edward388/problem-web/tree/main/engine/reproduce/LE-17)
+
+### LE-19. Graph fractional Fourier transform sampling: the exact-recovery formula of Theorem 3 fails for a non-ideal filter (exact counterexample)
+
+First published 2026-12-31
+
+- Source: Y. Zhang, J.-Y. Peng, B.-Z. Li, Graph Fractional Fourier Transform: A Unified and Efficient Sampling Theory, arXiv:2605.26180v1 [math.GM] (25 May 2026), Sec. 2.2 (eqs. (3)-(4)), Sec. 3.1-3.3 (eqs. (11)-(23), Theorems 2-3; Theorem 3 on printed p. 10) and Appendix C (eqs. (C.1)-(C.2), printed p. 31).
+- Kind: mathematical error
+- What it says: The localization operator is T^alpha = F^{-alpha} h(Delta^alpha) F^alpha (eq. (16)); the only requirement stated on the filter is "the selection of filter h requires that Tα be Hermitian", and h "typically" is low-pass. Theorem 3: for x in B^alpha with bandwidth |F|, |S| >= |F| and samples on S that permit perfect recovery, "x can be exactly reconstructed by" x_R = T^alpha_{VS} (T^alpha_S)^+ x_S (eq. (17)), for every alpha. The GFRFT reduces to the ordinary graph Fourier transform at alpha = 1. The proof in Appendix C treats the entries for i >= |F| as "negligible" and continues with an approximate equality (C.2); the main text after the theorem says the operator "can be approximated as" eq. (18).
+- What we found: Theorem 3 is false as stated. Exact counterexample with alpha = 1: the path on 3 vertices, Laplacian eigenvalues 0, 1, 3 with eigenvectors (1,1,1), (1,0,-1), (1,-2,1); F = the eigenvalues 0 and 1 (|F| = 2); S = {1, 2}, which permits perfect recovery (the bandlimited signals are (a+b, a, a-b)); h(lambda) = 1 - lambda/4, a low-pass filter (weights 1, 3/4, 1/4) with T = I - L/4 Hermitian. For the bandlimited signal x = (1, 0, -1), eq. (17) gives x_R = (1, 0, -1/5). Also (1,1,1) -> (1, 1, 2/5), (2,1,0) -> (2, 1, 1/5), and with h = 2^{-lambda}, (1,0,-1) -> (1, 0, -1/4). On this example eq. (17) is exact exactly when h vanishes off F (exact grid of filters: 144 of 144 exact when h = 0 off F, 1703 of 1703 failing otherwise). Cause: the proof's approximation (C.2), equivalent to an ideal band-pass filter, is not among the hypotheses. A correct version needs h = 0 off F, or must state eq. (17) as an approximation, as eq. (18) does. The error analysis (eqs. (19)-(23)), which uses (17) as exact, inherits the gap.
+- Evidence: arXiv:2605.26180v1 opened (HTML and PDF of v1: Sec. 2.2-3.3, Appendices A-C). Two independent checks by two agents, each with its own exact rational-arithmetic program (Python fractions); the second checker read only a statement-only section before committing its verdict. Both agree on every value above.
+- Status: confirmed
+- Found: 2026-12-31
+- Links: [Issue](https://github.com/Edward388/problem-web/issues/19) · [Paper (arXiv)](https://arxiv.org/abs/2605.26180v1) · [Our computation](https://github.com/Edward388/problem-web/tree/main/engine/reproduce/LE-19)
+
+### LE-20. Leader selection for strong structural controllability in matrix-weighted networks: Theorem 5 fails (exact counterexample on a path with four nodes)
+
+First published 2026-12-31
+
+- Source: L. Zhao, On Leader Selection for Strong Structural Controllability in Matrix-Weighted Networks, arXiv:2607.28168v1 [math.OC] (30 Jul 2026), Sec. II-III (model (2)-(3), definition (5)), Sec. IV-A/B (Phase I, Phase II and Algorithm 1), Theorem 5 and its proof (p. 6), Sec. VI (example conventions).
+- Kind: mathematical error
+- What it says: Model: x' = ((I_n kron A) - L) x + M y with block Laplacian L = D - Adj (matrix weights A_ij) and M the leader indicator kron I_d. Eq. (5) defines the strong structural controllability (SSC) dimension as the minimum, over all admissible nonzero realizations of the weight pattern, of the dimension of the controllable subspace; the goal is n d. Phase I puts a leader in every source strongly connected component of every basis layer; Phase II (Algorithm 1, multi-layer WL refinement) adds leaders until the partition is discrete. Theorem 5 states that Phase I plus Phase II give "a strictly sufficient condition for full SSC". Its proof argues that cancellation in the diagonal blocks "has a Lebesgue measure of zero".
+- What we found: Theorem 5 is false under the paper's own definition (5). Exact counterexample with the conventions of Sec. VI: d = 2, A = [[0,1],[-1,-2]], undirected path 1-2-3-4, edge blocks A_ij = A_ji = w_ij (B1 + B2) = w_ij [[1,1],[-1,1]] (the block pattern of the paper's Topology B), leader {2}. Phase I passes (each layer is the connected path, one source component, containing node 2; node 2 ties with node 3 for highest degree). Phase II passes with no added leader (with node 2 individualised the WL partition has 4 cells, discrete). Yet for weights (w12, w23, w34) = (1, 3, 2) the controllability matrix has rank 6 < 8, so the SSC dimension is at most 6. Certificate: the weighted scalar path Laplacian has eigenvalue 1 with eigenvector v = (-3, 0, 1, 2), which vanishes at the leader; since L = L_s kron (B1 + B2), span{v kron e1, v kron e2} is a left-invariant subspace of the system matrix annihilated by M (all exact). With weights (1, 1, 1) the rank is 8: the failure is a weight-dependent cancellation, exactly what the minimum in (5) counts. Cause: the proof uses a generic (measure-zero) argument while (5) is a minimum over all weights; the statement holds at most generically. Theorems 3-4, where they stop at a discrete partition, rely on the same condition (not checked separately).
+- Evidence: arXiv:2607.28168v1 opened (HTML and PDF of v1, read in full). Two independent checks by two agents, each with its own exact rational-arithmetic program (Python fractions); the second checker read only a statement-only section before committing its verdict. Both agree on every value above and found the same eigenvector mechanism independently.
+- Status: confirmed
+- Found: 2026-12-31
+- Links: [Issue](https://github.com/Edward388/problem-web/issues/20) · [Paper (arXiv)](https://arxiv.org/abs/2607.28168v1) · [Our computation](https://github.com/Edward388/problem-web/tree/main/engine/reproduce/LE-20)
+
+### LE-21. Choco-Gossip rate in decentralized online convex optimization with compression: a step in the proof of Lemma 3.7 fails (proof step fails; conclusion not refuted)
+
+First published 2026-12-31
+
+- Source: H. Zhou, X. Wang, C. Yao, M. Song, Y. Wan, Revisiting Decentralized Online Convex Optimization with Compressed Communication, arXiv:2607.01665v1 [cs.LG] (2 Jul 2026), Assumptions 3.1-3.2 (p. 4), Algorithm 1 and Lemma 3.7 with eq. (2) (p. 5), Appendix D (Lemma D.1, eqs. (20)-(22), pp. 17-18).
+- Kind: mathematical error
+- What it says: Assumption 3.1: A is doubly stochastic, symmetric and positive semidefinite; Assumption 3.2: compressor with E||Q(x) - x||^2 <= (1 - omega)||x||^2, omega in (0, 1]; rho = 1 - lambda_2(A), beta = ||I - A||_2. Lemma 3.7: with gamma* = rho omega / (2(1-omega)(rho+2) beta^2 + 16 rho - 8 rho omega + rho^2) (eq. (2)), Choco-Gossip ensures e^k <= (1 - gamma* rho/2)^k e^0. Appendix D bounds e^{k+1} <= max{eta(gamma), xi(gamma)} e^k with eta(gamma) = (1 - gamma rho/2)^2 + (1 + 2/omega) gamma^2 beta^2, applies the convexity (chord) inequality (22), stated for lambda in [0, 1], at lambda' = (4(omega+2) beta^2 + rho^2 omega)/(4(1-omega)(rho+2) beta^2 + 32 rho - 16 rho omega + 2 rho^2) with gamma* = lambda' gamma', and concludes eta(gamma*) <= 1 - gamma* rho/2.
+- What we found: The step is false. Nothing in Appendix D checks lambda' <= 1, and lambda' > 1 occurs under the lemma's hypotheses. Admissible instance: the lazy 4-node ring A = I/2 + adj/4 (symmetric, doubly stochastic, spectrum {1, 1/2, 1/2, 0}, hence positive semidefinite), rho = 1/2, beta = 1, omega = 1 (Q = identity). Then gamma* = 2/17, lambda' = 49/34 > 1 and eta(gamma*) = 1137/1156 > 33/34 = 1 - gamma* rho/2 (exact). On a grid of admissible (rho, beta, omega) with rho <= beta <= 1, lambda' > 1 at 685 of 4200 points. Not claimed: the conclusion of Lemma 3.7 is not refuted. For omega = 1 it holds for every positive semidefinite A (short direct proof by eigencomponents), in particular on this instance, and an exact worst-case computation over 136 admissible cases with omega < 1 (random Bernoulli and linear rotation-scaling compressors, floating point, not adversarial compressors) found no violation (largest ratio 0.99973). A natural repair is to bound eta(gamma*) directly or to restrict to lambda' <= 1.
+- Evidence: arXiv:2607.01665v1 opened (HTML and PDF of v1: Assumptions 3.1-3.2, Lemma 3.7, Appendices D-E). Two independent checks by two agents with exact rational arithmetic (Python fractions) for the step; the second checker read only a statement-only section before committing its verdict. The first check used the 4-cycle A = adj/2, which violates the positive semidefinite part of Assumption 3.1; the record uses the admissible lazy ring found by the second check, on which both agree.
+- Status: confirmed
+- Found: 2026-12-31
+- Links: [Issue](https://github.com/Edward388/problem-web/issues/21) · [Paper (arXiv)](https://arxiv.org/abs/2607.01665v1) · [Our computation](https://github.com/Edward388/problem-web/tree/main/engine/reproduce/LE-21)
 
 ### Unresolved discrepancies
 
