@@ -1,0 +1,28 @@
+delta = ['1', '1/2', '80'], h = [13, 13, 10], u1 = 56, u2 = 600
+char. poly of J at y*: (l+d1)(l+d2)(l+d3) + d1 d2 d3 A = l^3 + 163/2 l^2 + 241/2 l + 40(1 + A),  A = prod h_n u_n/(1+u_n)
+omega^2 = sum_{i<j} d_i d_j = 241/2 = 241/2   CHECK OK
+Hopf gain A~ = a2 a1 / a0 - 1 = 39123/160 = 244.51875 (= 9780.75/40)   CHECK OK
+required g3 = h3 u3/(1+u3) = A~/(g1 g2) = 63820791/43264000 lies in (0, h3)   CHECK OK
+u3^H = 63820791/368819209  (exact rational)
+u3^H in [0.17304085427936591...]: 45-digit floor = 0.173040854279365910141627140683987530595240770
+agrees with the stated decimal 0.17304085427936591014162714068398753059524077   CHECK OK
+f_n(1) = 1 for every u (equilibrium y* = (1,1,1) for all u3); f_n', f_n'', f_n''' at 1 cross-checked by exact power series   CHECK OK
+at u3 = u3^H the loop gain A = -f1'f2'f3' equals A~ exactly   CHECK OK
+det(l I - J) = l^3 + a2 l^2 + a1 l + a0 (1 + A) (exact at 4 points; both sides cubic monic)   CHECK OK
+at A = A~: char. poly = (l^2 + 241/2)(l + 163/2): eigenvalues +-i sqrt(241/2), -163/2   CHECK OK
+J q = i omega q exactly (q in K(i)^3)   CHECK OK
+J^T p = -i omega p exactly   CHECK OK
+<p, q> = 1 exactly (<a,b> = conj(a).b)   CHECK OK
+<q, q> real positive (l1 is divided by it: Kuznetsov normalisation <q,q> = 1)   CHECK OK
+l1 = a + b sqrt(241/2) exactly, with
+   a = 0
+   b = 60529295203619334157296112581/1188511758603571671102608960000
+rigorous enclosure (rounded outward to 40 digits): 0.5590564439465095418940843079591501858367 <= l1 <= 0.5590564439465095418940843079591501858368
+sign(l1) = +1 (decided exactly; enclosure excludes 0): SUBCRITICAL   CHECK OK
+enclosure agrees with the two-method 40-digit value +0.559056443946509541894...   CHECK OK
+dRe(lambda)/dA = a0 a1 / (2 (a1^2 + a2^2 a1)) = 80/27051 > 0   CHECK OK
+dA/du3 = g1 g2 h3/(1+u3)^2 = 952193262491699767/790450585600000 > 0; crossing speed dRe(lambda)/du3 = 952193262491699767/267280984888320000 = 3.562517785878e+00 > 0   CHECK OK
+   A = A~ - 1e-6: a2 a1 - a0(1+A) = +4.000e-05
+   A = A~ + 1e-6: a2 a1 - a0(1+A) = -4.000e-05
+Routh-Hurwitz: a2 > 0, a0(1+A) > 0, so y* is stable iff a2 a1 > a0(1+A) iff A < A~ iff u3 < u3^H (A strictly increasing in u3); unstable for u3 > u3^H   CHECK OK
+ALL CHECKS PASSED
