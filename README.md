@@ -2123,6 +2123,8 @@ Round 41 closed. Four results were added (local problems on two-ended groups, fo
 
 2026-12-31: Results: R72 added. A periodic covering of the plane by unit discs in which every centre has at least two others within distance 1, with density 1.673428... below 2 pi/(2 + sqrt 3); so lattice coverings are not optimal for the degree-two covering problem of Bhattacharya and Mondal (their Problem 1.6). Found in the first case of H-CONN-COVER; exact certificate plus an independent fresh-session proof by triangulation; novelty: new (partial search).
 
+2026-12-31: Literature error LE-36 (Tariverdi, arXiv:2512.03604v1, Sec. 3.1): the claim that errors orthogonal to the Lyapunov gradient never trigger, and that the trigger normal rotates with x, is false on the paper's own example (exact counterexample, two independent checks); Theorems 1-3 and the minimum inter-event time are not affected. Correction: LE-32 and LE-33 carried a status label that the page counted as unresolved; both are confirmed (two independent checks) and are now listed under Confirmed.
+
 ## Problem Awards
 
 **Problem Awards.** Awards ranging from US$1 up to US$1,000,000 are offered for new conjectures that prove to be problems of lasting depth. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and whether an award is given, and its amount, is decided by the importance of the problem.
@@ -2484,6 +2486,32 @@ First published 2026-12-31 · Last revised 2026-12-31
 - Found: 2026-12-31
 - Links: [Issue](https://github.com/Edward388/problem-web/issues/31) · [Reproduce](https://github.com/Edward388/problem-web/tree/main/engine/reproduce/LE-31) · [Paper (arXiv)](https://arxiv.org/abs/2604.15624)
 
+### LE-32. Defense filters for partially observed systems: the conclusion of Lemma 5 of arXiv:2610.21935 fails if the constant in the sample-size condition (11) is absolute (does not depend on the dimension and the other parameters; our two families need independence of the dimension together with either the attack probability or the bound h); Theorem 1: proof gap (conclusion not refuted)
+
+First published 2026-12-31
+
+- Source: J. Kim, J. Lavaei, "Defense Filters for Robust Learning of Partially Observed Dynamical Systems", arXiv:2610.21935v2 (6 Nov 2026), Section 3.1 (Lemmas 5 and 6), Section 3.2 (Theorem 1 and proof), Appendices B.3 and B.4. Original (arXiv v2): checked.
+- Kind: conclusion false under a stated reading (Lemma 5); proof gap, conclusion not refuted (Theorem 1)
+- What it says: For fixed K, if T = Omega(X) with X the bracket of (11), then with probability at least 1 - delta, Psi_T(K) = inf over Qs of f_T(K, Qs) >= c_* ||K||_F T - rho^s h T. The proof bounds f_T(K, Qs) for one fixed Qs and then takes the infimum over Qs.
+- What we found: The infimum over all Qs (e^2 (s-1) free entries) is taken after a bound for one fixed Qs, with no uniform argument. At K = 0, with Hadamard attacks and the data-matched Qs = sum w_(j+1) w_j^T/(c^2 e), Psi_T(0) <= -c sqrt(e) N exactly (N = attacked consecutive pairs); with p = 2/5, delta = 1/10, rho^s h = eta e^(1/4), T = e, condition (11) holds for every fixed constant C0 once e is large, and the conclusion fails with probability > 1 - delta. So the conclusion of Lemma 5 is false when the constant hidden in (11) does not depend on the dimension e (this family also needs it not to depend on h; the first check's family keeps h fixed and needs it not to depend on p); if it may depend on e, only the proof step fails. Theorem 1: proof gap only (data-dependent h = ||H-hat|| + ||H*|| fed into the fixed-h Lemma 6, which rests on Lemma 5); its conclusion is not refuted.
+- Evidence: Exact rational arithmetic for the identity f_T(0, Qs) = -c sqrt(e) N at e = 16 and 64; Hoeffding bounds for C0 = 1, 10, 100, 1000, 10^4 (dimensions 4^8 to 4^19). A second family (Gaussian attacks, p tending to 0) in the first check. Checked independently by two AI agents with different constructions; not peer reviewed.
+- Status: confirmed
+- Found: 2026-12-31
+- Links: [Issue](https://github.com/Edward388/problem-web/issues/32) · [Reproduce](https://github.com/Edward388/problem-web/tree/main/engine/reproduce/LE-32) · [Paper (arXiv)](https://arxiv.org/abs/2610.21935)
+
+### LE-33. Mode-wise adaptive observer for switched systems: Theorem 1 (ii)-(iii) of arXiv:2608.18251 are false for arbitrary initial values (exact counterexample); the proof applies the Lyapunov decrease of the homogeneous part to the driven error
+
+First published 2026-12-31
+
+- Source: J. Sereno, E. A. Hernandez-Vargas, "A Mode-wise Adaptive Observer for Autonomous Switched Nonlinear Systems", arXiv:2608.18251v1 (18 Aug 2026), Assumptions 1-2, observer (15), Theorem 1 and its proof (rho_l in (30), eps_z in (32)). Original (arXiv v1): checked.
+- Kind: conclusion false (exact counterexample) for Theorem 1 (ii) and (iii); error in the proof
+- What it says: For arbitrary initial conditions and any theta_l: (ii) if AT_l >= T_min,l then ||thetatilde(t_{k+1})||_Gamma <= rho_l ||thetatilde(t_k)||_Gamma with rho_l = exp(-rho_theta AT_l / 2) < 1; (iii) ||ztilde(t)|| <= eps_z on [t_k, t_{k+1}) with eps_z = c0 e^(-lambda AT) ||eta(t_k)|| + Lambdabar e^(-rho_theta AT/2) ||thetatilde(t_k)||_Gamma; (i) V = thetatilde' Gamma thetatilde is non-increasing along the excitation-driven dynamics.
+- What we found: The proof differentiates V along the homogeneous part of thetatilde' = -Gamma^{-1} N thetatilde - Gamma^{-1} Lambda' C' Q C eta, drops the cross term -2 thetatilde' Lambda' C' Q C eta, and states the resulting decay for the actual (driven) error. Counterexample: z' = theta, y = z, observer (15) with Q = rho_z = S(t_k) = Gamma(t_k) = 1, Lambda(t_k) = 0 (all hypotheses hold, T_min = 2), thetatilde(t_k) = 0, ztilde(t_k) = -1. Then eta = -e^(-(t-t_k)) < 0, Lambda > 0, so thetatilde' = -a thetatilde + b with b > 0 and thetatilde(t) > 0 for every t > t_k: (ii) requires 0, false for every AT. (iii) fails at t = t_k: ||ztilde(t_k)|| = 1 > eps_z = e^(-AT) (and for any admissible (c0, lambda) once AT > ln(c0)/lambda). (i) is false for the actual error, true for the homogeneous part (ambiguous wording).
+- Evidence: Exact sign argument (variation of constants), re-derived for general constants by the second check. Two implementations (plant plus observer integrated directly; error equations with S, Lambda, Gamma): thetatilde(t_k + AT) = 0.2147 at AT = 2 and 0.1061 at AT = 5 for rho_theta = 0.03 (the paper's example value), 0.2669 at AT = 2 for rho_theta = 1; the bound of (ii) is 0. Exact rational checks of the error identities. Checked independently by two AI agents; not peer reviewed.
+- Status: confirmed
+- Found: 2026-12-31
+- Links: [Issue](https://github.com/Edward388/problem-web/issues/33) · [Reproduce](https://github.com/Edward388/problem-web/tree/main/engine/reproduce/LE-33) · [Paper (arXiv)](https://arxiv.org/abs/2608.18251)
+
 ### LE-34. Data-driven MPC for Markov jump systems: the proof of Theorem 2 of arXiv:2612.10735 treats per-step Lyapunov matrices as one common matrix (proof gap; conclusion not refuted)
 
 First published 2026-12-31
@@ -2509,6 +2537,19 @@ First published 2026-12-31
 - Status: confirmed
 - Found: 2026-12-31
 - Links: [Issue](https://github.com/Edward388/problem-web/issues/35) · [Reproduce](https://github.com/Edward388/problem-web/tree/main/engine/reproduce/LE-35) · [Paper (DOI)](https://doi.org/10.1145/1132905.1132921)
+
+### LE-36. Event-triggered control: the claim in Sec. 3.1 of Tariverdi (arXiv:2512.03604v1) that errors orthogonal to the Lyapunov gradient never trigger, and that the trigger normal rotates with x, is false (Theorems 1-3 not affected)
+
+First published 2026-12-31
+
+- Source: A. Tariverdi, "Physics-Based Communication Compression via Lyapunov-Weighted Event-Triggered Control", arXiv:2512.03604v1 [eess.SY], 3 December 2025 (only version on arXiv on 2026-12-31), Sec. 3.1 (Definition 1, Proposition 1 and the text after it, Fig. 1 caption), Theorems 1-3, Sec. 4.1, Appendix A. Original: arXiv HTML of v1 read; PDF not checked.
+- Kind: conclusion false (Sec. 3.1 geometric claim only; Theorems 1-3 not affected)
+- What it says: Trigger: an event fires when 2 x^T PBK e >= sigma x^T P x (eq. 6). Proposition 1: the permissible set is a half-space in e with normal v = (PBK)^T x. The text after it says that v rotates as x evolves and that "Errors orthogonal to the Lyapunov gradient ∇V=2Px satisfy the condition regardless of magnitude"; the Fig. 1 caption says aligned errors trigger and orthogonal errors do not; the Introduction and Conclusion describe the trigger as weighting errors by their projection onto the Lyapunov gradient.
+- What we found: v = (PBK)^T x = K^T (B^T P x), so the boundary is orthogonal to K^T (B^T P x), not to grad V = 2Px; for a single-input plant (the paper's only example) v is always a multiple of the fixed vector K^T, so it does not rotate. On the paper's example (Sec. 4.1, sigma = 1/10, P = [[3/2,1/2],[1/2,1]] exactly): at x = (1,0) the error e* = (-3/260, 9/260), orthogonal to Px, fires the trigger (|e*| = 0.0365 with |x| = 1), and so does every larger multiple; at x0 = (14/5,-2/5) every error along grad V(x0) = 2(4,1) gives 2 x0^T PBK e = 0 and never fires. The true statement: errors orthogonal to v (for one input, errors in ker K) never fire. Proposition 1, Theorems 1-3 and the minimum inter-event time do not use the claim and are not affected; the simulations use rule (6) itself.
+- Evidence: Exact rational arithmetic: P from A_cl^T P + P A_cl = -I, the normal at five states, the firing threshold of the orthogonal error, the never-firing aligned error, the per-unit ratio 169, and 168 integer states (the claim holds at 6, exactly where B^T P x = 0, and fails at 162). Checked independently by two AI agents with their own code; not peer reviewed.
+- Status: confirmed
+- Found: 2026-12-31
+- Links: [Issue](https://github.com/Edward388/problem-web/issues/36) · [Reproduce](https://github.com/Edward388/problem-web/tree/main/engine/reproduce/LE-36) · [Paper (arXiv)](https://arxiv.org/abs/2512.03604v1)
 
 ### Unresolved discrepancies
 
@@ -2576,32 +2617,6 @@ First published 2026-12-31
 - Status: unresolved discrepancy
 - Found: 2026-12-31
 - Links: [Issue](https://github.com/Edward388/problem-web/issues/18) · [Paper (arXiv)](https://arxiv.org/abs/2502.02531)
-
-### LE-32. Defense filters for partially observed systems: the conclusion of Lemma 5 of arXiv:2610.21935 fails if the constant in the sample-size condition (11) is absolute (does not depend on the dimension and the other parameters; our two families need independence of the dimension together with either the attack probability or the bound h); Theorem 1: proof gap (conclusion not refuted)
-
-First published 2026-12-31
-
-- Source: J. Kim, J. Lavaei, "Defense Filters for Robust Learning of Partially Observed Dynamical Systems", arXiv:2610.21935v2 (6 Nov 2026), Section 3.1 (Lemmas 5 and 6), Section 3.2 (Theorem 1 and proof), Appendices B.3 and B.4. Original (arXiv v2): checked.
-- Kind: conclusion false under a stated reading (Lemma 5); proof gap, conclusion not refuted (Theorem 1)
-- What it says: For fixed K, if T = Omega(X) with X the bracket of (11), then with probability at least 1 - delta, Psi_T(K) = inf over Qs of f_T(K, Qs) >= c_* ||K||_F T - rho^s h T. The proof bounds f_T(K, Qs) for one fixed Qs and then takes the infimum over Qs.
-- What we found: The infimum over all Qs (e^2 (s-1) free entries) is taken after a bound for one fixed Qs, with no uniform argument. At K = 0, with Hadamard attacks and the data-matched Qs = sum w_(j+1) w_j^T/(c^2 e), Psi_T(0) <= -c sqrt(e) N exactly (N = attacked consecutive pairs); with p = 2/5, delta = 1/10, rho^s h = eta e^(1/4), T = e, condition (11) holds for every fixed constant C0 once e is large, and the conclusion fails with probability > 1 - delta. So the conclusion of Lemma 5 is false when the constant hidden in (11) does not depend on the dimension e (this family also needs it not to depend on h; the first check's family keeps h fixed and needs it not to depend on p); if it may depend on e, only the proof step fails. Theorem 1: proof gap only (data-dependent h = ||H-hat|| + ||H*|| fed into the fixed-h Lemma 6, which rests on Lemma 5); its conclusion is not refuted.
-- Evidence: Exact rational arithmetic for the identity f_T(0, Qs) = -c sqrt(e) N at e = 16 and 64; Hoeffding bounds for C0 = 1, 10, 100, 1000, 10^4 (dimensions 4^8 to 4^19). A second family (Gaussian attacks, p tending to 0) in the first check. Checked independently by two AI agents with different constructions; not peer reviewed.
-- Status: confirmed (two independent checks)
-- Found: 2026-12-31
-- Links: [Issue](https://github.com/Edward388/problem-web/issues/32) · [Reproduce](https://github.com/Edward388/problem-web/tree/main/engine/reproduce/LE-32) · [Paper (arXiv)](https://arxiv.org/abs/2610.21935)
-
-### LE-33. Mode-wise adaptive observer for switched systems: Theorem 1 (ii)-(iii) of arXiv:2608.18251 are false for arbitrary initial values (exact counterexample); the proof applies the Lyapunov decrease of the homogeneous part to the driven error
-
-First published 2026-12-31
-
-- Source: J. Sereno, E. A. Hernandez-Vargas, "A Mode-wise Adaptive Observer for Autonomous Switched Nonlinear Systems", arXiv:2608.18251v1 (18 Aug 2026), Assumptions 1-2, observer (15), Theorem 1 and its proof (rho_l in (30), eps_z in (32)). Original (arXiv v1): checked.
-- Kind: conclusion false (exact counterexample) for Theorem 1 (ii) and (iii); error in the proof
-- What it says: For arbitrary initial conditions and any theta_l: (ii) if AT_l >= T_min,l then ||thetatilde(t_{k+1})||_Gamma <= rho_l ||thetatilde(t_k)||_Gamma with rho_l = exp(-rho_theta AT_l / 2) < 1; (iii) ||ztilde(t)|| <= eps_z on [t_k, t_{k+1}) with eps_z = c0 e^(-lambda AT) ||eta(t_k)|| + Lambdabar e^(-rho_theta AT/2) ||thetatilde(t_k)||_Gamma; (i) V = thetatilde' Gamma thetatilde is non-increasing along the excitation-driven dynamics.
-- What we found: The proof differentiates V along the homogeneous part of thetatilde' = -Gamma^{-1} N thetatilde - Gamma^{-1} Lambda' C' Q C eta, drops the cross term -2 thetatilde' Lambda' C' Q C eta, and states the resulting decay for the actual (driven) error. Counterexample: z' = theta, y = z, observer (15) with Q = rho_z = S(t_k) = Gamma(t_k) = 1, Lambda(t_k) = 0 (all hypotheses hold, T_min = 2), thetatilde(t_k) = 0, ztilde(t_k) = -1. Then eta = -e^(-(t-t_k)) < 0, Lambda > 0, so thetatilde' = -a thetatilde + b with b > 0 and thetatilde(t) > 0 for every t > t_k: (ii) requires 0, false for every AT. (iii) fails at t = t_k: ||ztilde(t_k)|| = 1 > eps_z = e^(-AT) (and for any admissible (c0, lambda) once AT > ln(c0)/lambda). (i) is false for the actual error, true for the homogeneous part (ambiguous wording).
-- Evidence: Exact sign argument (variation of constants), re-derived for general constants by the second check. Two implementations (plant plus observer integrated directly; error equations with S, Lambda, Gamma): thetatilde(t_k + AT) = 0.2147 at AT = 2 and 0.1061 at AT = 5 for rho_theta = 0.03 (the paper's example value), 0.2669 at AT = 2 for rho_theta = 1; the bound of (ii) is 0. Exact rational checks of the error identities. Checked independently by two AI agents; not peer reviewed.
-- Status: confirmed (two independent checks)
-- Found: 2026-12-31
-- Links: [Issue](https://github.com/Edward388/problem-web/issues/33) · [Reproduce](https://github.com/Edward388/problem-web/tree/main/engine/reproduce/LE-33) · [Paper (arXiv)](https://arxiv.org/abs/2608.18251)
 
 ## Archive
 
