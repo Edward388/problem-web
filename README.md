@@ -2027,6 +2027,10 @@ Round 41 closed. Four results were added (local problems on two-ended groups, fo
 
 **2026-12-31.** Correction: H-FREE-BRACKETS card now cites OpenRSI-Foundation/physics-commons issue #7825 (2026-12-25; AI-checked, not peer reviewed), which claims partial results for su(D) at short lengths (independence of brackets of length <= 2 for all D, of length <= 3 for most D, and of length <= k above an explicit size threshold). Recorded as claimed, not yet verified by the community, inside the open cells; it claims neither Lloyd-Maity Conjecture III in full, nor the lengths up to the filling length, nor any type other than A, so the head and its novelty verdict are unchanged. The barrier wording on explicit free points was corrected (classical matrix models give free points far below the filling length).
 
+**2026-12-31.** Errors found in the literature: LE-26 added: arXiv:2607.24285v1, Section 3.3.1 - the claimed subcritical Hopf bifurcation at E\* does not exist at the stated parameter values: on the equilibrium curve the trace depends on x only and is negative (exact Sturm count 0 on (0, k)), so there is no Hopf point for any phi > 0. Checked by two AI agents; not peer reviewed.
+
+**2026-12-31.** Errors found in the literature: LE-27 added: arXiv:2504.00344v1, Section 3.2 - the displayed sigma (wrong b20, mistranscribed phi_6 and phi_7) gives the wrong Hopf direction; exact counterexample q = 2, x8 = 1/5, m = 1/10 (paper: supercritical; exact first Lyapunov coefficient +5, subcritical); same pattern as LE-24 (arXiv:2503.23970); Theorem 16 unaffected. Checked by two AI agents; not peer reviewed.
+
 ## Problem Awards
 
 **Problem Awards.** Awards ranging from US$1 up to US$1,000,000 are offered for new conjectures that prove to be problems of lasting depth. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and whether an award is given, and its amount, is decided by the importance of the problem.
@@ -2309,6 +2313,32 @@ First published 2026-12-31
 - Status: confirmed
 - Found: 2026-12-31
 - Links: [Issue](https://github.com/Edward388/problem-web/issues/25) · [Reproduce](https://github.com/Edward388/problem-web/tree/main/engine/reproduce/LE-25) · [Book (DOI, 2nd ed.)](https://doi.org/10.1007/978-1-4684-0249-0)
+
+### LE-26. No Hopf bifurcation at the stated parameters in a prey-predator model with wind, group defence and additional food: Section 3.3.1 of arXiv:2607.24285 claims a subcritical Hopf point that does not exist
+
+First published 2026-12-31
+
+- Source: A. Hazra, A. Banerjee, D. Jana, "Effect of wind on prey-predator dynamics with group defense and additional food strategy", arXiv:2607.24285v1 (27 Jul 2026), model (3), Section 3.3.1 and Discussion. Original PDF: checked.
+- Kind: mathematical error
+- What it says: At (b, c, d, r, k, alpha, beta, xi) = (0.5, 0.1, 0.1, 0.4985, 2.5, 0.5, 0.285, 1.5), for some value of the wind factor phi the first Lyapunov number is positive and the system undergoes a subcritical Hopf bifurcation at the interior equilibrium E*.
+- What we found: On the curve of interior equilibria the Jacobian trace equals r N(x)/D(x) with N(x) = x Q'(x) - c xi Q(x) D(x), Q = (1 - x/k) D, which depends on x only (not on phi). At the paper's values N(x) = -147/320 - (223/800) x + (457/400) x^2 - (9/8) x^3 - (9/100) x^4 + (3/50) x^5 has no root in (0, 5/2] (Sturm count 0) and is negative there, so the trace is negative at every interior equilibrium for every phi > 0: there is no Hopf bifurcation at E* for this parameter set (also for r = 0.5). Hopf points of the model at other parameter values are not in question.
+- Evidence: Exact rational trace polynomial and Sturm sequence (two independent derivations, degree 7 and degree 5, which agree); floating-point Jacobians of the original vector field along the whole equilibrium curve and over a scan of phi (largest trace about -0.095). Checked independently by two AI agents; not peer reviewed.
+- Status: confirmed
+- Found: 2026-12-31
+- Links: [Issue](https://github.com/Edward388/problem-web/issues/26) · [Reproduce](https://github.com/Edward388/problem-web/tree/main/engine/reproduce/LE-26) · [Paper (arXiv)](https://arxiv.org/abs/2607.24285)
+
+### LE-27. Direction of the Hopf bifurcation in a Leslie-Gower model with prey harvesting and predator Allee effect: the criterion of arXiv:2504.00344, Section 3.2, gives the wrong direction (same pattern as LE-24)
+
+First published 2026-12-31
+
+- Source: J. Xie, C. Zhu, "Complex dynamics of a predator-prey model with constant-yield prey harvesting and Allee effect in predator", arXiv:2504.00344v1 (1 Apr 2025), Section 3.2 (Lemma 4, Theorem 16, coefficients (18), displayed sigma and criterion at E8). Original PDF: checked.
+- Kind: mathematical error
+- What it says: At the interior equilibrium E8 = (x8, x8) with s = s2, the displayed sigma = -3 pi/(2 a01 M^{3/2}) (phi_1 + ... + phi_8) decides the direction: sigma < 0 supercritical, sigma > 0 subcritical.
+- What we found: The displayed sigma has the wrong sign: b20 is printed as s(m/x8 - 2) instead of s(m/x8 - 1), and phi_6 and phi_7 are mistranscribed from Lemma 4 (which also carries the a11 b02 misprint of LE-25). At q = 2, x8 = 1/5, m = 1/10 (admissible; s2 = 2) the displayed sigma is negative (paper: supercritical) while the exact first Lyapunov coefficient is +5 (subcritical); also at (q, x8, m) = (1, 3/10, 1/10). Theorem 16 (existence of the Hopf bifurcation) is unaffected. The same section, with the same slips, is in the same authors' arXiv:2503.23970 (LE-24).
+- Evidence: Exact Taylor coefficients and exact first Lyapunov coefficient (Guckenheimer-Holmes formula in Q(sqrt M); Kuznetsov's formula in the other check) at three exact points; independent RK4 integration showing a repelling weak focus. Checked independently by two AI agents; not peer reviewed.
+- Status: confirmed
+- Found: 2026-12-31
+- Links: [Issue](https://github.com/Edward388/problem-web/issues/27) · [Reproduce](https://github.com/Edward388/problem-web/tree/main/engine/reproduce/LE-27) · [Paper (arXiv)](https://arxiv.org/abs/2504.00344) · [Same pattern: LE-24](https://github.com/Edward388/problem-web/issues/24)
 
 ### Unresolved discrepancies
 
