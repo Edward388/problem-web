@@ -2009,6 +2009,8 @@ Round 41 closed. Four results were added (local problems on two-ended groups, fo
 
 **2026-12-31.** Wildcard H-RING-ONE refuted and withdrawn (Refuted by: the engine): a three-gene Hill-repression ring in its class has a Bautin point with l2 > 0, and just past the Hopf curve (equilibrium linearly unstable) two slow cycles coexist, one stable and one of saddle type; found by two codes and rechecked by an uninvolved agent with its own code (numerical, sign margins about 10^5 times the error). The search started from Result R67.
 
+**2026-12-31.** H-FREE-BRACKETS (round 78, mathematics) prepared for Wildcards (not yet published): do g generic elements of every simple complex Lie algebra span, by nested brackets of length at most L, exactly min(dim g, Witt sum) dimensions for every L? Sharpened from Lloyd-Maity (2019) Conjecture III (su(d), two generators), which it contains. Two scorers 14, 14 (identical cells). Evidence (ours, certified by exact ranks modulo large primes, two codes): g = 2 sl_n n <= 30, so_n n <= 12, sp_2m m <= 4, G2, F4; g = 3 sl_n n <= 7; 0 counterexamples. Semisimple sums can fail (sl2 + sl2 + sl2; large powers h^k); the semisimple boundary is kept as a next question, not claimed.
+
 ## Problem Awards
 
 **Problem Awards.** Awards ranging from US$1 up to US$1,000,000 are offered for new conjectures that prove to be problems of lasting depth. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and whether an award is given, and its amount, is decided by the importance of the problem.
