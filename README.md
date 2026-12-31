@@ -1986,6 +1986,8 @@ Round 41 closed. Four results were added (local problems on two-ended groups, fo
 
 **2026-12-31.** Errors found in the literature: LE-19, LE-20 and LE-21 added from the round-77 literature hunt, each checked by two independent agents. LE-19: an exact-recovery theorem for graph fractional Fourier transform sampling fails on a 3-vertex path (conclusion false). LE-20: a strong structural controllability theorem for leader selection in matrix-weighted networks fails on a 4-node path (conclusion false). LE-21: a convexity step in a Choco-Gossip rate lemma fails on a 4-node ring; the conclusion is not refuted (proof only).
 
+**2026-12-31.** Errors found in the literature: LE-22 added: Conjecture 5.3 of Rawat-Heeger-Martiniani (NeurIPS 2024) on the stability of ORGaNICs with an arbitrary recurrent matrix is false for negative recurrent weights (exact counterexample at n = 1, Wr = -1, every fixed point a saddle for all time constants); found while making the round-77 science head, checked by two independent agents.
+
 ## Problem Awards
 
 **Problem Awards.** Awards ranging from US$1 up to US$1,000,000 are offered for new conjectures that prove to be problems of lasting depth. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and whether an award is given, and its amount, is decided by the importance of the problem.
@@ -2216,6 +2218,19 @@ First published 2026-12-31
 - Status: confirmed
 - Found: 2026-12-31
 - Links: [Issue](https://github.com/Edward388/problem-web/issues/21) · [Paper (arXiv)](https://arxiv.org/abs/2607.01665v1) · [Our computation](https://github.com/Edward388/problem-web/tree/main/engine/reproduce/LE-21)
+
+### LE-22. Counterexample to Conjecture 5.3 (stability of ORGaNICs with arbitrary recurrent matrix) in Rawat-Heeger-Martiniani, NeurIPS 2024
+
+First published 2026-12-31
+
+- Source: S. Rawat, D. J. Heeger, S. Martiniani, "Unconditional stability of a recurrent neural circuit implementing divisive normalization", NeurIPS 2024; arXiv:2409.18946v3, Section 5, Conjecture 5.3 (p. 7), Eq. (15). Original PDF: checked.
+- Kind: mathematical error
+- What it says: For ORGaNICs with an arbitrary recurrent matrix Wr of largest singular value 1, input drive of norm at most 1 and no constraints on the other parameters, at least one asymptotically stable fixed point exists (conjecture; Theorems 5.1-5.2 prove only n = 1 with wr > 0).
+- What we found: False for negative Wr. With n = 1, Wr = (-1), any b > 0, |z| <= 1, w >= 0 and b0*sigma > 2, every fixed point has s = sqrt(a) > 2 and tau_y tau_a det J = (s - 2)(w y^2 - 1) - w y^2 s < 0, so every fixed point is a saddle for every choice of time constants. Example: z = b = w = b0 = 1, sigma = 3, unique fixed point (y, a) = (-0.58668, 13.7235). Wr = -I_n gives a counterexample in every dimension.
+- Evidence: Two-line derivation; exact rational Sturm isolation of all fixed points with certified signs of det J; independent Newton search with eigenvalues over 25 time-constant pairs. Checked independently by two AI agents; not peer reviewed.
+- Status: confirmed
+- Found: 2026-12-31
+- Links: [Issue](https://github.com/Edward388/problem-web/issues/22) · [Reproduce](https://github.com/Edward388/problem-web/tree/main/engine/reproduce/LE-22) · [Paper (arXiv)](https://arxiv.org/abs/2409.18946)
 
 ### Unresolved discrepancies
 
