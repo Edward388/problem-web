@@ -2102,6 +2102,8 @@ Round 41 closed. Four results were added (local problems on two-ended groups, fo
 
 **2026-12-31.** Literature error LE-34 added (arXiv:2612.10735, Theorem 2): the proof treats per-step Lyapunov matrices as one common matrix; feasible solutions alternated give exponential growth, so the proof chain fails; the conclusion with the exact optimum is not refuted; two independent checks.
 
+**2026-12-31.** Literature error LE-35 added (Bai et al., MobiHoc 2006, Lemma 3.4 and Theorem 4.1): the step from two neighbours within communication range to a bound on every Voronoi cell area is false (two exact configurations); the strip-optimality theorems are not refuted - whether they hold is the open question behind our new head H-CONN-COVER; two independent checks.
+
 ## Problem Awards
 
 **Problem Awards.** Awards ranging from US$1 up to US$1,000,000 are offered for new conjectures that prove to be problems of lasting depth. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and whether an award is given, and its amount, is decided by the importance of the problem.
@@ -2475,6 +2477,19 @@ First published 2026-12-31
 - Status: confirmed
 - Found: 2026-12-31
 - Links: [Issue](https://github.com/Edward388/problem-web/issues/34) · [Reproduce](https://github.com/Edward388/problem-web/tree/main/engine/reproduce/LE-34) · [Paper (arXiv)](https://arxiv.org/abs/2612.10735)
+
+### LE-35. Coverage and connectivity of sensor deployments: the step from two neighbours to Voronoi-cell area at most A_{k,2} in Lemma 3.4 / Theorem 4.1 of Bai et al. (MobiHoc 2006) is false (proof gap; theorems not refuted)
+
+First published 2026-12-31
+
+- Source: Xiaole Bai, Santosh Kumar, Dong Xuan, Ziqiu Yun, Ten H. Lai, "Deploying wireless sensors to achieve both coverage and connectivity", ACM MobiHoc 2006, pp. 131-142, DOI 10.1145/1132905.1132921, Definitions 2.4-2.9, Lemmas 3.1-3.4, Theorem 3.1, Lemmas 4.1-4.2, Theorem 4.1. Original (authors' copy, PDF): checked.
+- Kind: proof gap (conclusion not refuted)
+- What it says: Lemma 3.1 gives A_{k,2} = sin phi + ((k - 2)/2) sin((2 pi - 2 phi)/(k - 2)) (r_s = 1, phi = 2 arccos(r_c/2)); the proof of Lemma 3.4 infers from 'each centre is within r_c of at least two neighbours' that each Voronoi polygon has area at most A_{k,2}, which gives the optimality of the strip pattern (Theorem 3.1); the proof of Theorem 4.1 likewise turns neighbour counts (Lemma 4.1) into counts of Voronoi sides of length at least the connection chord l (Lemma 4.2).
+- What we found: With r_c = 1/2, separate triangles of sensors on a lattice (triangle {(0,0), (1/2,0), (1/4, 433/1000)}, lattice (214/100, 0), (818/1000, 1568/1000); and an independent second configuration) cover the plane exactly, every sensor has two connected neighbours, yet every Voronoi cell has area above sup_k A_{k,2} = 0.98948 (average 10486/9375 = 1.1185 resp. 1.1199) and no Voronoi side reaches l = sqrt(15)/2. Read literally, Def. 2.7 makes the step true by definition and the configurations refute the formula of Lemma 3.1 instead. Proof gap; conclusions not refuted: the configurations are not connected, and whether the strip pattern is optimal remains open.
+- Evidence: Exact rational Voronoi vertices and cells, exact coverage test (deepest hole squared radius at most 1) and exact side lengths for two configurations; float only for the bound sin phi + pi - phi, margin above 0.03. Checked independently by two AI agents with different configurations; not peer reviewed.
+- Status: confirmed
+- Found: 2026-12-31
+- Links: [Issue](https://github.com/Edward388/problem-web/issues/35) · [Reproduce](https://github.com/Edward388/problem-web/tree/main/engine/reproduce/LE-35) · [Paper (DOI)](https://doi.org/10.1145/1132905.1132921)
 
 ### Unresolved discrepancies
 
