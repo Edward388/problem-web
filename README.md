@@ -2019,6 +2019,10 @@ Round 41 closed. Four results were added (local problems on two-ended groups, fo
 
 **2026-12-31.** Wildcards: H-DOWNSET-HASSE published (round 77, mathematics; New, grown from our withdrawn H-DOWNSET-LATTICE and Result R66): if a finite down-set of N^d tiles Z^d and passes, at every prime p dividing its size, the local test (some homomorphism from Z^d spreads it evenly over a group of the full p-power order), must it tile Z^d by a lattice? No counterexample (range: every down-set with d = 3, |D| <= 16; d = 4, |D| <= 12; d = 5, |D| = 10; d = 6, |D| <= 10; 93 locally unobstructed non-lattice glued shapes at periodic index <= 3; B(10,2,1,0) at periodic index 2); two scorers 15 and 14, split cell decided by a third, final 14.
 
+**2026-12-31.** Errors found in the literature: LE-24 added: arXiv:2503.23970v1, Section 3.2 - the displayed sigma (wrong b20, two mistranscribed phi terms, and the a11 b02 misprint of LE-25) gives the wrong Hopf direction; exact counterexample q = 2, x8 = 1/5, m = 1/10 (paper: supercritical; exact first Lyapunov coefficient +5, subcritical). Checked by two AI agents; not peer reviewed.
+
+**2026-12-31.** Errors found in the literature: LE-25 added: Perko, Differential Equations and Dynamical Systems, 2nd ed. (1996), Sec. 4.4, Remark 1, p. 344 - the planar Liapunov-number formula has a11 b02 where a11 b20 is needed; wrong sign whenever a != 0 (exact counterexample x' = 0.3x - y + xy, y' = 0.8x - 0.3y + x^2); the term is still copied in recent papers; no earlier erratum found. Checked by two AI agents; not peer reviewed.
+
 ## Problem Awards
 
 **Problem Awards.** Awards ranging from US$1 up to US$1,000,000 are offered for new conjectures that prove to be problems of lasting depth. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and whether an award is given, and its amount, is decided by the importance of the problem.
@@ -2275,6 +2279,32 @@ First published 2026-12-31
 - Status: confirmed
 - Found: 2026-12-31
 - Links: [Issue](https://github.com/Edward388/problem-web/issues/23) · [Reproduce](https://github.com/Edward388/problem-web/tree/main/engine/reproduce/LE-23) · [Paper (DOI)](https://doi.org/10.1155/2019/4134105)
+
+### LE-24. Direction of the Hopf bifurcation in a Leslie-Gower model with predator Allee effect: the criterion of arXiv:2503.23970, Section 3.2, gives the wrong direction
+
+First published 2026-12-31
+
+- Source: J. Xie, C. Zhu, "A study on a class of predator-prey models with Allee effect", arXiv:2503.23970v1 (31 Mar 2025), Section 3.2 (Lemma 4, coefficients (18), displayed sigma and criterion at E8). Original PDF: checked.
+- Kind: mathematical error
+- What it says: At the interior equilibrium E8 = (x8, x8) with s = s2, the displayed sigma = -3 pi/(2 a01 M^{3/2}) (phi_1 + ... + phi_8) decides the direction: sigma < 0 supercritical, sigma > 0 subcritical.
+- What we found: The displayed sigma has the wrong sign: b20 is printed as s(m/x8 - 2) instead of s(m/x8 - 1), phi_6 and phi_7 are mistranscribed from Lemma 4, and Lemma 4 itself has a11 b02 where a11 b20 is needed (LE-25). At q = 2, x8 = 1/5, m = 1/10 (admissible; s2 = 2) the displayed sigma is negative (paper: supercritical) while the exact first Lyapunov coefficient is +5 (subcritical). Theorem 16 (existence of the Hopf bifurcation) is unaffected; with all slips corrected the formula agrees with the exact coefficient.
+- Evidence: Exact Taylor coefficients and exact first Lyapunov coefficient in Q(sqrt M) (Guckenheimer-Holmes formula) at two exact points; wrong sign at 4298 of 4786 grid points; independent RK4 return map showing a repelling weak focus. Checked independently by two AI agents; not peer reviewed.
+- Status: confirmed
+- Found: 2026-12-31
+- Links: [Issue](https://github.com/Edward388/problem-web/issues/24) · [Reproduce](https://github.com/Edward388/problem-web/tree/main/engine/reproduce/LE-24) · [Paper (arXiv)](https://arxiv.org/abs/2503.23970)
+
+### LE-25. Planar Liapunov-number formula in Perko's textbook: the term a11 b02 should be a11 b20 (wrong sign when a != 0), still copied in recent papers
+
+First published 2026-12-31
+
+- Source: L. Perko, Differential Equations and Dynamical Systems, 2nd ed., Springer 1996, Section 4.4, Remark 1, p. 344 (original page: checked); 3rd ed. 2001, p. 353, cited by later papers, not seen. Copied e.g. in arXiv:2503.23970v1 (Lemma 4), arXiv:2005.05654 (eq. (45)), arXiv:2509.09000v1 (formula (2.3)).
+- Kind: mathematical error
+- What it says: For x' = ax + by + p, y' = cx - ay + q with Delta = -a^2 - bc > 0, sigma = -3 pi/(2 b Delta^{3/2}) {...} with a first bracket containing ab(b11^2 + a20 b11 + a11 b02); sigma < 0 means a stable weak focus.
+- What we found: The term must be ab(b11^2 + a20 b11 + a11 b20); with that change sigma = 12 pi l1 / omega exactly. The printed form gives the wrong sign, e.g. for x' = 0.3x - y + xy, y' = 0.8x - 0.3y + x^2: printed sigma > 0 but the exact first Lyapunov coefficient is -3/284 < 0. For a = 0 the two forms agree. No erratum or earlier note of this misprint was found; whether the 3rd edition corrects it is unknown to us.
+- Evidence: Exact first Lyapunov coefficient in Q(sqrt Delta) (Guckenheimer-Holmes formula); exact identity holds for the corrected formula on all 500 random rational systems tested and fails for the printed one in most with a != 0; RK4 return map. Checked independently by two AI agents; not peer reviewed.
+- Status: confirmed
+- Found: 2026-12-31
+- Links: [Issue](https://github.com/Edward388/problem-web/issues/25) · [Reproduce](https://github.com/Edward388/problem-web/tree/main/engine/reproduce/LE-25) · [Book (DOI, 2nd ed.)](https://doi.org/10.1007/978-1-4684-0249-0)
 
 ### Unresolved discrepancies
 
