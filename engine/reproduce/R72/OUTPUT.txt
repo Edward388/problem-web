@@ -1,0 +1,2 @@
+given: k=6 |det|=11.264036129962 maxR2=0.999999998001 cover=True degs=[2, 2, 2, 2, 2, 2] deg>=2=True cell-areas-sum==|det|:True min centre dist=1.000000 density=1.673428219 s(rho)=1.683574429 beats=True EXACT(density < s(rho))=True EXACT(k pi/|det| < 2pi/(2+sqrt3))=True |det|=1408004516245230373606293/125000000000000000000000
+ALL PASS
