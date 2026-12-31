@@ -1,0 +1,21 @@
+PASS E1 equilibrium: flow vanishes at z*
+PASS E1 condition (G) with c = 1.000000: min secant ratio found 1.000000
+PASS E1 slice inequality P >= |F(x,lambda*)|^2/(L_g + 1/rho)
+PASS E1 slice error bound |F(x,lambda*)| >= c|x - x*|
+PASS E1 reading's Lyapunov W: W' <= -beta|z-z*|^2 (eps=0.0625, beta=0.007812): max of (W' + beta|e|^2)/|e|^2 = -0.05267
+PASS E1 maker's constants M=1.0000003 alpha=2.5e-07 bound all trajectories
+PASS E1 reading's constants M=sqrt3 alpha=0.005208 bound all trajectories
+PASS E1 |z(t) - z*| nonincreasing along trajectories
+PASS E1 half-life bounded in the start distance (GES observed): R=0.5: 0.386, R=5: 1.137, R=50: 0.671, R=500: 0.691
+PASS E2 equilibrium: flow vanishes at z*
+PASS E2 condition (G) with c = 0.381966: min secant ratio found 0.382160
+PASS E2 slice inequality P >= |F(x,lambda*)|^2/(L_g + 1/rho)
+PASS E2 slice error bound |F(x,lambda*)| >= c|x - x*|
+PASS E2 reading's Lyapunov W: W' <= -beta|z-z*|^2 (eps=0.01824, beta=0.0003326): max of (W' + beta|e|^2)/|e|^2 = -0.01769
+PASS E2 maker's constants M=1.0000000 alpha=3.28e-08 bound all trajectories
+PASS E2 reading's constants M=sqrt3 alpha=0.0002217 bound all trajectories
+PASS E2 |z(t) - z*| nonincreasing along trajectories
+PASS E2 half-life bounded in the start distance (GES observed): R=0.5: 1.752, R=5: 1.390, R=50: 1.622, R=500: 1.598
+PASS LP secant ratio of (G) along d=(1,1) tends to 0: 1, 0.1, 0.01, 0.001
+PASS LP half-life grows with the start distance (about R/2: not GES): R=4: 2.211, R=16: 8.073, R=64: 32.037, R=256: 128.027
+PASS
