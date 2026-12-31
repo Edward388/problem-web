@@ -2025,6 +2025,8 @@ Round 41 closed. Four results were added (local problems on two-ended groups, fo
 
 **2026-12-31.** Wildcards: H-FREE-BRACKETS evidence extended (well step 1, prediction committed before computing: 161 further units, 161 yes / 0 no / 0 undecided, two independent codes (matrix realisations; Frenkel-Kac lattice construction); new at g = 2: E6, E7, E8, sl_31..sl_40, so_13..so_20, sp_10..sp_20; g = 3 and g = 4 now certified for sl_n n <= 40, so5, so_n n = 7..20, sp_2m m <= 10, G2, F4, E6, E7, E8; limit: the Jacobi identity of the GAP and Frenkel-Kac structure-constant tables was checked at random points only; a proof sketch by one agent, not a proof; score unchanged).
 
+**2026-12-31.** Correction: H-FREE-BRACKETS card now cites OpenRSI-Foundation/physics-commons issue #7825 (2026-12-25; AI-checked, not peer reviewed), which claims partial results for su(D) at short lengths (independence of brackets of length <= 2 for all D, of length <= 3 for most D, and of length <= k above an explicit size threshold). Recorded as claimed, not yet verified by the community, inside the open cells; it claims neither Lloyd-Maity Conjecture III in full, nor the lengths up to the filling length, nor any type other than A, so the head and its novelty verdict are unchanged. The barrier wording on explicit free points was corrected (classical matrix models give free points far below the filling length).
+
 ## Problem Awards
 
 **Problem Awards.** Awards ranging from US$1 up to US$1,000,000 are offered for new conjectures that prove to be problems of lasting depth. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and whether an award is given, and its amount, is decided by the importance of the problem.
