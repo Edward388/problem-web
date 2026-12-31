@@ -1,0 +1,13 @@
+N= 1 exact: X1=True X2=True X3=True X4=True X5=True X6=True | float: rho(W)(N+1)/2=1.000000 rho(M)(N+2)/2=1.000000 kappa2(E_W)=1.0000e+00>=boundA=1.0000e+00 kappa2(E_M)=1.0000e+00>=boundB=1.0000e+00 F1=True F2=True
+N= 2 exact: X1=True X2=True X3=True X4=True X5=True X6=True | float: rho(W)(N+1)/2=0.866025 rho(M)(N+2)/2=0.894427 kappa2(E_W)=3.7321e+00>=boundA=1.7321e+00 kappa2(E_M)=3.9110e+00>=boundB=1.3333e+00 F1=True F2=True
+N= 3 exact: X1=True X2=True X3=True X4=True X5=True X6=True | float: rho(W)(N+1)/2=0.861258 rho(M)(N+2)/2=0.885193 kappa2(E_W)=1.2720e+01>=boundA=3.5777e+00 kappa2(E_M)=1.2837e+01>=boundB=2.0833e+00 F1=True F2=True
+N= 4 exact: X1=True X2=True X3=True X4=True X5=True X6=True | float: rho(W)(N+1)/2=0.826921 rho(M)(N+2)/2=0.850693 kappa2(E_W)=4.4295e+01>=boundA=7.8743e+00 kappa2(E_M)=4.2110e+01>=boundB=3.6000e+00 F1=True F2=True
+N= 5 exact: X1=True X2=True X3=True X4=True X5=True X6=True | float: rho(W)(N+1)/2=0.822653 rho(M)(N+2)/2=0.843524 kappa2(E_W)=1.5707e+02>=boundA=1.8000e+01 kappa2(E_M)=1.4060e+02>=boundB=6.6694e+00 F1=True F2=True
+N= 6 exact: X1=True X2=True X3=True X4=True X5=True X6=True | float: rho(W)(N+1)/2=0.807191 rho(M)(N+2)/2=0.826595 kappa2(E_W)=5.6344e+02>=boundA=4.2229e+01 kappa2(E_M)=4.7700e+02>=boundB=1.3003e+01 F1=True F2=True
+N= 7 exact: X1=True X2=True X3=True X4=True X5=True X6=True | float: rho(W)(N+1)/2=0.804540 rho(M)(N+2)/2=0.821992 kappa2(E_W)=2.0368e+03>=boundA=1.0098e+02 kappa2(E_M)=1.6392e+03>=boundB=2.6361e+01 F1=True F2=True
+N= 8 exact: X1=True X2=True X3=True X4=True X5=True X6=True | float: rho(W)(N+1)/2=0.795778 rho(M)(N+2)/2=0.811965 kappa2(E_W)=7.4042e+03>=boundA=2.4503e+02 kappa2(E_M)=5.6899e+03>=boundB=5.5115e+01 F1=True F2=True
+N= 9 exact: X1=True X2=True X3=True X4=True X5=True X6=True | float: rho(W)(N+1)/2=0.794026 rho(M)(N+2)/2=0.808843 kappa2(E_W)=2.7030e+04>=boundA=6.0153e+02 kappa2(E_M)=1.9912e+04>=boundB=1.1814e+02 F1=True F2=True
+N=10 exact: X1=True X2=True X3=True X4=True X5=True X6=True | float: rho(W)(N+1)/2=0.788393 rho(M)(N+2)/2=0.802219 kappa2(E_W)=9.9001e+04>=boundA=1.4907e+03 kappa2(E_M)=7.0146e+04>=boundB=2.5853e+02 F1=True F2=True
+N=11 exact: X1=True X2=True X3=True X4=True X5=True X6=True | float: rho(W)(N+1)/2=0.787160 rho(M)(N+2)/2=0.799978 kappa2(E_W)=3.6357e+05>=boundA=3.7234e+03 kappa2(E_M)=2.4848e+05>=boundB=5.7561e+02 F1=True F2=True
+N=12 exact: X1=True X2=True X3=True X4=True X5=True X6=True | float: rho(W)(N+1)/2=0.783236 rho(M)(N+2)/2=0.795278 kappa2(E_W)=1.3381e+06>=boundA=9.3618e+03 kappa2(E_M)=8.8431e+05>=boundB=1.3006e+03 F1=True F2=True
+PASS
