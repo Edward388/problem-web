@@ -2015,6 +2015,8 @@ Round 41 closed. Four results were added (local problems on two-ended groups, fo
 
 **2026-12-31.** Round 78 closed. Published: Wildcard H-FREE-BRACKETS (generic nested brackets in every simple Lie algebra span the free number of dimensions; two scorers 14, 14), found by reading the proofs of outside papers for unnamed assumptions; Results R67 (certified subcritical Hopf bifurcation in a three-gene Hill ring with unequal degradation rates); our Wildcard H-RING-ONE refuted and withdrawn (Bautin point with l2 > 0, two slow cycles, rechecked with independent code). Science: H-RING-ONSET restated as H-RING-ONSET' and held at its gate (one source not opened). Maths and engineering: one maker each found no head. Counts: new heads 2, new problems published 1, Results newly two-person checked 1, records 3 (refutation of our Wildcard 1, refutation of our own clause 1, wrong prediction 1). Change for the next round: makers read the proofs of outside papers first and search public open-problem repositories at step 1.
 
+**2026-12-31.** Errors found in the literature: LE-23 added: Theorem 2(i) of Hu-Tian-Zhang (Complexity 2019) states a subcritical Hopf bifurcation for 0 < c < 1 in rock-paper-scissors imitative dynamics with mutation, but its own coefficient a(c) = 27(c+3)(c^2+c-1)/(16(c+2)^3) is negative for 0 < c < 0.618, where the bifurcation is supercritical; exact, checked by two independent agents; found while gating the round-79 science head.
+
 ## Problem Awards
 
 **Problem Awards.** Awards ranging from US$1 up to US$1,000,000 are offered for new conjectures that prove to be problems of lasting depth. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and whether an award is given, and its amount, is decided by the importance of the problem.
@@ -2258,6 +2260,19 @@ First published 2026-12-31
 - Status: confirmed
 - Found: 2026-12-31
 - Links: [Issue](https://github.com/Edward388/problem-web/issues/22) · [Reproduce](https://github.com/Edward388/problem-web/tree/main/engine/reproduce/LE-22) · [Paper (arXiv)](https://arxiv.org/abs/2409.18946)
+
+### LE-23. Direction of the Hopf bifurcation in rock-paper-scissors imitative dynamics with mutation: Theorem 2(i) of Hu-Tian-Zhang (Complexity 2019) is false for 0 < c < 0.618
+
+First published 2026-12-31
+
+- Source: W. Hu, H. Tian, G. Zhang, "Bifurcation analysis of three-strategy imitative dynamics with mutations", Complexity 2019, Article ID 4134105, doi:10.1155/2019/4134105; Theorem 2(i) and eq. (18). Original PDF: checked.
+- Kind: mathematical error
+- What it says: For 0 < c < 1 the Hopf bifurcation at mu = (1-c)/(12(c+2)) is subcritical; the proof prints a(c) = 27(c^3+4c^2+2c-3)/(16(c+2)^3) and states a(c) > 0 for 0 < c < 1.
+- What we found: c^3+4c^2+2c-3 = (c+3)(c^2+c-1) is negative for 0 < c < (sqrt 5 - 1)/2 = 0.618..., so the first Lyapunov coefficient is negative and the bifurcation is supercritical there (a stable limit cycle); e.g. c = 1/2 gives a(c) = -189/2000. The paper's expression for a(c) is correct (it equals our exact l1 at 199 values of c); the sign claim, and the conclusion for 0 < c < 0.618, are wrong. For 0.618 < c < 1 the theorem holds.
+- Evidence: Exact computation in Q(sqrt 3) from the paper's model (Guckenheimer-Holmes formula, as in the paper's eq. (10)); exact factorisation; independent RK4 simulation at c = 0.3 showing a stable cycle. Checked independently by two AI agents; not peer reviewed.
+- Status: confirmed
+- Found: 2026-12-31
+- Links: [Issue](https://github.com/Edward388/problem-web/issues/23) · [Reproduce](https://github.com/Edward388/problem-web/tree/main/engine/reproduce/LE-23) · [Paper (DOI)](https://doi.org/10.1155/2019/4134105)
 
 ### Unresolved discrepancies
 
