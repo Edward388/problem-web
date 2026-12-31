@@ -2017,6 +2017,8 @@ Round 41 closed. Four results were added (local problems on two-ended groups, fo
 
 **2026-12-31.** Errors found in the literature: LE-23 added: Theorem 2(i) of Hu-Tian-Zhang (Complexity 2019) states a subcritical Hopf bifurcation for 0 < c < 1 in rock-paper-scissors imitative dynamics with mutation, but its own coefficient a(c) = 27(c+3)(c^2+c-1)/(16(c+2)^3) is negative for 0 < c < 0.618, where the bifurcation is supercritical; exact, checked by two independent agents; found while gating the round-79 science head.
 
+**2026-12-31.** Wildcards: H-DOWNSET-HASSE published (round 77, mathematics; New, grown from our withdrawn H-DOWNSET-LATTICE and Result R66): if a finite down-set of N^d tiles Z^d and passes, at every prime p dividing its size, the local test (some homomorphism from Z^d spreads it evenly over a group of the full p-power order), must it tile Z^d by a lattice? No counterexample (range: every down-set with d = 3, |D| <= 16; d = 4, |D| <= 12; d = 5, |D| = 10; d = 6, |D| <= 10; 93 locally unobstructed non-lattice glued shapes at periodic index <= 3; B(10,2,1,0) at periodic index 2); two scorers 15 and 14, split cell decided by a third, final 14.
+
 ## Problem Awards
 
 **Problem Awards.** Awards ranging from US$1 up to US$1,000,000 are offered for new conjectures that prove to be problems of lasting depth. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and whether an award is given, and its amount, is decided by the importance of the problem.
