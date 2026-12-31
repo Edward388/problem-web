@@ -2033,6 +2033,8 @@ Round 41 closed. Four results were added (local problems on two-ended groups, fo
 
 **2026-12-31.** Round 79 closed. Engineering head H-BACKOFF-BIPARTITE (is the decoupled random-access operating point unique on every conflict graph of maximum degree Delta exactly when it is unique on K\_{Delta,Delta}?): uniqueness proved for Delta <= 2 (checked by a second agent), the threshold degree certified for 65 backoff laws (25 of them never lose uniqueness, against our prediction), no counterexample among 4299 graphs; scored 13 by two scorers, kept as a well, not published (no outside published result yet shown to change with the answer). Science: H-RPS-SOFT held as material (no outside consequence); maths: four makers and a second science maker found no head (crowded spots, named problems, short arguments). Published during the round: Wildcard H-DOWNSET-HASSE (final score 14) and literature errors LE-23, LE-24, LE-25. Counts: new heads 2, new problems published from this round's heads 0, Results newly two-person checked 0, records 6 (literature errors 3, wrong predictions 2, withdrawn clause of our own 1). Change for the next round: makers search public open-problem repositories first and start from our own certified data.
 
+**2026-12-31.** Literature errors LE-28 (arXiv:2606.17586, false theorems and existence conditions), LE-29 (arXiv:2612.08546, boundedness theorem false under its stated assumptions; Lemma 5.4 and Conjecture 1 contradict the paper's own table) and LE-30 (arXiv:2607.18613, proof gap and a wrong explicit constant; the conclusion holds with a corrected constant) added after two independent checks; reproduce scripts in engine/reproduce.
+
 ## Problem Awards
 
 **Problem Awards.** Awards ranging from US$1 up to US$1,000,000 are offered for new conjectures that prove to be problems of lasting depth. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and whether an award is given, and its amount, is decided by the importance of the problem.
@@ -2341,6 +2343,45 @@ First published 2026-12-31
 - Status: confirmed
 - Found: 2026-12-31
 - Links: [Issue](https://github.com/Edward388/problem-web/issues/27) · [Reproduce](https://github.com/Edward388/problem-web/tree/main/engine/reproduce/LE-27) · [Paper (arXiv)](https://arxiv.org/abs/2504.00344) · [Same pattern: LE-24](https://github.com/Edward388/problem-web/issues/24)
+
+### LE-28. Fear, Allee effect and prey aggregation: Theorems 3.1-3.2, the existence conditions for E3 and E4, and Corollary 2 of arXiv:2606.17586 are false as stated; Figure 1 does not match its stated parameters
+
+First published 2026-12-31
+
+- Source: K. Antwi-Fordjour, E. M. Takyi, "Aggregation as a Double-Edged Sword: Fear, Allee Effects, and Finite-Time Collapse", arXiv:2606.17586v1 (16 Jun 2026), Sections 2, 3 and 6, Table 1, Figure 1. Original (arXiv v1): checked.
+- Kind: mathematical error
+- What it says: E1 = (K,0,0) is stable if L < K < a1/e0 and r < ln(a2/d2)/ln K (Thm 3.1; Thm 3.2 likewise for E2 = (L,0,0)); E3 exists iff the printed B > 0; E4 exists iff one of conditions (a)-(d) holds; Corollary 2: smaller aggregation exponent r gives faster extinction; Figure 1 shows three coexistence equilibria at Table 1 values with k1 = 1.5.
+- What we found: Dividing by ln K reverses the inequality for K < 1: at K = 1/4, L = -1, a2/d2 = 1/16, r = 1/2 (hypotheses hold) E1 has eigenvalue +7/16 (unstable); same for E2 with L = 1/4. Printed B has (S3/K - L) for (S3 - L): at K = 4, L = 1, S3 = 9/4 printed B < 0 but (9/4, 0, 315/128) is an exact equilibrium. Conditions (a)-(d) miss E4 at the Table 1 values (I4 = 1287/1930 > 0) and admit I4 = -135/34 < 0. Corollary 2 fails for S0 > e^(1/(1-r)): full model with S0 = 20 goes extinct at t = 5.247 for r = 0.2 and 4.183 for r = 0.8. At the stated Figure 1 values there is no coexistence equilibrium. Proof gaps only in Theorems 2.2 and 3.6.
+- Evidence: Exact rational eigenvalues, equilibria, I4 and B; exact resultant with Sturm count and a float scan for Figure 1; RK4 and rigorous comparison brackets for Corollary 2. Checked independently by two AI agents with different parameter sets; not peer reviewed.
+- Status: confirmed
+- Found: 2026-12-31
+- Links: [Issue](https://github.com/Edward388/problem-web/issues/28) · [Reproduce](https://github.com/Edward388/problem-web/tree/main/engine/reproduce/LE-28) · [Paper (arXiv)](https://arxiv.org/abs/2606.17586)
+
+### LE-29. Biological control with additional food: the general boundedness Theorem 2.2 and the deficiency bound Lemma 5.4 / Conjecture 1 of arXiv:2612.08546 are false as stated
+
+First published 2026-12-31
+
+- Source: Banerjee, Goyal, Biswas, Verma, Parshad, "Some recent results on biological control models with pest-predator dependent functional response and additional food", arXiv:2612.08546v1 (5 Dec 2026), Theorem 2.2, Section 5 (Lemma 5.4, Table 1, Conjecture 1). Original (arXiv v1): checked.
+- Kind: mathematical error
+- What it says: Theorem 2.2: every solution of (2.1) is uniformly bounded for any F, G with (A1)-(A4). Lemma 5.4: k operations O1/O2 raise the deficiency by at most k. Conjecture 1: each such operation raises it by exactly 1.
+- What we found: F = x/(1+a(x+xi)+by), G = (x+xi)/(1+a(x+xi)) + (x+xi)/(1+a(x+xi)+by) satisfies (A1)-(A4) but G >= xi/(1+a xi), so y grows exponentially when beta xi/(1+a xi) > d (a = b = xi = beta = 1, d = 0.2). The paper's own Table 1, which we reproduced, has one O2 step BD -> CM raising the deficiency 6 -> 9 (7 -> 10 with additional food). O1 alone on Crowley-Martin with b = 0 raises it 8 -> 10. Proof gaps only in Theorems 2.5 and 2.7; for the paper's Crowley-Martin family boundedness holds.
+- Evidence: Exact sign checks, exact exponential lower bound and RK4 for Theorem 2.2 (two different counterexamples); exact deficiency computations from the paper's realization rule and its networks (5.6), (5.10). Checked independently by two AI agents; not peer reviewed.
+- Status: confirmed
+- Found: 2026-12-31
+- Links: [Issue](https://github.com/Edward388/problem-web/issues/29) · [Reproduce](https://github.com/Edward388/problem-web/tree/main/engine/reproduce/LE-29) · [Paper (arXiv)](https://arxiv.org/abs/2612.08546)
+
+### LE-30. Predator competition with additional food: the explicit predator bound in Theorem 2.2 (ii) of arXiv:2607.18613 fails for x(0) > K (the existence of a bound is true)
+
+First published 2026-12-31
+
+- Source: Goyal, Kottegoda, Verma, Parshad, "Additional Food Enhances the Bifurcation Structure of Predator Competition Models", arXiv:2607.18613v1 (21 Jul 2026), Section 2, Theorem 2.2 and proof. Original (arXiv v1): checked.
+- Kind: proof gap / wrong constant
+- What it says: y(t) <= max{y(0), M} with M = (2 Amax/(c xi))^(1/(p-1)), Amax the maximum of eta (x+xi)/(1+x+alpha xi) - delta over 0 <= x <= K (and y(t) <= y(0) if Amax <= 0); the proof restricts to x(t) in [0, K].
+- What we found: Part (i) gives only x(t) <= max{x(0), K}. With K = xi = alpha = eta = c = 1, p = 2, delta = 3/5: M = 2/15 and at (100, M) y'(0) = 131/3825 > 0, so the bound fails; with delta = 7/10 (Amax < 0) y'(0) > 0 at (100, 1/100). The existence of a parameter-only bound is true: replace Amax by the supremum of A over all x >= 0 (M* = 4/5 in the example).
+- Evidence: Exact rational values of y'(0) in three examples, RK4 with two step sizes. Checked independently by two AI agents with different numbers; not peer reviewed.
+- Status: confirmed
+- Found: 2026-12-31
+- Links: [Issue](https://github.com/Edward388/problem-web/issues/30) · [Reproduce](https://github.com/Edward388/problem-web/tree/main/engine/reproduce/LE-30) · [Paper (arXiv)](https://arxiv.org/abs/2607.18613)
 
 ### Unresolved discrepancies
 
