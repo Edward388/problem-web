@@ -1,0 +1,28 @@
+RUN sl3 g=2 seed=2 p=2147483629 dim=8 dims=2,3,5,8 W=2,3,5,8 verdict=YES
+RUN sl4 g=2 seed=2 p=2147483629 dim=15 dims=2,3,5,8,14,15 W=2,3,5,8,14,15 verdict=YES
+RUN sl5 g=2 seed=2 p=2147483629 dim=24 dims=2,3,5,8,14,23,24 W=2,3,5,8,14,23,24 verdict=YES
+RUN sl6 g=2 seed=2 p=2147483629 dim=35 dims=2,3,5,8,14,23,35 W=2,3,5,8,14,23,35 verdict=YES
+RUN sl7 g=2 seed=2 p=2147483629 dim=48 dims=2,3,5,8,14,23,41,48 W=2,3,5,8,14,23,41,48 verdict=YES
+RUN sl8 g=2 seed=2 p=2147483629 dim=63 dims=2,3,5,8,14,23,41,63 W=2,3,5,8,14,23,41,63 verdict=YES
+RUN sl9 g=2 seed=2 p=2147483629 dim=80 dims=2,3,5,8,14,23,41,71,80 W=2,3,5,8,14,23,41,71,80 verdict=YES
+RUN sl10 g=2 seed=2 p=2147483629 dim=99 dims=2,3,5,8,14,23,41,71,99 W=2,3,5,8,14,23,41,71,99 verdict=YES
+RUN so5 g=2 seed=2 p=2147483629 dim=10 dims=2,3,5,8,10 W=2,3,5,8,10 verdict=YES
+RUN so7 g=2 seed=2 p=2147483629 dim=21 dims=2,3,5,8,14,21 W=2,3,5,8,14,21 verdict=YES
+RUN so8 g=2 seed=2 p=2147483629 dim=28 dims=2,3,5,8,14,23,28 W=2,3,5,8,14,23,28 verdict=YES
+RUN so9 g=2 seed=2 p=2147483629 dim=36 dims=2,3,5,8,14,23,36 W=2,3,5,8,14,23,36 verdict=YES
+RUN so10 g=2 seed=2 p=2147483629 dim=45 dims=2,3,5,8,14,23,41,45 W=2,3,5,8,14,23,41,45 verdict=YES
+RUN so11 g=2 seed=2 p=2147483629 dim=55 dims=2,3,5,8,14,23,41,55 W=2,3,5,8,14,23,41,55 verdict=YES
+RUN so12 g=2 seed=2 p=2147483629 dim=66 dims=2,3,5,8,14,23,41,66 W=2,3,5,8,14,23,41,66 verdict=YES
+RUN sp4 g=2 seed=2 p=2147483629 dim=10 dims=2,3,5,8,10 W=2,3,5,8,10 verdict=YES
+RUN sp6 g=2 seed=2 p=2147483629 dim=21 dims=2,3,5,8,14,21 W=2,3,5,8,14,21 verdict=YES
+RUN sp8 g=2 seed=2 p=2147483629 dim=36 dims=2,3,5,8,14,23,36 W=2,3,5,8,14,23,36 verdict=YES
+RUN G2 g=2 seed=2 p=2147483629 dim=14 dims=2,3,5,8,14 W=2,3,5,8,14 verdict=YES rank_check=2
+RUN F4 g=2 seed=2 p=2147483629 dim=52 dims=2,3,5,8,14,23,41,52 W=2,3,5,8,14,23,41,52 verdict=YES rank_check=4
+RUN sl3 g=3 seed=2 p=2147483629 dim=8 dims=3,6,8 W=3,6,8 verdict=YES
+RUN sl4 g=3 seed=2 p=2147483629 dim=15 dims=3,6,14,15 W=3,6,14,15 verdict=YES
+RUN sl5 g=3 seed=2 p=2147483629 dim=24 dims=3,6,14,24 W=3,6,14,24 verdict=YES
+RUN sl6 g=3 seed=2 p=2147483629 dim=35 dims=3,6,14,32,35 W=3,6,14,32,35 verdict=YES
+RUN sl7 g=3 seed=2 p=2147483629 dim=48 dims=3,6,14,32,48 W=3,6,14,32,48 verdict=YES
+RUN sl2x3 g=2 seed=2 p=2147483629 dim=9 dims=2,3,5,7,9 W=2,3,5,8,9 verdict=DEF
+COUNT simple algebras: yes 25 / no 0 / undecided 0 (a deficiency at one random point is undecided, never "no")
+CONTROL sl2+sl2+sl2 (semisimple, outside the question): DEF (expected DEF at L = 4)
