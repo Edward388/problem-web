@@ -1,0 +1,14 @@
+RUN A sl17 g=3 seed=1 p=2147483647 dim=288 dims=3,6,14,32,80,196,288 W=3,6,14,32,80,196,288 verdict=YES checks=closure
+RUN A sl17 g=3 seed=1 p=2147483629 dim=288 dims=3,6,14,32,80,196,288 W=3,6,14,32,80,196,288 verdict=YES checks=closure
+RUN A sl17 g=3 seed=2 p=2147483647 dim=288 dims=3,6,14,32,80,196,288 W=3,6,14,32,80,196,288 verdict=YES checks=closure
+RUN A sl17 g=3 seed=2 p=2147483629 dim=288 dims=3,6,14,32,80,196,288 W=3,6,14,32,80,196,288 verdict=YES checks=closure
+RUN B sl17 g=3 seed=1 p=2147483647 dim=288 dims=3,6,14,32,80,196,288 W=3,6,14,32,80,196,288 verdict=YES checks=jacobi3
+RUN B sl17 g=3 seed=1 p=2147483629 dim=288 dims=3,6,14,32,80,196,288 W=3,6,14,32,80,196,288 verdict=YES checks=jacobi3
+RUN B sl17 g=3 seed=2 p=2147483647 dim=288 dims=3,6,14,32,80,196,288 W=3,6,14,32,80,196,288 verdict=YES checks=jacobi3
+RUN B sl17 g=3 seed=2 p=2147483629 dim=288 dims=3,6,14,32,80,196,288 W=3,6,14,32,80,196,288 verdict=YES checks=jacobi3
+UNIT sl17_g3 alg=sl17 g=3 dim=288 runs=8 of 8 codes=AB all_runs_equal=True
+W sl17_g3 = 3,6,14,32,80,196,288
+LOWER sl17_g3 = 3,6,14,32,80,196,288
+PRED sl17_g3 = YES
+UNDECIDED sl17_g3 = 0
+ALL DONE

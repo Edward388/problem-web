@@ -1,0 +1,14 @@
+RUN A so5 g=4 seed=1 p=2147483647 dim=10 dims=4,10 W=4,10 verdict=YES checks=closure
+RUN A so5 g=4 seed=1 p=2147483629 dim=10 dims=4,10 W=4,10 verdict=YES checks=closure
+RUN A so5 g=4 seed=2 p=2147483647 dim=10 dims=4,10 W=4,10 verdict=YES checks=closure
+RUN A so5 g=4 seed=2 p=2147483629 dim=10 dims=4,10 W=4,10 verdict=YES checks=closure
+RUN B so5 g=4 seed=1 p=2147483647 dim=10 dims=4,10 W=4,10 verdict=YES checks=jacobi3
+RUN B so5 g=4 seed=1 p=2147483629 dim=10 dims=4,10 W=4,10 verdict=YES checks=jacobi3
+RUN B so5 g=4 seed=2 p=2147483647 dim=10 dims=4,10 W=4,10 verdict=YES checks=jacobi3
+RUN B so5 g=4 seed=2 p=2147483629 dim=10 dims=4,10 W=4,10 verdict=YES checks=jacobi3
+UNIT so5_g4 alg=so5 g=4 dim=10 runs=8 of 8 codes=AB all_runs_equal=True
+W so5_g4 = 4,10
+LOWER so5_g4 = 4,10
+PRED so5_g4 = YES
+UNDECIDED so5_g4 = 0
+ALL DONE

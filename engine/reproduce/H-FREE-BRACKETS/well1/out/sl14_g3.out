@@ -1,0 +1,14 @@
+RUN A sl14 g=3 seed=1 p=2147483647 dim=195 dims=3,6,14,32,80,195 W=3,6,14,32,80,195 verdict=YES checks=closure
+RUN A sl14 g=3 seed=1 p=2147483629 dim=195 dims=3,6,14,32,80,195 W=3,6,14,32,80,195 verdict=YES checks=closure
+RUN A sl14 g=3 seed=2 p=2147483647 dim=195 dims=3,6,14,32,80,195 W=3,6,14,32,80,195 verdict=YES checks=closure
+RUN A sl14 g=3 seed=2 p=2147483629 dim=195 dims=3,6,14,32,80,195 W=3,6,14,32,80,195 verdict=YES checks=closure
+RUN B sl14 g=3 seed=1 p=2147483647 dim=195 dims=3,6,14,32,80,195 W=3,6,14,32,80,195 verdict=YES checks=jacobi3
+RUN B sl14 g=3 seed=1 p=2147483629 dim=195 dims=3,6,14,32,80,195 W=3,6,14,32,80,195 verdict=YES checks=jacobi3
+RUN B sl14 g=3 seed=2 p=2147483647 dim=195 dims=3,6,14,32,80,195 W=3,6,14,32,80,195 verdict=YES checks=jacobi3
+RUN B sl14 g=3 seed=2 p=2147483629 dim=195 dims=3,6,14,32,80,195 W=3,6,14,32,80,195 verdict=YES checks=jacobi3
+UNIT sl14_g3 alg=sl14 g=3 dim=195 runs=8 of 8 codes=AB all_runs_equal=True
+W sl14_g3 = 3,6,14,32,80,195
+LOWER sl14_g3 = 3,6,14,32,80,195
+PRED sl14_g3 = YES
+UNDECIDED sl14_g3 = 0
+ALL DONE

@@ -1,0 +1,14 @@
+RUN A sl38 g=4 seed=1 p=2147483647 dim=1443 dims=4,10,30,90,294,964,1443 W=4,10,30,90,294,964,1443 verdict=YES checks=closure
+RUN A sl38 g=4 seed=1 p=2147483629 dim=1443 dims=4,10,30,90,294,964,1443 W=4,10,30,90,294,964,1443 verdict=YES checks=closure
+RUN A sl38 g=4 seed=2 p=2147483647 dim=1443 dims=4,10,30,90,294,964,1443 W=4,10,30,90,294,964,1443 verdict=YES checks=closure
+RUN A sl38 g=4 seed=2 p=2147483629 dim=1443 dims=4,10,30,90,294,964,1443 W=4,10,30,90,294,964,1443 verdict=YES checks=closure
+RUN B sl38 g=4 seed=1 p=2147483647 dim=1443 dims=4,10,30,90,294,964,1443 W=4,10,30,90,294,964,1443 verdict=YES checks=jacobi3
+RUN B sl38 g=4 seed=1 p=2147483629 dim=1443 dims=4,10,30,90,294,964,1443 W=4,10,30,90,294,964,1443 verdict=YES checks=jacobi3
+RUN B sl38 g=4 seed=2 p=2147483647 dim=1443 dims=4,10,30,90,294,964,1443 W=4,10,30,90,294,964,1443 verdict=YES checks=jacobi3
+RUN B sl38 g=4 seed=2 p=2147483629 dim=1443 dims=4,10,30,90,294,964,1443 W=4,10,30,90,294,964,1443 verdict=YES checks=jacobi3
+UNIT sl38_g4 alg=sl38 g=4 dim=1443 runs=8 of 8 codes=AB all_runs_equal=True
+W sl38_g4 = 4,10,30,90,294,964,1443
+LOWER sl38_g4 = 4,10,30,90,294,964,1443
+PRED sl38_g4 = YES
+UNDECIDED sl38_g4 = 0
+ALL DONE

@@ -1,0 +1,14 @@
+RUN A sl25 g=4 seed=1 p=2147483647 dim=624 dims=4,10,30,90,294,624 W=4,10,30,90,294,624 verdict=YES checks=closure
+RUN A sl25 g=4 seed=1 p=2147483629 dim=624 dims=4,10,30,90,294,624 W=4,10,30,90,294,624 verdict=YES checks=closure
+RUN A sl25 g=4 seed=2 p=2147483647 dim=624 dims=4,10,30,90,294,624 W=4,10,30,90,294,624 verdict=YES checks=closure
+RUN A sl25 g=4 seed=2 p=2147483629 dim=624 dims=4,10,30,90,294,624 W=4,10,30,90,294,624 verdict=YES checks=closure
+RUN B sl25 g=4 seed=1 p=2147483647 dim=624 dims=4,10,30,90,294,624 W=4,10,30,90,294,624 verdict=YES checks=jacobi3
+RUN B sl25 g=4 seed=1 p=2147483629 dim=624 dims=4,10,30,90,294,624 W=4,10,30,90,294,624 verdict=YES checks=jacobi3
+RUN B sl25 g=4 seed=2 p=2147483647 dim=624 dims=4,10,30,90,294,624 W=4,10,30,90,294,624 verdict=YES checks=jacobi3
+RUN B sl25 g=4 seed=2 p=2147483629 dim=624 dims=4,10,30,90,294,624 W=4,10,30,90,294,624 verdict=YES checks=jacobi3
+UNIT sl25_g4 alg=sl25 g=4 dim=624 runs=8 of 8 codes=AB all_runs_equal=True
+W sl25_g4 = 4,10,30,90,294,624
+LOWER sl25_g4 = 4,10,30,90,294,624
+PRED sl25_g4 = YES
+UNDECIDED sl25_g4 = 0
+ALL DONE

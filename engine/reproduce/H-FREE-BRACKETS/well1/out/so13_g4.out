@@ -1,0 +1,14 @@
+RUN A so13 g=4 seed=1 p=2147483647 dim=78 dims=4,10,30,78 W=4,10,30,78 verdict=YES checks=closure
+RUN A so13 g=4 seed=1 p=2147483629 dim=78 dims=4,10,30,78 W=4,10,30,78 verdict=YES checks=closure
+RUN A so13 g=4 seed=2 p=2147483647 dim=78 dims=4,10,30,78 W=4,10,30,78 verdict=YES checks=closure
+RUN A so13 g=4 seed=2 p=2147483629 dim=78 dims=4,10,30,78 W=4,10,30,78 verdict=YES checks=closure
+RUN B so13 g=4 seed=1 p=2147483647 dim=78 dims=4,10,30,78 W=4,10,30,78 verdict=YES checks=jacobi3
+RUN B so13 g=4 seed=1 p=2147483629 dim=78 dims=4,10,30,78 W=4,10,30,78 verdict=YES checks=jacobi3
+RUN B so13 g=4 seed=2 p=2147483647 dim=78 dims=4,10,30,78 W=4,10,30,78 verdict=YES checks=jacobi3
+RUN B so13 g=4 seed=2 p=2147483629 dim=78 dims=4,10,30,78 W=4,10,30,78 verdict=YES checks=jacobi3
+UNIT so13_g4 alg=so13 g=4 dim=78 runs=8 of 8 codes=AB all_runs_equal=True
+W so13_g4 = 4,10,30,78
+LOWER so13_g4 = 4,10,30,78
+PRED so13_g4 = YES
+UNDECIDED so13_g4 = 0
+ALL DONE

@@ -1,0 +1,14 @@
+RUN A F4 g=3 seed=1 p=2147483647 dim=52 dims=3,6,14,32,52 W=3,6,14,32,52 verdict=YES checks=closure
+RUN A F4 g=3 seed=1 p=2147483629 dim=52 dims=3,6,14,32,52 W=3,6,14,32,52 verdict=YES checks=closure
+RUN A F4 g=3 seed=2 p=2147483647 dim=52 dims=3,6,14,32,52 W=3,6,14,32,52 verdict=YES checks=closure
+RUN A F4 g=3 seed=2 p=2147483629 dim=52 dims=3,6,14,32,52 W=3,6,14,32,52 verdict=YES checks=closure
+RUN B F4 g=3 seed=1 p=2147483647 dim=52 dims=3,6,14,32,52 W=3,6,14,32,52 verdict=YES checks=jacobi3
+RUN B F4 g=3 seed=1 p=2147483629 dim=52 dims=3,6,14,32,52 W=3,6,14,32,52 verdict=YES checks=jacobi3
+RUN B F4 g=3 seed=2 p=2147483647 dim=52 dims=3,6,14,32,52 W=3,6,14,32,52 verdict=YES checks=jacobi3
+RUN B F4 g=3 seed=2 p=2147483629 dim=52 dims=3,6,14,32,52 W=3,6,14,32,52 verdict=YES checks=jacobi3
+UNIT F4_g3 alg=F4 g=3 dim=52 runs=8 of 8 codes=AB all_runs_equal=True
+W F4_g3 = 3,6,14,32,52
+LOWER F4_g3 = 3,6,14,32,52
+PRED F4_g3 = YES
+UNDECIDED F4_g3 = 0
+ALL DONE

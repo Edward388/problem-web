@@ -1,0 +1,14 @@
+RUN A sl3 g=4 seed=1 p=2147483647 dim=8 dims=4,8 W=4,8 verdict=YES checks=closure
+RUN A sl3 g=4 seed=1 p=2147483629 dim=8 dims=4,8 W=4,8 verdict=YES checks=closure
+RUN A sl3 g=4 seed=2 p=2147483647 dim=8 dims=4,8 W=4,8 verdict=YES checks=closure
+RUN A sl3 g=4 seed=2 p=2147483629 dim=8 dims=4,8 W=4,8 verdict=YES checks=closure
+RUN B sl3 g=4 seed=1 p=2147483647 dim=8 dims=4,8 W=4,8 verdict=YES checks=jacobi3
+RUN B sl3 g=4 seed=1 p=2147483629 dim=8 dims=4,8 W=4,8 verdict=YES checks=jacobi3
+RUN B sl3 g=4 seed=2 p=2147483647 dim=8 dims=4,8 W=4,8 verdict=YES checks=jacobi3
+RUN B sl3 g=4 seed=2 p=2147483629 dim=8 dims=4,8 W=4,8 verdict=YES checks=jacobi3
+UNIT sl3_g4 alg=sl3 g=4 dim=8 runs=8 of 8 codes=AB all_runs_equal=True
+W sl3_g4 = 4,8
+LOWER sl3_g4 = 4,8
+PRED sl3_g4 = YES
+UNDECIDED sl3_g4 = 0
+ALL DONE

@@ -1,0 +1,14 @@
+RUN A E6 g=4 seed=1 p=2147483647 dim=78 dims=4,10,30,78 W=4,10,30,78 verdict=YES checks=serre_exact,dim=78,module=27
+RUN A E6 g=4 seed=1 p=2147483629 dim=78 dims=4,10,30,78 W=4,10,30,78 verdict=YES checks=serre_exact,dim=78,module=27
+RUN A E6 g=4 seed=2 p=2147483647 dim=78 dims=4,10,30,78 W=4,10,30,78 verdict=YES checks=serre_exact,dim=78,module=27
+RUN A E6 g=4 seed=2 p=2147483629 dim=78 dims=4,10,30,78 W=4,10,30,78 verdict=YES checks=serre_exact,dim=78,module=27
+RUN B E6 g=4 seed=1 p=2147483647 dim=78 dims=4,10,30,78 W=4,10,30,78 verdict=YES checks=jacobi3,killing_rank=78,centraliser=6
+RUN B E6 g=4 seed=1 p=2147483629 dim=78 dims=4,10,30,78 W=4,10,30,78 verdict=YES checks=jacobi3,killing_rank=78,centraliser=6
+RUN B E6 g=4 seed=2 p=2147483647 dim=78 dims=4,10,30,78 W=4,10,30,78 verdict=YES checks=jacobi3,killing_rank=78,centraliser=6
+RUN B E6 g=4 seed=2 p=2147483629 dim=78 dims=4,10,30,78 W=4,10,30,78 verdict=YES checks=jacobi3,killing_rank=78,centraliser=6
+UNIT E6_g4 alg=E6 g=4 dim=78 runs=8 of 8 codes=AB all_runs_equal=True
+W E6_g4 = 4,10,30,78
+LOWER E6_g4 = 4,10,30,78
+PRED E6_g4 = YES
+UNDECIDED E6_g4 = 0
+ALL DONE

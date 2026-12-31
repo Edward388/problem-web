@@ -1,0 +1,14 @@
+RUN A sl39 g=3 seed=1 p=2147483647 dim=1520 dims=3,6,14,32,80,196,508,1318,1520 W=3,6,14,32,80,196,508,1318,1520 verdict=YES checks=closure
+RUN A sl39 g=3 seed=1 p=2147483629 dim=1520 dims=3,6,14,32,80,196,508,1318,1520 W=3,6,14,32,80,196,508,1318,1520 verdict=YES checks=closure
+RUN A sl39 g=3 seed=2 p=2147483647 dim=1520 dims=3,6,14,32,80,196,508,1318,1520 W=3,6,14,32,80,196,508,1318,1520 verdict=YES checks=closure
+RUN A sl39 g=3 seed=2 p=2147483629 dim=1520 dims=3,6,14,32,80,196,508,1318,1520 W=3,6,14,32,80,196,508,1318,1520 verdict=YES checks=closure
+RUN B sl39 g=3 seed=1 p=2147483647 dim=1520 dims=3,6,14,32,80,196,508,1318,1520 W=3,6,14,32,80,196,508,1318,1520 verdict=YES checks=jacobi3
+RUN B sl39 g=3 seed=1 p=2147483629 dim=1520 dims=3,6,14,32,80,196,508,1318,1520 W=3,6,14,32,80,196,508,1318,1520 verdict=YES checks=jacobi3
+RUN B sl39 g=3 seed=2 p=2147483647 dim=1520 dims=3,6,14,32,80,196,508,1318,1520 W=3,6,14,32,80,196,508,1318,1520 verdict=YES checks=jacobi3
+RUN B sl39 g=3 seed=2 p=2147483629 dim=1520 dims=3,6,14,32,80,196,508,1318,1520 W=3,6,14,32,80,196,508,1318,1520 verdict=YES checks=jacobi3
+UNIT sl39_g3 alg=sl39 g=3 dim=1520 runs=8 of 8 codes=AB all_runs_equal=True
+W sl39_g3 = 3,6,14,32,80,196,508,1318,1520
+LOWER sl39_g3 = 3,6,14,32,80,196,508,1318,1520
+PRED sl39_g3 = YES
+UNDECIDED sl39_g3 = 0
+ALL DONE

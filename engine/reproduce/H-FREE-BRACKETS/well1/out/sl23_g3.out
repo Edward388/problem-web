@@ -1,0 +1,14 @@
+RUN A sl23 g=3 seed=1 p=2147483647 dim=528 dims=3,6,14,32,80,196,508,528 W=3,6,14,32,80,196,508,528 verdict=YES checks=closure
+RUN A sl23 g=3 seed=1 p=2147483629 dim=528 dims=3,6,14,32,80,196,508,528 W=3,6,14,32,80,196,508,528 verdict=YES checks=closure
+RUN A sl23 g=3 seed=2 p=2147483647 dim=528 dims=3,6,14,32,80,196,508,528 W=3,6,14,32,80,196,508,528 verdict=YES checks=closure
+RUN A sl23 g=3 seed=2 p=2147483629 dim=528 dims=3,6,14,32,80,196,508,528 W=3,6,14,32,80,196,508,528 verdict=YES checks=closure
+RUN B sl23 g=3 seed=1 p=2147483647 dim=528 dims=3,6,14,32,80,196,508,528 W=3,6,14,32,80,196,508,528 verdict=YES checks=jacobi3
+RUN B sl23 g=3 seed=1 p=2147483629 dim=528 dims=3,6,14,32,80,196,508,528 W=3,6,14,32,80,196,508,528 verdict=YES checks=jacobi3
+RUN B sl23 g=3 seed=2 p=2147483647 dim=528 dims=3,6,14,32,80,196,508,528 W=3,6,14,32,80,196,508,528 verdict=YES checks=jacobi3
+RUN B sl23 g=3 seed=2 p=2147483629 dim=528 dims=3,6,14,32,80,196,508,528 W=3,6,14,32,80,196,508,528 verdict=YES checks=jacobi3
+UNIT sl23_g3 alg=sl23 g=3 dim=528 runs=8 of 8 codes=AB all_runs_equal=True
+W sl23_g3 = 3,6,14,32,80,196,508,528
+LOWER sl23_g3 = 3,6,14,32,80,196,508,528
+PRED sl23_g3 = YES
+UNDECIDED sl23_g3 = 0
+ALL DONE

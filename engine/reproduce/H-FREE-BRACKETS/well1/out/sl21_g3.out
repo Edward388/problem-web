@@ -1,0 +1,14 @@
+RUN A sl21 g=3 seed=1 p=2147483647 dim=440 dims=3,6,14,32,80,196,440 W=3,6,14,32,80,196,440 verdict=YES checks=closure
+RUN A sl21 g=3 seed=1 p=2147483629 dim=440 dims=3,6,14,32,80,196,440 W=3,6,14,32,80,196,440 verdict=YES checks=closure
+RUN A sl21 g=3 seed=2 p=2147483647 dim=440 dims=3,6,14,32,80,196,440 W=3,6,14,32,80,196,440 verdict=YES checks=closure
+RUN A sl21 g=3 seed=2 p=2147483629 dim=440 dims=3,6,14,32,80,196,440 W=3,6,14,32,80,196,440 verdict=YES checks=closure
+RUN B sl21 g=3 seed=1 p=2147483647 dim=440 dims=3,6,14,32,80,196,440 W=3,6,14,32,80,196,440 verdict=YES checks=jacobi3
+RUN B sl21 g=3 seed=1 p=2147483629 dim=440 dims=3,6,14,32,80,196,440 W=3,6,14,32,80,196,440 verdict=YES checks=jacobi3
+RUN B sl21 g=3 seed=2 p=2147483647 dim=440 dims=3,6,14,32,80,196,440 W=3,6,14,32,80,196,440 verdict=YES checks=jacobi3
+RUN B sl21 g=3 seed=2 p=2147483629 dim=440 dims=3,6,14,32,80,196,440 W=3,6,14,32,80,196,440 verdict=YES checks=jacobi3
+UNIT sl21_g3 alg=sl21 g=3 dim=440 runs=8 of 8 codes=AB all_runs_equal=True
+W sl21_g3 = 3,6,14,32,80,196,440
+LOWER sl21_g3 = 3,6,14,32,80,196,440
+PRED sl21_g3 = YES
+UNDECIDED sl21_g3 = 0
+ALL DONE

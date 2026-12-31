@@ -1,0 +1,14 @@
+RUN A sl4 g=4 seed=1 p=2147483647 dim=15 dims=4,10,15 W=4,10,15 verdict=YES checks=closure
+RUN A sl4 g=4 seed=1 p=2147483629 dim=15 dims=4,10,15 W=4,10,15 verdict=YES checks=closure
+RUN A sl4 g=4 seed=2 p=2147483647 dim=15 dims=4,10,15 W=4,10,15 verdict=YES checks=closure
+RUN A sl4 g=4 seed=2 p=2147483629 dim=15 dims=4,10,15 W=4,10,15 verdict=YES checks=closure
+RUN B sl4 g=4 seed=1 p=2147483647 dim=15 dims=4,10,15 W=4,10,15 verdict=YES checks=jacobi3
+RUN B sl4 g=4 seed=1 p=2147483629 dim=15 dims=4,10,15 W=4,10,15 verdict=YES checks=jacobi3
+RUN B sl4 g=4 seed=2 p=2147483647 dim=15 dims=4,10,15 W=4,10,15 verdict=YES checks=jacobi3
+RUN B sl4 g=4 seed=2 p=2147483629 dim=15 dims=4,10,15 W=4,10,15 verdict=YES checks=jacobi3
+UNIT sl4_g4 alg=sl4 g=4 dim=15 runs=8 of 8 codes=AB all_runs_equal=True
+W sl4_g4 = 4,10,15
+LOWER sl4_g4 = 4,10,15
+PRED sl4_g4 = YES
+UNDECIDED sl4_g4 = 0
+ALL DONE

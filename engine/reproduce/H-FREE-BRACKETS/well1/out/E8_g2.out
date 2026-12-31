@@ -1,0 +1,14 @@
+RUN A E8 g=2 seed=1 p=2147483647 dim=248 dims=2,3,5,8,14,23,41,71,127,226,248 W=2,3,5,8,14,23,41,71,127,226,248 verdict=YES checks=jacobi3,antisym,centraliser=8
+RUN A E8 g=2 seed=1 p=2147483629 dim=248 dims=2,3,5,8,14,23,41,71,127,226,248 W=2,3,5,8,14,23,41,71,127,226,248 verdict=YES checks=jacobi3,antisym,centraliser=8
+RUN A E8 g=2 seed=2 p=2147483647 dim=248 dims=2,3,5,8,14,23,41,71,127,226,248 W=2,3,5,8,14,23,41,71,127,226,248 verdict=YES checks=jacobi3,antisym,centraliser=8
+RUN A E8 g=2 seed=2 p=2147483629 dim=248 dims=2,3,5,8,14,23,41,71,127,226,248 W=2,3,5,8,14,23,41,71,127,226,248 verdict=YES checks=jacobi3,antisym,centraliser=8
+RUN B E8 g=2 seed=1 p=2147483647 dim=248 dims=2,3,5,8,14,23,41,71,127,226,248 W=2,3,5,8,14,23,41,71,127,226,248 verdict=YES checks=jacobi3,killing_rank=248,centraliser=8
+RUN B E8 g=2 seed=1 p=2147483629 dim=248 dims=2,3,5,8,14,23,41,71,127,226,248 W=2,3,5,8,14,23,41,71,127,226,248 verdict=YES checks=jacobi3,killing_rank=248,centraliser=8
+RUN B E8 g=2 seed=2 p=2147483647 dim=248 dims=2,3,5,8,14,23,41,71,127,226,248 W=2,3,5,8,14,23,41,71,127,226,248 verdict=YES checks=jacobi3,killing_rank=248,centraliser=8
+RUN B E8 g=2 seed=2 p=2147483629 dim=248 dims=2,3,5,8,14,23,41,71,127,226,248 W=2,3,5,8,14,23,41,71,127,226,248 verdict=YES checks=jacobi3,killing_rank=248,centraliser=8
+UNIT E8_g2 alg=E8 g=2 dim=248 runs=8 of 8 codes=AB all_runs_equal=True
+W E8_g2 = 2,3,5,8,14,23,41,71,127,226,248
+LOWER E8_g2 = 2,3,5,8,14,23,41,71,127,226,248
+PRED E8_g2 = YES
+UNDECIDED E8_g2 = 0
+ALL DONE

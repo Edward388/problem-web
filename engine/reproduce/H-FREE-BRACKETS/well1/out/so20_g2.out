@@ -1,0 +1,14 @@
+RUN A so20 g=2 seed=1 p=2147483647 dim=190 dims=2,3,5,8,14,23,41,71,127,190 W=2,3,5,8,14,23,41,71,127,190 verdict=YES checks=closure
+RUN A so20 g=2 seed=1 p=2147483629 dim=190 dims=2,3,5,8,14,23,41,71,127,190 W=2,3,5,8,14,23,41,71,127,190 verdict=YES checks=closure
+RUN A so20 g=2 seed=2 p=2147483647 dim=190 dims=2,3,5,8,14,23,41,71,127,190 W=2,3,5,8,14,23,41,71,127,190 verdict=YES checks=closure
+RUN A so20 g=2 seed=2 p=2147483629 dim=190 dims=2,3,5,8,14,23,41,71,127,190 W=2,3,5,8,14,23,41,71,127,190 verdict=YES checks=closure
+RUN B so20 g=2 seed=1 p=2147483647 dim=190 dims=2,3,5,8,14,23,41,71,127,190 W=2,3,5,8,14,23,41,71,127,190 verdict=YES checks=jacobi3
+RUN B so20 g=2 seed=1 p=2147483629 dim=190 dims=2,3,5,8,14,23,41,71,127,190 W=2,3,5,8,14,23,41,71,127,190 verdict=YES checks=jacobi3
+RUN B so20 g=2 seed=2 p=2147483647 dim=190 dims=2,3,5,8,14,23,41,71,127,190 W=2,3,5,8,14,23,41,71,127,190 verdict=YES checks=jacobi3
+RUN B so20 g=2 seed=2 p=2147483629 dim=190 dims=2,3,5,8,14,23,41,71,127,190 W=2,3,5,8,14,23,41,71,127,190 verdict=YES checks=jacobi3
+UNIT so20_g2 alg=so20 g=2 dim=190 runs=8 of 8 codes=AB all_runs_equal=True
+W so20_g2 = 2,3,5,8,14,23,41,71,127,190
+LOWER so20_g2 = 2,3,5,8,14,23,41,71,127,190
+PRED so20_g2 = YES
+UNDECIDED so20_g2 = 0
+ALL DONE

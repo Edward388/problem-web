@@ -1,0 +1,14 @@
+RUN A sl12 g=4 seed=1 p=2147483647 dim=143 dims=4,10,30,90,143 W=4,10,30,90,143 verdict=YES checks=closure
+RUN A sl12 g=4 seed=1 p=2147483629 dim=143 dims=4,10,30,90,143 W=4,10,30,90,143 verdict=YES checks=closure
+RUN A sl12 g=4 seed=2 p=2147483647 dim=143 dims=4,10,30,90,143 W=4,10,30,90,143 verdict=YES checks=closure
+RUN A sl12 g=4 seed=2 p=2147483629 dim=143 dims=4,10,30,90,143 W=4,10,30,90,143 verdict=YES checks=closure
+RUN B sl12 g=4 seed=1 p=2147483647 dim=143 dims=4,10,30,90,143 W=4,10,30,90,143 verdict=YES checks=jacobi3
+RUN B sl12 g=4 seed=1 p=2147483629 dim=143 dims=4,10,30,90,143 W=4,10,30,90,143 verdict=YES checks=jacobi3
+RUN B sl12 g=4 seed=2 p=2147483647 dim=143 dims=4,10,30,90,143 W=4,10,30,90,143 verdict=YES checks=jacobi3
+RUN B sl12 g=4 seed=2 p=2147483629 dim=143 dims=4,10,30,90,143 W=4,10,30,90,143 verdict=YES checks=jacobi3
+UNIT sl12_g4 alg=sl12 g=4 dim=143 runs=8 of 8 codes=AB all_runs_equal=True
+W sl12_g4 = 4,10,30,90,143
+LOWER sl12_g4 = 4,10,30,90,143
+PRED sl12_g4 = YES
+UNDECIDED sl12_g4 = 0
+ALL DONE

@@ -1,0 +1,10 @@
+RUN A E6gap g=2 seed=1 p=2147483647 dim=78 dims=2,3,5,8,14,23,41,71,78 W=2,3,5,8,14,23,41,71,78 verdict=YES checks=jacobi3,antisym,centraliser=6
+RUN A E6gap g=2 seed=1 p=2147483629 dim=78 dims=2,3,5,8,14,23,41,71,78 W=2,3,5,8,14,23,41,71,78 verdict=YES checks=jacobi3,antisym,centraliser=6
+RUN A E6gap g=2 seed=2 p=2147483647 dim=78 dims=2,3,5,8,14,23,41,71,78 W=2,3,5,8,14,23,41,71,78 verdict=YES checks=jacobi3,antisym,centraliser=6
+RUN A E6gap g=2 seed=2 p=2147483629 dim=78 dims=2,3,5,8,14,23,41,71,78 W=2,3,5,8,14,23,41,71,78 verdict=YES checks=jacobi3,antisym,centraliser=6
+UNIT E6gap_g2 alg=E6gap g=2 dim=78 runs=4 of 4 codes=A all_runs_equal=True
+W E6gap_g2 = 2,3,5,8,14,23,41,71,78
+LOWER E6gap_g2 = 2,3,5,8,14,23,41,71,78
+PRED E6gap_g2 = YES
+UNDECIDED E6gap_g2 = 0
+ALL DONE

@@ -1,0 +1,14 @@
+RUN A sl37 g=3 seed=1 p=2147483647 dim=1368 dims=3,6,14,32,80,196,508,1318,1368 W=3,6,14,32,80,196,508,1318,1368 verdict=YES checks=closure
+RUN A sl37 g=3 seed=1 p=2147483629 dim=1368 dims=3,6,14,32,80,196,508,1318,1368 W=3,6,14,32,80,196,508,1318,1368 verdict=YES checks=closure
+RUN A sl37 g=3 seed=2 p=2147483647 dim=1368 dims=3,6,14,32,80,196,508,1318,1368 W=3,6,14,32,80,196,508,1318,1368 verdict=YES checks=closure
+RUN A sl37 g=3 seed=2 p=2147483629 dim=1368 dims=3,6,14,32,80,196,508,1318,1368 W=3,6,14,32,80,196,508,1318,1368 verdict=YES checks=closure
+RUN B sl37 g=3 seed=1 p=2147483647 dim=1368 dims=3,6,14,32,80,196,508,1318,1368 W=3,6,14,32,80,196,508,1318,1368 verdict=YES checks=jacobi3
+RUN B sl37 g=3 seed=1 p=2147483629 dim=1368 dims=3,6,14,32,80,196,508,1318,1368 W=3,6,14,32,80,196,508,1318,1368 verdict=YES checks=jacobi3
+RUN B sl37 g=3 seed=2 p=2147483647 dim=1368 dims=3,6,14,32,80,196,508,1318,1368 W=3,6,14,32,80,196,508,1318,1368 verdict=YES checks=jacobi3
+RUN B sl37 g=3 seed=2 p=2147483629 dim=1368 dims=3,6,14,32,80,196,508,1318,1368 W=3,6,14,32,80,196,508,1318,1368 verdict=YES checks=jacobi3
+UNIT sl37_g3 alg=sl37 g=3 dim=1368 runs=8 of 8 codes=AB all_runs_equal=True
+W sl37_g3 = 3,6,14,32,80,196,508,1318,1368
+LOWER sl37_g3 = 3,6,14,32,80,196,508,1318,1368
+PRED sl37_g3 = YES
+UNDECIDED sl37_g3 = 0
+ALL DONE

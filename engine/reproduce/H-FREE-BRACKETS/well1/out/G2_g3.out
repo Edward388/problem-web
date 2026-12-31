@@ -1,0 +1,14 @@
+RUN A G2 g=3 seed=1 p=2147483647 dim=14 dims=3,6,14 W=3,6,14 verdict=YES checks=closure
+RUN A G2 g=3 seed=1 p=2147483629 dim=14 dims=3,6,14 W=3,6,14 verdict=YES checks=closure
+RUN A G2 g=3 seed=2 p=2147483647 dim=14 dims=3,6,14 W=3,6,14 verdict=YES checks=closure
+RUN A G2 g=3 seed=2 p=2147483629 dim=14 dims=3,6,14 W=3,6,14 verdict=YES checks=closure
+RUN B G2 g=3 seed=1 p=2147483647 dim=14 dims=3,6,14 W=3,6,14 verdict=YES checks=jacobi3
+RUN B G2 g=3 seed=1 p=2147483629 dim=14 dims=3,6,14 W=3,6,14 verdict=YES checks=jacobi3
+RUN B G2 g=3 seed=2 p=2147483647 dim=14 dims=3,6,14 W=3,6,14 verdict=YES checks=jacobi3
+RUN B G2 g=3 seed=2 p=2147483629 dim=14 dims=3,6,14 W=3,6,14 verdict=YES checks=jacobi3
+UNIT G2_g3 alg=G2 g=3 dim=14 runs=8 of 8 codes=AB all_runs_equal=True
+W G2_g3 = 3,6,14
+LOWER G2_g3 = 3,6,14
+PRED G2_g3 = YES
+UNDECIDED G2_g3 = 0
+ALL DONE

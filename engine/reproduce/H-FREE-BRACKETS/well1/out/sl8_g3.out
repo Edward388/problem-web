@@ -1,0 +1,14 @@
+RUN A sl8 g=3 seed=1 p=2147483647 dim=63 dims=3,6,14,32,63 W=3,6,14,32,63 verdict=YES checks=closure
+RUN A sl8 g=3 seed=1 p=2147483629 dim=63 dims=3,6,14,32,63 W=3,6,14,32,63 verdict=YES checks=closure
+RUN A sl8 g=3 seed=2 p=2147483647 dim=63 dims=3,6,14,32,63 W=3,6,14,32,63 verdict=YES checks=closure
+RUN A sl8 g=3 seed=2 p=2147483629 dim=63 dims=3,6,14,32,63 W=3,6,14,32,63 verdict=YES checks=closure
+RUN B sl8 g=3 seed=1 p=2147483647 dim=63 dims=3,6,14,32,63 W=3,6,14,32,63 verdict=YES checks=jacobi3
+RUN B sl8 g=3 seed=1 p=2147483629 dim=63 dims=3,6,14,32,63 W=3,6,14,32,63 verdict=YES checks=jacobi3
+RUN B sl8 g=3 seed=2 p=2147483647 dim=63 dims=3,6,14,32,63 W=3,6,14,32,63 verdict=YES checks=jacobi3
+RUN B sl8 g=3 seed=2 p=2147483629 dim=63 dims=3,6,14,32,63 W=3,6,14,32,63 verdict=YES checks=jacobi3
+UNIT sl8_g3 alg=sl8 g=3 dim=63 runs=8 of 8 codes=AB all_runs_equal=True
+W sl8_g3 = 3,6,14,32,63
+LOWER sl8_g3 = 3,6,14,32,63
+PRED sl8_g3 = YES
+UNDECIDED sl8_g3 = 0
+ALL DONE

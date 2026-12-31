@@ -1,0 +1,329 @@
+PRED E6_g2 = YES
+PRED E6_g3 = YES
+PRED E6_g4 = YES
+PRED E6gap_g2 = YES
+PRED E7_g2 = YES
+PRED E7_g3 = YES
+PRED E7_g4 = YES
+PRED E7gap_g2 = YES
+PRED E8_g2 = YES
+PRED E8_g3 = YES
+PRED E8_g4 = YES
+PRED F4_g3 = YES
+PRED F4_g4 = YES
+PRED G2_g3 = YES
+PRED G2_g4 = YES
+PRED sl10_g3 = YES
+PRED sl10_g4 = YES
+PRED sl11_g3 = YES
+PRED sl11_g4 = YES
+PRED sl12_g3 = YES
+PRED sl12_g4 = YES
+PRED sl13_g3 = YES
+PRED sl13_g4 = YES
+PRED sl14_g3 = YES
+PRED sl14_g4 = YES
+PRED sl15_g3 = YES
+PRED sl15_g4 = YES
+PRED sl16_g3 = YES
+PRED sl16_g4 = YES
+PRED sl17_g3 = YES
+PRED sl17_g4 = YES
+PRED sl18_g3 = YES
+PRED sl18_g4 = YES
+PRED sl19_g3 = YES
+PRED sl19_g4 = YES
+PRED sl20_g3 = YES
+PRED sl20_g4 = YES
+PRED sl21_g3 = YES
+PRED sl21_g4 = YES
+PRED sl22_g3 = YES
+PRED sl22_g4 = YES
+PRED sl23_g3 = YES
+PRED sl23_g4 = YES
+PRED sl24_g3 = YES
+PRED sl24_g4 = YES
+PRED sl25_g3 = YES
+PRED sl25_g4 = YES
+PRED sl26_g3 = YES
+PRED sl26_g4 = YES
+PRED sl27_g3 = YES
+PRED sl27_g4 = YES
+PRED sl28_g3 = YES
+PRED sl28_g4 = YES
+PRED sl29_g3 = YES
+PRED sl29_g4 = YES
+PRED sl30_g3 = YES
+PRED sl30_g4 = YES
+PRED sl31_g2 = YES
+PRED sl31_g3 = YES
+PRED sl31_g4 = YES
+PRED sl32_g2 = YES
+PRED sl32_g3 = YES
+PRED sl32_g4 = YES
+PRED sl33_g2 = YES
+PRED sl33_g3 = YES
+PRED sl33_g4 = YES
+PRED sl34_g2 = YES
+PRED sl34_g3 = YES
+PRED sl34_g4 = YES
+PRED sl35_g2 = YES
+PRED sl35_g3 = YES
+PRED sl35_g4 = YES
+PRED sl36_g2 = YES
+PRED sl36_g3 = YES
+PRED sl36_g4 = YES
+PRED sl37_g2 = YES
+PRED sl37_g3 = YES
+PRED sl37_g4 = YES
+PRED sl38_g2 = YES
+PRED sl38_g3 = YES
+PRED sl38_g4 = YES
+PRED sl39_g2 = YES
+PRED sl39_g3 = YES
+PRED sl39_g4 = YES
+PRED sl3_g3 = YES
+PRED sl3_g4 = YES
+PRED sl40_g2 = YES
+PRED sl40_g3 = YES
+PRED sl40_g4 = YES
+PRED sl4_g3 = YES
+PRED sl4_g4 = YES
+PRED sl5_g3 = YES
+PRED sl5_g4 = YES
+PRED sl6_g3 = YES
+PRED sl6_g4 = YES
+PRED sl7_g3 = YES
+PRED sl7_g4 = YES
+PRED sl8_g3 = YES
+PRED sl8_g4 = YES
+PRED sl9_g3 = YES
+PRED sl9_g4 = YES
+PRED so10_g3 = YES
+PRED so10_g4 = YES
+PRED so11_g3 = YES
+PRED so11_g4 = YES
+PRED so12_g3 = YES
+PRED so12_g4 = YES
+PRED so13_g2 = YES
+PRED so13_g3 = YES
+PRED so13_g4 = YES
+PRED so14_g2 = YES
+PRED so14_g3 = YES
+PRED so14_g4 = YES
+PRED so15_g2 = YES
+PRED so15_g3 = YES
+PRED so15_g4 = YES
+PRED so16_g2 = YES
+PRED so16_g3 = YES
+PRED so16_g4 = YES
+PRED so17_g2 = YES
+PRED so17_g3 = YES
+PRED so17_g4 = YES
+PRED so18_g2 = YES
+PRED so18_g3 = YES
+PRED so18_g4 = YES
+PRED so19_g2 = YES
+PRED so19_g3 = YES
+PRED so19_g4 = YES
+PRED so20_g2 = YES
+PRED so20_g3 = YES
+PRED so20_g4 = YES
+PRED so5_g3 = YES
+PRED so5_g4 = YES
+PRED so7_g3 = YES
+PRED so7_g4 = YES
+PRED so8_g3 = YES
+PRED so8_g4 = YES
+PRED so9_g3 = YES
+PRED so9_g4 = YES
+PRED sp10_g2 = YES
+PRED sp10_g3 = YES
+PRED sp10_g4 = YES
+PRED sp12_g2 = YES
+PRED sp12_g3 = YES
+PRED sp12_g4 = YES
+PRED sp14_g2 = YES
+PRED sp14_g3 = YES
+PRED sp14_g4 = YES
+PRED sp16_g2 = YES
+PRED sp16_g3 = YES
+PRED sp16_g4 = YES
+PRED sp18_g2 = YES
+PRED sp18_g3 = YES
+PRED sp18_g4 = YES
+PRED sp20_g2 = YES
+PRED sp20_g3 = YES
+PRED sp20_g4 = YES
+PRED sp6_g3 = YES
+PRED sp6_g4 = YES
+PRED sp8_g3 = YES
+PRED sp8_g4 = YES
+E6_g2        g=2 dim=78    YES       gate=True values=2,3,5,8,14,23,41,71,78
+E6_g3        g=3 dim=78    YES       gate=True values=3,6,14,32,78
+E6_g4        g=4 dim=78    YES       gate=True values=4,10,30,78
+E6gap_g2     g=2 dim=78    YES       gate=True values=2,3,5,8,14,23,41,71,78
+E7_g2        g=2 dim=133   YES       gate=True values=2,3,5,8,14,23,41,71,127,133
+E7_g3        g=3 dim=133   YES       gate=True values=3,6,14,32,80,133
+E7_g4        g=4 dim=133   YES       gate=True values=4,10,30,90,133
+E7gap_g2     g=2 dim=133   YES       gate=True values=2,3,5,8,14,23,41,71,127,133
+E8_g2        g=2 dim=248   YES       gate=True values=2,3,5,8,14,23,41,71,127,226,248
+E8_g3        g=3 dim=248   YES       gate=True values=3,6,14,32,80,196,248
+E8_g4        g=4 dim=248   YES       gate=True values=4,10,30,90,248
+F4_g3        g=3 dim=52    YES       gate=True values=3,6,14,32,52
+F4_g4        g=4 dim=52    YES       gate=True values=4,10,30,52
+G2_g3        g=3 dim=14    YES       gate=True values=3,6,14
+G2_g4        g=4 dim=14    YES       gate=True values=4,10,14
+sl10_g3      g=3 dim=99    YES       gate=True values=3,6,14,32,80,99
+sl10_g4      g=4 dim=99    YES       gate=True values=4,10,30,90,99
+sl11_g3      g=3 dim=120   YES       gate=True values=3,6,14,32,80,120
+sl11_g4      g=4 dim=120   YES       gate=True values=4,10,30,90,120
+sl12_g3      g=3 dim=143   YES       gate=True values=3,6,14,32,80,143
+sl12_g4      g=4 dim=143   YES       gate=True values=4,10,30,90,143
+sl13_g3      g=3 dim=168   YES       gate=True values=3,6,14,32,80,168
+sl13_g4      g=4 dim=168   YES       gate=True values=4,10,30,90,168
+sl14_g3      g=3 dim=195   YES       gate=True values=3,6,14,32,80,195
+sl14_g4      g=4 dim=195   YES       gate=True values=4,10,30,90,195
+sl15_g3      g=3 dim=224   YES       gate=True values=3,6,14,32,80,196,224
+sl15_g4      g=4 dim=224   YES       gate=True values=4,10,30,90,224
+sl16_g3      g=3 dim=255   YES       gate=True values=3,6,14,32,80,196,255
+sl16_g4      g=4 dim=255   YES       gate=True values=4,10,30,90,255
+sl17_g3      g=3 dim=288   YES       gate=True values=3,6,14,32,80,196,288
+sl17_g4      g=4 dim=288   YES       gate=True values=4,10,30,90,288
+sl18_g3      g=3 dim=323   YES       gate=True values=3,6,14,32,80,196,323
+sl18_g4      g=4 dim=323   YES       gate=True values=4,10,30,90,294,323
+sl19_g3      g=3 dim=360   YES       gate=True values=3,6,14,32,80,196,360
+sl19_g4      g=4 dim=360   YES       gate=True values=4,10,30,90,294,360
+sl20_g3      g=3 dim=399   YES       gate=True values=3,6,14,32,80,196,399
+sl20_g4      g=4 dim=399   YES       gate=True values=4,10,30,90,294,399
+sl21_g3      g=3 dim=440   YES       gate=True values=3,6,14,32,80,196,440
+sl21_g4      g=4 dim=440   YES       gate=True values=4,10,30,90,294,440
+sl22_g3      g=3 dim=483   YES       gate=True values=3,6,14,32,80,196,483
+sl22_g4      g=4 dim=483   YES       gate=True values=4,10,30,90,294,483
+sl23_g3      g=3 dim=528   YES       gate=True values=3,6,14,32,80,196,508,528
+sl23_g4      g=4 dim=528   YES       gate=True values=4,10,30,90,294,528
+sl24_g3      g=3 dim=575   YES       gate=True values=3,6,14,32,80,196,508,575
+sl24_g4      g=4 dim=575   YES       gate=True values=4,10,30,90,294,575
+sl25_g3      g=3 dim=624   YES       gate=True values=3,6,14,32,80,196,508,624
+sl25_g4      g=4 dim=624   YES       gate=True values=4,10,30,90,294,624
+sl26_g3      g=3 dim=675   YES       gate=True values=3,6,14,32,80,196,508,675
+sl26_g4      g=4 dim=675   YES       gate=True values=4,10,30,90,294,675
+sl27_g3      g=3 dim=728   YES       gate=True values=3,6,14,32,80,196,508,728
+sl27_g4      g=4 dim=728   YES       gate=True values=4,10,30,90,294,728
+sl28_g3      g=3 dim=783   YES       gate=True values=3,6,14,32,80,196,508,783
+sl28_g4      g=4 dim=783   YES       gate=True values=4,10,30,90,294,783
+sl29_g3      g=3 dim=840   YES       gate=True values=3,6,14,32,80,196,508,840
+sl29_g4      g=4 dim=840   YES       gate=True values=4,10,30,90,294,840
+sl30_g3      g=3 dim=899   YES       gate=True values=3,6,14,32,80,196,508,899
+sl30_g4      g=4 dim=899   YES       gate=True values=4,10,30,90,294,899
+sl31_g2      g=2 dim=960   YES       gate=True values=2,3,5,8,14,23,41,71,127,226,412,747,960
+sl31_g3      g=3 dim=960   YES       gate=True values=3,6,14,32,80,196,508,960
+sl31_g4      g=4 dim=960   YES       gate=True values=4,10,30,90,294,960
+sl32_g2      g=2 dim=1023  YES       gate=True values=2,3,5,8,14,23,41,71,127,226,412,747,1023
+sl32_g3      g=3 dim=1023  YES       gate=True values=3,6,14,32,80,196,508,1023
+sl32_g4      g=4 dim=1023  YES       gate=True values=4,10,30,90,294,964,1023
+sl33_g2      g=2 dim=1088  YES       gate=True values=2,3,5,8,14,23,41,71,127,226,412,747,1088
+sl33_g3      g=3 dim=1088  YES       gate=True values=3,6,14,32,80,196,508,1088
+sl33_g4      g=4 dim=1088  YES       gate=True values=4,10,30,90,294,964,1088
+sl34_g2      g=2 dim=1155  YES       gate=True values=2,3,5,8,14,23,41,71,127,226,412,747,1155
+sl34_g3      g=3 dim=1155  YES       gate=True values=3,6,14,32,80,196,508,1155
+sl34_g4      g=4 dim=1155  YES       gate=True values=4,10,30,90,294,964,1155
+sl35_g2      g=2 dim=1224  YES       gate=True values=2,3,5,8,14,23,41,71,127,226,412,747,1224
+sl35_g3      g=3 dim=1224  YES       gate=True values=3,6,14,32,80,196,508,1224
+sl35_g4      g=4 dim=1224  YES       gate=True values=4,10,30,90,294,964,1224
+sl36_g2      g=2 dim=1295  YES       gate=True values=2,3,5,8,14,23,41,71,127,226,412,747,1295
+sl36_g3      g=3 dim=1295  YES       gate=True values=3,6,14,32,80,196,508,1295
+sl36_g4      g=4 dim=1295  YES       gate=True values=4,10,30,90,294,964,1295
+sl37_g2      g=2 dim=1368  YES       gate=True values=2,3,5,8,14,23,41,71,127,226,412,747,1368
+sl37_g3      g=3 dim=1368  YES       gate=True values=3,6,14,32,80,196,508,1318,1368
+sl37_g4      g=4 dim=1368  YES       gate=True values=4,10,30,90,294,964,1368
+sl38_g2      g=2 dim=1443  YES       gate=True values=2,3,5,8,14,23,41,71,127,226,412,747,1377,1443
+sl38_g3      g=3 dim=1443  YES       gate=True values=3,6,14,32,80,196,508,1318,1443
+sl38_g4      g=4 dim=1443  YES       gate=True values=4,10,30,90,294,964,1443
+sl39_g2      g=2 dim=1520  YES       gate=True values=2,3,5,8,14,23,41,71,127,226,412,747,1377,1520
+sl39_g3      g=3 dim=1520  YES       gate=True values=3,6,14,32,80,196,508,1318,1520
+sl39_g4      g=4 dim=1520  YES       gate=True values=4,10,30,90,294,964,1520
+sl3_g3       g=3 dim=8     YES       gate=True values=3,6,8
+sl3_g4       g=4 dim=8     YES       gate=True values=4,8
+sl40_g2      g=2 dim=1599  YES       gate=True values=2,3,5,8,14,23,41,71,127,226,412,747,1377,1599
+sl40_g3      g=3 dim=1599  YES       gate=True values=3,6,14,32,80,196,508,1318,1599
+sl40_g4      g=4 dim=1599  YES       gate=True values=4,10,30,90,294,964,1599
+sl4_g3       g=3 dim=15    YES       gate=True values=3,6,14,15
+sl4_g4       g=4 dim=15    YES       gate=True values=4,10,15
+sl5_g3       g=3 dim=24    YES       gate=True values=3,6,14,24
+sl5_g4       g=4 dim=24    YES       gate=True values=4,10,24
+sl6_g3       g=3 dim=35    YES       gate=True values=3,6,14,32,35
+sl6_g4       g=4 dim=35    YES       gate=True values=4,10,30,35
+sl7_g3       g=3 dim=48    YES       gate=True values=3,6,14,32,48
+sl7_g4       g=4 dim=48    YES       gate=True values=4,10,30,48
+sl8_g3       g=3 dim=63    YES       gate=True values=3,6,14,32,63
+sl8_g4       g=4 dim=63    YES       gate=True values=4,10,30,63
+sl9_g3       g=3 dim=80    YES       gate=True values=3,6,14,32,80
+sl9_g4       g=4 dim=80    YES       gate=True values=4,10,30,80
+so10_g3      g=3 dim=45    YES       gate=True values=3,6,14,32,45
+so10_g4      g=4 dim=45    YES       gate=True values=4,10,30,45
+so11_g3      g=3 dim=55    YES       gate=True values=3,6,14,32,55
+so11_g4      g=4 dim=55    YES       gate=True values=4,10,30,55
+so12_g3      g=3 dim=66    YES       gate=True values=3,6,14,32,66
+so12_g4      g=4 dim=66    YES       gate=True values=4,10,30,66
+so13_g2      g=2 dim=78    YES       gate=True values=2,3,5,8,14,23,41,71,78
+so13_g3      g=3 dim=78    YES       gate=True values=3,6,14,32,78
+so13_g4      g=4 dim=78    YES       gate=True values=4,10,30,78
+so14_g2      g=2 dim=91    YES       gate=True values=2,3,5,8,14,23,41,71,91
+so14_g3      g=3 dim=91    YES       gate=True values=3,6,14,32,80,91
+so14_g4      g=4 dim=91    YES       gate=True values=4,10,30,90,91
+so15_g2      g=2 dim=105   YES       gate=True values=2,3,5,8,14,23,41,71,105
+so15_g3      g=3 dim=105   YES       gate=True values=3,6,14,32,80,105
+so15_g4      g=4 dim=105   YES       gate=True values=4,10,30,90,105
+so16_g2      g=2 dim=120   YES       gate=True values=2,3,5,8,14,23,41,71,120
+so16_g3      g=3 dim=120   YES       gate=True values=3,6,14,32,80,120
+so16_g4      g=4 dim=120   YES       gate=True values=4,10,30,90,120
+so17_g2      g=2 dim=136   YES       gate=True values=2,3,5,8,14,23,41,71,127,136
+so17_g3      g=3 dim=136   YES       gate=True values=3,6,14,32,80,136
+so17_g4      g=4 dim=136   YES       gate=True values=4,10,30,90,136
+so18_g2      g=2 dim=153   YES       gate=True values=2,3,5,8,14,23,41,71,127,153
+so18_g3      g=3 dim=153   YES       gate=True values=3,6,14,32,80,153
+so18_g4      g=4 dim=153   YES       gate=True values=4,10,30,90,153
+so19_g2      g=2 dim=171   YES       gate=True values=2,3,5,8,14,23,41,71,127,171
+so19_g3      g=3 dim=171   YES       gate=True values=3,6,14,32,80,171
+so19_g4      g=4 dim=171   YES       gate=True values=4,10,30,90,171
+so20_g2      g=2 dim=190   YES       gate=True values=2,3,5,8,14,23,41,71,127,190
+so20_g3      g=3 dim=190   YES       gate=True values=3,6,14,32,80,190
+so20_g4      g=4 dim=190   YES       gate=True values=4,10,30,90,190
+so5_g3       g=3 dim=10    YES       gate=True values=3,6,10
+so5_g4       g=4 dim=10    YES       gate=True values=4,10
+so7_g3       g=3 dim=21    YES       gate=True values=3,6,14,21
+so7_g4       g=4 dim=21    YES       gate=True values=4,10,21
+so8_g3       g=3 dim=28    YES       gate=True values=3,6,14,28
+so8_g4       g=4 dim=28    YES       gate=True values=4,10,28
+so9_g3       g=3 dim=36    YES       gate=True values=3,6,14,32,36
+so9_g4       g=4 dim=36    YES       gate=True values=4,10,30,36
+sp10_g2      g=2 dim=55    YES       gate=True values=2,3,5,8,14,23,41,55
+sp10_g3      g=3 dim=55    YES       gate=True values=3,6,14,32,55
+sp10_g4      g=4 dim=55    YES       gate=True values=4,10,30,55
+sp12_g2      g=2 dim=78    YES       gate=True values=2,3,5,8,14,23,41,71,78
+sp12_g3      g=3 dim=78    YES       gate=True values=3,6,14,32,78
+sp12_g4      g=4 dim=78    YES       gate=True values=4,10,30,78
+sp14_g2      g=2 dim=105   YES       gate=True values=2,3,5,8,14,23,41,71,105
+sp14_g3      g=3 dim=105   YES       gate=True values=3,6,14,32,80,105
+sp14_g4      g=4 dim=105   YES       gate=True values=4,10,30,90,105
+sp16_g2      g=2 dim=136   YES       gate=True values=2,3,5,8,14,23,41,71,127,136
+sp16_g3      g=3 dim=136   YES       gate=True values=3,6,14,32,80,136
+sp16_g4      g=4 dim=136   YES       gate=True values=4,10,30,90,136
+sp18_g2      g=2 dim=171   YES       gate=True values=2,3,5,8,14,23,41,71,127,171
+sp18_g3      g=3 dim=171   YES       gate=True values=3,6,14,32,80,171
+sp18_g4      g=4 dim=171   YES       gate=True values=4,10,30,90,171
+sp20_g2      g=2 dim=210   YES       gate=True values=2,3,5,8,14,23,41,71,127,210
+sp20_g3      g=3 dim=210   YES       gate=True values=3,6,14,32,80,196,210
+sp20_g4      g=4 dim=210   YES       gate=True values=4,10,30,90,210
+sp6_g3       g=3 dim=21    YES       gate=True values=3,6,14,21
+sp6_g4       g=4 dim=21    YES       gate=True values=4,10,21
+sp8_g3       g=3 dim=36    YES       gate=True values=3,6,14,32,36
+sp8_g4       g=4 dim=36    YES       gate=True values=4,10,30,36
+COUNT g=2 yes 29 / no 0 / undecided 0
+COUNT g=3 yes 66 / no 0 / undecided 0
+COUNT g=4 yes 66 / no 0 / undecided 0
+COUNT total yes 161 / no 0 / undecided 0 (units 161)
+UNITS where some run fell below the maximum (seed/prime/code disagreement): none
+PRED ALL = yes=161,no=0,undecided=0
+UNDECIDED total = 0

@@ -1,0 +1,14 @@
+RUN A sl26 g=4 seed=1 p=2147483647 dim=675 dims=4,10,30,90,294,675 W=4,10,30,90,294,675 verdict=YES checks=closure
+RUN A sl26 g=4 seed=1 p=2147483629 dim=675 dims=4,10,30,90,294,675 W=4,10,30,90,294,675 verdict=YES checks=closure
+RUN A sl26 g=4 seed=2 p=2147483647 dim=675 dims=4,10,30,90,294,675 W=4,10,30,90,294,675 verdict=YES checks=closure
+RUN A sl26 g=4 seed=2 p=2147483629 dim=675 dims=4,10,30,90,294,675 W=4,10,30,90,294,675 verdict=YES checks=closure
+RUN B sl26 g=4 seed=1 p=2147483647 dim=675 dims=4,10,30,90,294,675 W=4,10,30,90,294,675 verdict=YES checks=jacobi3
+RUN B sl26 g=4 seed=1 p=2147483629 dim=675 dims=4,10,30,90,294,675 W=4,10,30,90,294,675 verdict=YES checks=jacobi3
+RUN B sl26 g=4 seed=2 p=2147483647 dim=675 dims=4,10,30,90,294,675 W=4,10,30,90,294,675 verdict=YES checks=jacobi3
+RUN B sl26 g=4 seed=2 p=2147483629 dim=675 dims=4,10,30,90,294,675 W=4,10,30,90,294,675 verdict=YES checks=jacobi3
+UNIT sl26_g4 alg=sl26 g=4 dim=675 runs=8 of 8 codes=AB all_runs_equal=True
+W sl26_g4 = 4,10,30,90,294,675
+LOWER sl26_g4 = 4,10,30,90,294,675
+PRED sl26_g4 = YES
+UNDECIDED sl26_g4 = 0
+ALL DONE

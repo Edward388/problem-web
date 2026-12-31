@@ -1,0 +1,14 @@
+RUN A sp10 g=3 seed=1 p=2147483647 dim=55 dims=3,6,14,32,55 W=3,6,14,32,55 verdict=YES checks=closure
+RUN A sp10 g=3 seed=1 p=2147483629 dim=55 dims=3,6,14,32,55 W=3,6,14,32,55 verdict=YES checks=closure
+RUN A sp10 g=3 seed=2 p=2147483647 dim=55 dims=3,6,14,32,55 W=3,6,14,32,55 verdict=YES checks=closure
+RUN A sp10 g=3 seed=2 p=2147483629 dim=55 dims=3,6,14,32,55 W=3,6,14,32,55 verdict=YES checks=closure
+RUN B sp10 g=3 seed=1 p=2147483647 dim=55 dims=3,6,14,32,55 W=3,6,14,32,55 verdict=YES checks=jacobi3
+RUN B sp10 g=3 seed=1 p=2147483629 dim=55 dims=3,6,14,32,55 W=3,6,14,32,55 verdict=YES checks=jacobi3
+RUN B sp10 g=3 seed=2 p=2147483647 dim=55 dims=3,6,14,32,55 W=3,6,14,32,55 verdict=YES checks=jacobi3
+RUN B sp10 g=3 seed=2 p=2147483629 dim=55 dims=3,6,14,32,55 W=3,6,14,32,55 verdict=YES checks=jacobi3
+UNIT sp10_g3 alg=sp10 g=3 dim=55 runs=8 of 8 codes=AB all_runs_equal=True
+W sp10_g3 = 3,6,14,32,55
+LOWER sp10_g3 = 3,6,14,32,55
+PRED sp10_g3 = YES
+UNDECIDED sp10_g3 = 0
+ALL DONE

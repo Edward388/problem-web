@@ -43,6 +43,44 @@ undecided.
 
 ## Range checked (for this candidate)
 
-g = 2: sl_n for n <= 30 (n = 23..30 with the earlier two-code computation of the engine, not with this script),
-so_n for n <= 12, sp_2m for m <= 4, G2, F4. g = 3: sl_n for n <= 7. Not checked: E6, E7, E8; so_n for n >= 13;
-sp_2m for m >= 5; sl_n for n >= 31; g >= 3 beyond sl_7; g >= 4 beyond the trivial cases.
+g = 2: sl_n for n <= 40 (n = 23..30 with the earlier two-code computation of the engine, n = 31..40 in `well1/`), so_n
+for n <= 20, sp_2m for m <= 10, G2, F4, E6, E7, E8. g = 3 and g = 4: sl_n for n <= 40, so_5, so_n for n = 7..20, sp_2m
+for m <= 10, G2, F4, E6, E7, E8. Not checked: sl_n for n >= 41, so_n for n >= 21, sp_2m for m >= 11; g >= 5 beyond the
+trivial cases.
+
+## Well step 1 (2026-12-31): exceptional types, larger ranks, g = 3 and g = 4 (folder `well1/`)
+
+Two further independent codes (Python 3 with numpy). Code A (`fbw_codeA.py`): matrix realisations (sl, so, sp as
+matrices; G2, F4 as derivation algebras; E6 in gl(27) and E7 in gl(56) from Chevalley generators of the minuscule
+modules, Chevalley-Serre relations checked exactly over Z in every run; E8 from the structure constants of GAP 4
+`SimpleLieAlgebra("E", 8, Rationals)`, exported by `gapsc.g`). Code B (`fbw_codeB.py`): abstract structure constants
+and ad-matrices (sl, so, sp from explicit integer formulas; G2, F4 from the 3-form and cubic-norm stabilisers; E6, E7, E8
+by the Frenkel-Kac construction from the root lattice, no GAP). `fb_codeA.py`, `fb_codeB.py`, `fb3_codeB.py` are the
+earlier codes they import; `fbw_common.py` holds the Witt numbers; `fbw_judge.py` applies the decision rule.
+
+Run (one run = one algebra, one g, one random point, one prime; prints a `RUN` line with the dimensions per L, the
+Witt values W and `verdict=YES` or `verdict=DEF`):
+
+    cd well1
+    python3 -I fbw_codeA.py E6 2 1 2147483647           # code A: <algebra> <g> <seed> <prime>
+    python3 -I fbw_codeB.py E8 2 1 2147483647           # code B (Frenkel-Kac E8, no GAP)
+    python3 -I fbw_codeB.py sl40 4 2 2147483629         # largest unit (tens of minutes per run)
+    mkdir sc && { echo 'SCDIR := "sc";'; cat gapsc.g; } | gap -q -b   # optional: export E6, E7, E8 constants (GAP 4)
+    python3 -I fbw_codeA.py E8 2 1 2147483647 sc        # code A for E8 reads sc/E8.sc
+    python3 -I fbw_judge.py all out                     # recount the stored outputs
+
+Algebra names: `sl<n>`, `so<n>`, `sp<2m>`, `G2`, `F4`, `E6`, `E7`, `E8`. Each unit was run 8 times (codes A and B,
+seeds 1 and 2, primes 2147483647 and 2147483629; the cross-check units E6gap, E7gap use code A with GAP constants only, 4
+runs). Small units take under a second; E8 and sl_n for n near 40 take minutes.
+
+Range (161 units, all `YES`, 0 `DEF`, every run of a unit giving the same sequence):
+- g = 2: sl_n for n = 31..40, so_n for n = 13..20, sp_2m for m = 5..10, E6, E7, E8 (new), plus E6, E7 with GAP constants;
+- g = 3 and g = 4: sl_n for n = 3..40, so_5, so_n for n = 7..20, sp_2m for m = 3..10, G2, F4, E6, E7, E8.
+
+Expected output: `out/JUDGE.txt` ends with `COUNT total yes 161 / no 0 / undecided 0 (units 161)`; `out/<unit>.out`
+holds the eight `RUN` lines of each unit (for example `out/E8_g2.out`: dims 2,3,5,8,14,23,41,71,127,226,248, equal to W).
+
+Limits: for the GAP and Frenkel-Kac structure-constant tables (E8 in both codes, E6 and E7 in code B) the Jacobi identity
+is checked at three random points per run (Schwartz-Zippel), not symbolically; code A's E6 and E7 checks are exact. The
+identification of the algebra uses dimension, Killing-form rank and centraliser dimension. Not checked: sl_n for n >= 41,
+so_n for n >= 21, sp_2m for m >= 11 at any g; g >= 5 (except the trivial cases g >= dim).

@@ -1,0 +1,14 @@
+RUN A so17 g=3 seed=1 p=2147483647 dim=136 dims=3,6,14,32,80,136 W=3,6,14,32,80,136 verdict=YES checks=closure
+RUN A so17 g=3 seed=1 p=2147483629 dim=136 dims=3,6,14,32,80,136 W=3,6,14,32,80,136 verdict=YES checks=closure
+RUN A so17 g=3 seed=2 p=2147483647 dim=136 dims=3,6,14,32,80,136 W=3,6,14,32,80,136 verdict=YES checks=closure
+RUN A so17 g=3 seed=2 p=2147483629 dim=136 dims=3,6,14,32,80,136 W=3,6,14,32,80,136 verdict=YES checks=closure
+RUN B so17 g=3 seed=1 p=2147483647 dim=136 dims=3,6,14,32,80,136 W=3,6,14,32,80,136 verdict=YES checks=jacobi3
+RUN B so17 g=3 seed=1 p=2147483629 dim=136 dims=3,6,14,32,80,136 W=3,6,14,32,80,136 verdict=YES checks=jacobi3
+RUN B so17 g=3 seed=2 p=2147483647 dim=136 dims=3,6,14,32,80,136 W=3,6,14,32,80,136 verdict=YES checks=jacobi3
+RUN B so17 g=3 seed=2 p=2147483629 dim=136 dims=3,6,14,32,80,136 W=3,6,14,32,80,136 verdict=YES checks=jacobi3
+UNIT so17_g3 alg=so17 g=3 dim=136 runs=8 of 8 codes=AB all_runs_equal=True
+W so17_g3 = 3,6,14,32,80,136
+LOWER so17_g3 = 3,6,14,32,80,136
+PRED so17_g3 = YES
+UNDECIDED so17_g3 = 0
+ALL DONE

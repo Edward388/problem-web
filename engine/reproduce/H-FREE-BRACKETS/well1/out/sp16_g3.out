@@ -1,0 +1,14 @@
+RUN A sp16 g=3 seed=1 p=2147483647 dim=136 dims=3,6,14,32,80,136 W=3,6,14,32,80,136 verdict=YES checks=closure
+RUN A sp16 g=3 seed=1 p=2147483629 dim=136 dims=3,6,14,32,80,136 W=3,6,14,32,80,136 verdict=YES checks=closure
+RUN A sp16 g=3 seed=2 p=2147483647 dim=136 dims=3,6,14,32,80,136 W=3,6,14,32,80,136 verdict=YES checks=closure
+RUN A sp16 g=3 seed=2 p=2147483629 dim=136 dims=3,6,14,32,80,136 W=3,6,14,32,80,136 verdict=YES checks=closure
+RUN B sp16 g=3 seed=1 p=2147483647 dim=136 dims=3,6,14,32,80,136 W=3,6,14,32,80,136 verdict=YES checks=jacobi3
+RUN B sp16 g=3 seed=1 p=2147483629 dim=136 dims=3,6,14,32,80,136 W=3,6,14,32,80,136 verdict=YES checks=jacobi3
+RUN B sp16 g=3 seed=2 p=2147483647 dim=136 dims=3,6,14,32,80,136 W=3,6,14,32,80,136 verdict=YES checks=jacobi3
+RUN B sp16 g=3 seed=2 p=2147483629 dim=136 dims=3,6,14,32,80,136 W=3,6,14,32,80,136 verdict=YES checks=jacobi3
+UNIT sp16_g3 alg=sp16 g=3 dim=136 runs=8 of 8 codes=AB all_runs_equal=True
+W sp16_g3 = 3,6,14,32,80,136
+LOWER sp16_g3 = 3,6,14,32,80,136
+PRED sp16_g3 = YES
+UNDECIDED sp16_g3 = 0
+ALL DONE

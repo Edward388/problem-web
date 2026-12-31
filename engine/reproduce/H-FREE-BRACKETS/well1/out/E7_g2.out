@@ -1,0 +1,14 @@
+RUN A E7 g=2 seed=1 p=2147483647 dim=133 dims=2,3,5,8,14,23,41,71,127,133 W=2,3,5,8,14,23,41,71,127,133 verdict=YES checks=serre_exact,dim=133,module=56
+RUN A E7 g=2 seed=1 p=2147483629 dim=133 dims=2,3,5,8,14,23,41,71,127,133 W=2,3,5,8,14,23,41,71,127,133 verdict=YES checks=serre_exact,dim=133,module=56
+RUN A E7 g=2 seed=2 p=2147483647 dim=133 dims=2,3,5,8,14,23,41,71,127,133 W=2,3,5,8,14,23,41,71,127,133 verdict=YES checks=serre_exact,dim=133,module=56
+RUN A E7 g=2 seed=2 p=2147483629 dim=133 dims=2,3,5,8,14,23,41,71,127,133 W=2,3,5,8,14,23,41,71,127,133 verdict=YES checks=serre_exact,dim=133,module=56
+RUN B E7 g=2 seed=1 p=2147483647 dim=133 dims=2,3,5,8,14,23,41,71,127,133 W=2,3,5,8,14,23,41,71,127,133 verdict=YES checks=jacobi3,killing_rank=133,centraliser=7
+RUN B E7 g=2 seed=1 p=2147483629 dim=133 dims=2,3,5,8,14,23,41,71,127,133 W=2,3,5,8,14,23,41,71,127,133 verdict=YES checks=jacobi3,killing_rank=133,centraliser=7
+RUN B E7 g=2 seed=2 p=2147483647 dim=133 dims=2,3,5,8,14,23,41,71,127,133 W=2,3,5,8,14,23,41,71,127,133 verdict=YES checks=jacobi3,killing_rank=133,centraliser=7
+RUN B E7 g=2 seed=2 p=2147483629 dim=133 dims=2,3,5,8,14,23,41,71,127,133 W=2,3,5,8,14,23,41,71,127,133 verdict=YES checks=jacobi3,killing_rank=133,centraliser=7
+UNIT E7_g2 alg=E7 g=2 dim=133 runs=8 of 8 codes=AB all_runs_equal=True
+W E7_g2 = 2,3,5,8,14,23,41,71,127,133
+LOWER E7_g2 = 2,3,5,8,14,23,41,71,127,133
+PRED E7_g2 = YES
+UNDECIDED E7_g2 = 0
+ALL DONE

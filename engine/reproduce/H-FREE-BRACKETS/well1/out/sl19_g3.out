@@ -1,0 +1,14 @@
+RUN A sl19 g=3 seed=1 p=2147483647 dim=360 dims=3,6,14,32,80,196,360 W=3,6,14,32,80,196,360 verdict=YES checks=closure
+RUN A sl19 g=3 seed=1 p=2147483629 dim=360 dims=3,6,14,32,80,196,360 W=3,6,14,32,80,196,360 verdict=YES checks=closure
+RUN A sl19 g=3 seed=2 p=2147483647 dim=360 dims=3,6,14,32,80,196,360 W=3,6,14,32,80,196,360 verdict=YES checks=closure
+RUN A sl19 g=3 seed=2 p=2147483629 dim=360 dims=3,6,14,32,80,196,360 W=3,6,14,32,80,196,360 verdict=YES checks=closure
+RUN B sl19 g=3 seed=1 p=2147483647 dim=360 dims=3,6,14,32,80,196,360 W=3,6,14,32,80,196,360 verdict=YES checks=jacobi3
+RUN B sl19 g=3 seed=1 p=2147483629 dim=360 dims=3,6,14,32,80,196,360 W=3,6,14,32,80,196,360 verdict=YES checks=jacobi3
+RUN B sl19 g=3 seed=2 p=2147483647 dim=360 dims=3,6,14,32,80,196,360 W=3,6,14,32,80,196,360 verdict=YES checks=jacobi3
+RUN B sl19 g=3 seed=2 p=2147483629 dim=360 dims=3,6,14,32,80,196,360 W=3,6,14,32,80,196,360 verdict=YES checks=jacobi3
+UNIT sl19_g3 alg=sl19 g=3 dim=360 runs=8 of 8 codes=AB all_runs_equal=True
+W sl19_g3 = 3,6,14,32,80,196,360
+LOWER sl19_g3 = 3,6,14,32,80,196,360
+PRED sl19_g3 = YES
+UNDECIDED sl19_g3 = 0
+ALL DONE

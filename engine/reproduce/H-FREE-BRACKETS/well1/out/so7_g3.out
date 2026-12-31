@@ -1,0 +1,14 @@
+RUN A so7 g=3 seed=1 p=2147483647 dim=21 dims=3,6,14,21 W=3,6,14,21 verdict=YES checks=closure
+RUN A so7 g=3 seed=1 p=2147483629 dim=21 dims=3,6,14,21 W=3,6,14,21 verdict=YES checks=closure
+RUN A so7 g=3 seed=2 p=2147483647 dim=21 dims=3,6,14,21 W=3,6,14,21 verdict=YES checks=closure
+RUN A so7 g=3 seed=2 p=2147483629 dim=21 dims=3,6,14,21 W=3,6,14,21 verdict=YES checks=closure
+RUN B so7 g=3 seed=1 p=2147483647 dim=21 dims=3,6,14,21 W=3,6,14,21 verdict=YES checks=jacobi3
+RUN B so7 g=3 seed=1 p=2147483629 dim=21 dims=3,6,14,21 W=3,6,14,21 verdict=YES checks=jacobi3
+RUN B so7 g=3 seed=2 p=2147483647 dim=21 dims=3,6,14,21 W=3,6,14,21 verdict=YES checks=jacobi3
+RUN B so7 g=3 seed=2 p=2147483629 dim=21 dims=3,6,14,21 W=3,6,14,21 verdict=YES checks=jacobi3
+UNIT so7_g3 alg=so7 g=3 dim=21 runs=8 of 8 codes=AB all_runs_equal=True
+W so7_g3 = 3,6,14,21
+LOWER so7_g3 = 3,6,14,21
+PRED so7_g3 = YES
+UNDECIDED so7_g3 = 0
+ALL DONE
