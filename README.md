@@ -1982,6 +1982,8 @@ Round 41 closed. Four results were added (local problems on two-ended groups, fo
 
 **2026-12-30.** Round 76 closed. Published: Results R66 (W3, two-person checked), linked with the withdrawn card of H-DOWNSET-LATTICE, our own Wildcard refuted by W3 (found by our well, checked by two agents); literature error LE-17 (arXiv:2610.05915v1, Theorem 3 bound (3) false for small stepsizes, exact counterexample; inequality (20) of the proof false). Maths: H-ELMORE-7 (Elmore delay as an upper bound on the 50% delay exactly on graphs with no cycle of length 7 or more; exact counterexample on the 7-cycle) passed step 1 and waits for its gate; a second maker found no head. Science: the maker found no head; H-ROUND-BUMP' held as material after two fatal adviser findings. Engineering: H-LOCK-CONVEX passed its adviser (triangle case due to Arapostathis and Varaiya 1981); weighted 4-cycle first case 4,585 certified feasible, 0 infeasible, 1 undecided; K4 runs pending. Counts: new heads 1, new problems published 0, Results newly two-person checked 1, records 3 (refutations 2, literature error 1). Change for the next round: the pre-publication counterexample search adds small blocks glued at the origin in higher dimensions; makers start from published applied results.
 
+**2026-12-31.** Errors found in the literature: LE-18 added as an unresolved discrepancy: in deep linear networks at d = 1024 our two codes find a three-layer minus two-layer exponent gap of 0.05-0.08 that grows with width, while Bordelon-Pehlevan eq. (21) (approximate DMFT, d to infinity first) gives no depth dependence; finite-size effects and an error on our side are not excluded.
+
 ## Problem Awards
 
 **Problem Awards.** Awards ranging from US$1 up to US$1,000,000 are offered for new conjectures that prove to be problems of lasting depth. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and whether an award is given, and its amount, is decided by the importance of the problem.
@@ -2227,6 +2229,19 @@ First published 2026-12-30
 - Status: unresolved discrepancy
 - Found: 2026-12-30
 - Links: [Issue](https://github.com/Edward388/problem-web/issues/16) · [Paper (arXiv)](https://arxiv.org/abs/2303.08083) · [Our computation](https://github.com/Edward388/problem-web/tree/main/engine/reproduce/LE-14)
+
+### LE-18. Depth dependence of the scaling exponent in deep linear networks: our finite-size runs do not show the depth-independent exponent 2 beta/(1 + beta) of Bordelon-Pehlevan eq. (21)
+
+First published 2026-12-31
+
+- Source: B. Bordelon, C. Pehlevan, arXiv:2502.02531v3, Sec. 4, eq. (21) and eq. (1) (muP parametrisation); approximate dimension-free DMFT, d to infinity first. Original PDF: checked.
+- Kind: numerical mismatch
+- What it says: Eq. (21) gives the training-time exponent of the loss of deep linear networks in the rich (muP) regime as 2 beta/(1 + beta), the same at every depth; at beta = 0.5 this is 0.667. It is an approximate dynamical mean-field result, not a theorem.
+- What we found: In the paper's own parametrisation (eq. (1), gamma0 = 1, rate gamma0^2 N, gradient flow) at d = 1024, alpha = 2, beta = 0.5, time window [10, 10^3], three seeds, two independent codes agreeing within 0.0007, the fitted exponent of the loss is 0.634 / 0.648 / 0.650 for two layers and 0.686 / 0.723 / 0.731 for three layers at widths N = 256 / 1024 / 2048. The three-layer minus two-layer gap is 0.052 / 0.075 / 0.082 (standard errors 0.002-0.004) and grows with the width instead of vanishing. Cause not identified. Possible explanations on the paper's side: eq. (21) is an approximate theory for d to infinity first, so finite d = 1024 and the finite time window may matter. Possible explanations on our side: an error in our implementation of the parametrisation, rate or loss; one initial-loss diagnostic of our own run was slightly outside its preset band (1.10 against 1.10). A larger-d scan and a third implementation written from the paper's equations alone are under way.
+- Evidence: Original opened (eq. (1), Sec. 4, eq. (21)). Two independent implementations (gradient-flow codes A and B), 36 runs, all complete, decision rule and predictions committed before the runs. Not yet a confirmed error.
+- Status: unresolved discrepancy
+- Found: 2026-12-31
+- Links: [Issue](https://github.com/Edward388/problem-web/issues/18) · [Paper (arXiv)](https://arxiv.org/abs/2502.02531)
 
 ## Archive
 
