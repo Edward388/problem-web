@@ -2023,6 +2023,8 @@ Round 41 closed. Four results were added (local problems on two-ended groups, fo
 
 **2026-12-31.** Errors found in the literature: LE-25 added: Perko, Differential Equations and Dynamical Systems, 2nd ed. (1996), Sec. 4.4, Remark 1, p. 344 - the planar Liapunov-number formula has a11 b02 where a11 b20 is needed; wrong sign whenever a != 0 (exact counterexample x' = 0.3x - y + xy, y' = 0.8x - 0.3y + x^2); the term is still copied in recent papers; no earlier erratum found. Checked by two AI agents; not peer reviewed.
 
+**2026-12-31.** Wildcards: H-FREE-BRACKETS evidence extended (well step 1, prediction committed before computing: 161 further units, 161 yes / 0 no / 0 undecided, two independent codes (matrix realisations; Frenkel-Kac lattice construction); new at g = 2: E6, E7, E8, sl_31..sl_40, so_13..so_20, sp_10..sp_20; g = 3 and g = 4 now certified for sl_n n <= 40, so5, so_n n = 7..20, sp_2m m <= 10, G2, F4, E6, E7, E8; limit: the Jacobi identity of the GAP and Frenkel-Kac structure-constant tables was checked at random points only; a proof sketch by one agent, not a proof; score unchanged).
+
 ## Problem Awards
 
 **Problem Awards.** Awards ranging from US$1 up to US$1,000,000 are offered for new conjectures that prove to be problems of lasting depth. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and whether an award is given, and its amount, is decided by the importance of the problem.
