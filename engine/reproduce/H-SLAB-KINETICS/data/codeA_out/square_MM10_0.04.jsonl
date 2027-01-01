@@ -1,0 +1,16 @@
+{"shape": "square", "law": "MM10", "h": 0.04, "Phi": 0.1, "sweep": "up", "eta": 0.9994857147148156, "converged": true, "resid": 2.3128374215808377e-16, "n": 9801}
+{"shape": "square", "law": "MM10", "h": 0.04, "Phi": 0.2, "sweep": "up", "eta": 0.9979026779610536, "converged": true, "resid": 2.46525022618016e-16, "n": 9801}
+{"shape": "square", "law": "MM10", "h": 0.04, "Phi": 0.3, "sweep": "up", "eta": 0.9951221575028959, "converged": true, "resid": 2.4675261833806417e-16, "n": 9801}
+{"shape": "square", "law": "MM10", "h": 0.04, "Phi": 0.5, "sweep": "up", "eta": 0.9848163978309203, "converged": true, "resid": 3.381007696034999e-14, "n": 9801}
+{"shape": "square", "law": "MM10", "h": 0.04, "Phi": 0.7, "sweep": "up", "eta": 0.9638079178376013, "converged": true, "resid": 2.2140067557074874e-16, "n": 9801}
+{"shape": "square", "law": "MM10", "h": 0.04, "Phi": 1.0, "sweep": "up", "eta": 0.8841274384058682, "converged": true, "resid": 2.1436186159462523e-16, "n": 9801}
+{"shape": "square", "law": "MM10", "h": 0.04, "Phi": 1.2, "sweep": "up", "eta": 0.799357707366542, "converged": true, "resid": 3.0073721291046177e-16, "n": 9801}
+{"shape": "square", "law": "MM10", "h": 0.04, "Phi": 1.4, "sweep": "up", "eta": 0.7200727126560459, "converged": true, "resid": 2.374989094278135e-16, "n": 9801}
+{"shape": "square", "law": "MM10", "h": 0.04, "Phi": 1.7, "sweep": "up", "eta": 0.6227668699454632, "converged": true, "resid": 1.9699797348948758e-16, "n": 9801}
+{"shape": "square", "law": "MM10", "h": 0.04, "Phi": 2.0, "sweep": "up", "eta": 0.5469969676866232, "converged": true, "resid": 2.0268231537556837e-16, "n": 9801}
+{"shape": "square", "law": "MM10", "h": 0.04, "Phi": 2.5, "sweep": "up", "eta": 0.4536125050782053, "converged": true, "resid": 1.8047785488306527e-16, "n": 9801}
+{"shape": "square", "law": "MM10", "h": 0.04, "Phi": 3.0, "sweep": "up", "eta": 0.3869340791001043, "converged": true, "resid": 1.9113599591946675e-16, "n": 9801}
+{"shape": "square", "law": "MM10", "h": 0.04, "Phi": 4.0, "sweep": "up", "eta": 0.29862444378409403, "converged": true, "resid": 1.9184653865522685e-16, "n": 9801}
+{"shape": "square", "law": "MM10", "h": 0.04, "Phi": 5.0, "sweep": "up", "eta": 0.243005903719932, "converged": true, "resid": 1.8407675383969036e-13, "n": 9801}
+{"shape": "square", "law": "MM10", "h": 0.04, "Phi": 7.0, "sweep": "up", "eta": 0.1770568619800807, "converged": true, "resid": 1.6200374375330268e-16, "n": 9801}
+{"shape": "square", "law": "MM10", "h": 0.04, "Phi": 10.0, "sweep": "up", "eta": 0.1259858683650734, "converged": true, "resid": 1.2715872799162753e-14, "n": 9801}

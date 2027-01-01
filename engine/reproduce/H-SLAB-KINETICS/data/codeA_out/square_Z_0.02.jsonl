@@ -1,0 +1,16 @@
+{"shape": "square", "law": "Z", "h": 0.02, "Phi": 0.1, "sweep": "up", "eta": 0.9999999999401585, "converged": true, "resid": 0.0, "n": 39601}
+{"shape": "square", "law": "Z", "h": 0.02, "Phi": 0.2, "sweep": "up", "eta": 0.9999999999852064, "converged": true, "resid": 0.0, "n": 39601}
+{"shape": "square", "law": "Z", "h": 0.02, "Phi": 0.3, "sweep": "up", "eta": 0.9999999999935857, "converged": true, "resid": 0.0, "n": 39601}
+{"shape": "square", "law": "Z", "h": 0.02, "Phi": 0.5, "sweep": "up", "eta": 0.9999999999979329, "converged": true, "resid": 0.0, "n": 39601}
+{"shape": "square", "law": "Z", "h": 0.02, "Phi": 0.7, "sweep": "up", "eta": 0.9999999999990945, "converged": true, "resid": 0.0, "n": 39601}
+{"shape": "square", "law": "Z", "h": 0.02, "Phi": 1.0, "sweep": "up", "eta": 0.9676707746586398, "converged": true, "resid": 26.0, "n": 39601}
+{"shape": "square", "law": "Z", "h": 0.02, "Phi": 1.2, "sweep": "up", "eta": 0.871462591847392, "converged": true, "resid": 14.0, "n": 39601}
+{"shape": "square", "law": "Z", "h": 0.02, "Phi": 1.4, "sweep": "up", "eta": 0.7849465487747181, "converged": true, "resid": 14.0, "n": 39601}
+{"shape": "square", "law": "Z", "h": 0.02, "Phi": 1.7, "sweep": "up", "eta": 0.6792127895400394, "converged": true, "resid": 13.0, "n": 39601}
+{"shape": "square", "law": "Z", "h": 0.02, "Phi": 2.0, "sweep": "up", "eta": 0.5968193162704887, "converged": true, "resid": 6.0, "n": 39601}
+{"shape": "square", "law": "Z", "h": 0.02, "Phi": 2.5, "sweep": "up", "eta": 0.4951150137590362, "converged": true, "resid": 2.0, "n": 39601}
+{"shape": "square", "law": "Z", "h": 0.02, "Phi": 3.0, "sweep": "up", "eta": 0.42242414964701813, "converged": true, "resid": 8.0, "n": 39601}
+{"shape": "square", "law": "Z", "h": 0.02, "Phi": 4.0, "sweep": "up", "eta": 0.32602160341721936, "converged": true, "resid": 7.0, "n": 39601}
+{"shape": "square", "law": "Z", "h": 0.02, "Phi": 5.0, "sweep": "up", "eta": 0.2652219685212594, "converged": true, "resid": 5.0, "n": 39601}
+{"shape": "square", "law": "Z", "h": 0.02, "Phi": 7.0, "sweep": "up", "eta": 0.19304964003569525, "converged": true, "resid": 5.0, "n": 39601}
+{"shape": "square", "law": "Z", "h": 0.02, "Phi": 10.0, "sweep": "up", "eta": 0.13702989122986936, "converged": true, "resid": 4.0, "n": 39601}

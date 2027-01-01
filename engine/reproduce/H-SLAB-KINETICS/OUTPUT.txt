@@ -1,0 +1,152 @@
+H-SLAB-KINETICS reproduce: output of the commands in README.md, run on 2027-01-01 from this folder
+(each command under a 30-second wall-clock limit; the resumable cell runs print PAUSE and are rerun until DONE / ALLDONE).
+
+== 1. Judge the stored first-case data (both codes, 48 cells, 768 points) ==
+$ python3 -I judge.py data/codeA_out 0.02 0.04 data/results_B.csv > verdicts.json
+$ python3 -I summarize.py verdicts.json
+law     disc      square    tri       ell2      ell4      hex      
+P2      YES       YES       YES       YES       YES       YES      
+P05     YES       YES       YES       YES       YES       YES      
+Z       YES       YES       YES       YES       YES       YES      
+MM1     YES       YES       YES       YES       YES       YES      
+MM10    YES       YES       YES       YES       YES       YES      
+MMm05   YES       YES       YES       YES       YES       YES      
+LH1     YES       YES       YES       YES       YES       YES      
+LH10    NO        NO        NO        NO        NO        NO       
+counts {"NO": 6, "YES": 42}
+code A: largest shape-minus-slab over 672 nondecreasing-law points = -3.41e-13
+code B: largest shape-minus-slab over 672 nondecreasing-law points = 0
+UNRESOLVED points: [('square', 'LH10', 10.0, 'A')]
+EXCEEDS in both codes (law, Phi): [('LH10', 0.1), ('LH10', 0.2), ('LH10', 0.3), ('LH10', 0.5), ('LH10', 0.7)]
+
+== 2. Recompute a subset from scratch (code A: slab for P2, LH10, Z; disc cells P2 at h = 0.04 and 0.02, LH10 at h = 0.04;
+      code B: slab for P2 and LH10 (Phi index 0-7), disc meshes, disc cell P2 on both mesh levels) ==
+$ python3 codeA/slabA.py slab rerunA/slab_A_P2.json P2
+DONE slab
+
+$ python3 codeA/slabA.py slab rerunA/slab_A_LH10.json LH10
+DONE slab
+
+$ python3 codeA/slabA.py slab rerunA/slab_A_Z.json Z
+DONE slab
+
+$ python3 codeA/slabA.py run disc P2 0.04 rerunA
+DONE disc_P2_0.04
+
+$ python3 codeA/slabA.py run disc P2 0.02 rerunA
+PAUSE disc_P2_0.02 up 26
+
+$ python3 codeA/slabA.py run disc P2 0.02 rerunA
+DONE disc_P2_0.02
+
+$ python3 codeA/slabA.py run disc LH10 0.04 rerunA
+PAUSE disc_LH10_0.04 up 107
+
+$ python3 codeA/slabA.py run disc LH10 0.04 rerunA
+PAUSE disc_LH10_0.04 down 65
+
+$ python3 codeA/slabA.py run disc LH10 0.04 rerunA
+DONE disc_LH10_0.04
+
+$ python3 codeB/slab.py P2 0 8
+{"law": "P2", "Phi": 0.1, "nstates": 1, "eta_slab": 0.993399247358217, "states": [{"kind": "root", "lnc": -0.004971094410798563, "eta": 0.993399247358217, "resid": -2.6020852139652106e-17}]}
+{"law": "P2", "Phi": 0.2, "nstates": 1, "eta_slab": 0.9743535221265686, "states": [{"kind": "root", "lnc": -0.019549526861740402, "eta": 0.9743535221265686, "resid": 1.734723475976807e-17}]}
+{"law": "P2", "Phi": 0.3, "nstates": 1, "eta_slab": 0.944899735004235, "states": [{"kind": "root", "lnc": -0.04281300076805327, "eta": 0.944899735004235, "resid": -9.835882108788496e-16}]}
+<site-packages>/scipy/integrate/_ivp/rk.py:691: RuntimeWarning: invalid value encountered in scalar divide
+  return np.abs(h) * err5_norm_2 / np.sqrt(denom * len(scale))
+{"law": "P2", "Phi": 0.5, "nstates": 1, "eta_slab": 0.8658710389766957, "states": [{"kind": "root", "lnc": -0.11003407094879718, "eta": 0.8658710389766957, "resid": 2.949029909160572e-17}]}
+{"law": "P2", "Phi": 0.7, "nstates": 1, "eta_slab": 0.7770630213739855, "states": [{"kind": "root", "lnc": -0.19555011709903308, "eta": 0.7770630213739855, "resid": 3.122502256758253e-17}]}
+{"law": "P2", "Phi": 1.0, "nstates": 1, "eta_slab": 0.6525160930839045, "states": [{"kind": "root", "lnc": -0.33931740063072224, "eta": 0.6525160930839045, "resid": 5.551115123125783e-17}]}
+{"law": "P2", "Phi": 1.2, "nstates": 1, "eta_slab": 0.581821951373457, "states": [{"kind": "root", "lnc": -0.4379245750348208, "eta": 0.581821951373457, "resid": -5.898059818321144e-17}]}
+{"law": "P2", "Phi": 1.4, "nstates": 1, "eta_slab": 0.5214583083377029, "states": [{"kind": "root", "lnc": -0.5355492295162003, "eta": 0.5214583083377029, "resid": -1.033895191682177e-15}]}
+
+$ python3 codeB/slab.py P2 8 16
+{"law": "P2", "Phi": 1.7, "nstates": 1, "eta_slab": 0.44772523630481476, "states": [{"kind": "root", "lnc": -0.6774810030270065, "eta": 0.44772523630481476, "resid": 3.8614944575243726e-15}]}
+{"law": "P2", "Phi": 2.0, "nstates": 1, "eta_slab": 0.39000758472542996, "states": [{"kind": "root", "lnc": -0.8125554071273181, "eta": 0.39000758472542996, "resid": -6.800116025829084e-16}]}
+{"law": "P2", "Phi": 2.5, "nstates": 1, "eta_slab": 0.31889199410891406, "states": [{"kind": "root", "lnc": -1.021790409274802, "eta": 0.31889199410891406, "resid": 4.649058915617843e-16}]}
+{"law": "P2", "Phi": 3.0, "nstates": 1, "eta_slab": 0.2685614557977723, "states": [{"kind": "root", "lnc": -1.2126140948789452, "eta": 0.2685614557977723, "resid": 3.469446951953614e-16}]}
+{"law": "P2", "Phi": 4.0, "nstates": 1, "eta_slab": 0.20314117241008028, "states": [{"kind": "root", "lnc": -1.5483885585825714, "eta": 0.20314117241008028, "resid": -8.326672684688674e-17}]}
+{"law": "P2", "Phi": 5.0, "nstates": 1, "eta_slab": 0.16296829833796178, "states": [{"kind": "root", "lnc": -1.8363448871767891, "eta": 0.16296829833796178, "resid": -5.065392549852277e-15}]}
+<site-packages>/scipy/integrate/_ivp/rk.py:691: RuntimeWarning: invalid value encountered in scalar divide
+  return np.abs(h) * err5_norm_2 / np.sqrt(denom * len(scale))
+{"law": "P2", "Phi": 7.0, "nstates": 1, "eta_slab": 0.11658562744756626, "states": [{"kind": "root", "lnc": -2.3118207858765523, "eta": 0.11658562744756626, "resid": 1.5126788710517758e-15}]}
+{"law": "P2", "Phi": 10.0, "nstates": 1, "eta_slab": 0.08164206370952751, "states": [{"kind": "root", "lnc": -2.8632277674763205, "eta": 0.08164206370952751, "resid": -2.789435349370706e-15}]}
+
+$ python3 codeB/slab.py LH10 0 4
+{"law": "LH10", "Phi": 0.1, "nstates": 1, "eta_slab": 1.0027451641142398, "states": [{"kind": "root", "lnc": -0.005029792018104087, "eta": 1.0027451641142398, "resid": -5.204170427930421e-18}]}
+{"law": "LH10", "Phi": 0.2, "nstates": 1, "eta_slab": 1.0112028556379453, "states": [{"kind": "root", "lnc": -0.020488977710488757, "eta": 1.0112028556379453, "resid": -2.6020852139652106e-18}]}
+{"law": "LH10", "Phi": 0.3, "nstates": 1, "eta_slab": 1.0261012646819307, "states": [{"kind": "root", "lnc": -0.0475880317091378, "eta": 1.0261012646819307, "resid": -8.500145032286355e-17}]}
+{"law": "LH10", "Phi": 0.5, "nstates": 1, "eta_slab": 1.082343457931382, "states": [{"kind": "root", "lnc": -0.14851166647770525, "eta": 1.082343457931382, "resid": -1.942890293094024e-16}]}
+
+$ python3 codeB/slab.py LH10 4 8
+{"law": "LH10", "Phi": 0.7, "nstates": 1, "eta_slab": 1.2108840779687262, "states": [{"kind": "root", "lnc": -0.37306197653193623, "eta": 1.2108840779687262, "resid": 2.498001805406602e-16}]}
+{"law": "LH10", "Phi": 1.0, "nstates": 1, "eta_slab": 1.8964977223159323, "states": [{"kind": "root", "lnc": -4.890805307475136, "eta": 1.8964977223159323, "resid": 5.551115123125783e-17}]}
+{"law": "LH10", "Phi": 1.2, "nstates": 1, "eta_slab": 1.5817606930053982, "states": [{"kind": "root", "lnc": -7.146777551814207, "eta": 1.5817606930053982, "resid": 8.326672684688674e-17}]}
+{"law": "LH10", "Phi": 1.4, "nstates": 1, "eta_slab": 1.3558086767396587, "states": [{"kind": "root", "lnc": -9.351654459416908, "eta": 1.3558086767396587, "resid": 3.469446951953614e-17}]}
+
+$ python3 codeB/mesh.py c disc
+disc c nodes 8390 tris 15521 hmax 0.1283 area 12.566318 exact 12.566371 A/P exact 1.000000000
+
+$ python3 codeB/mesh.py f disc
+disc f nodes 31296 tris 60076 hmax 0.0664 area 12.566357 exact 12.566371 A/P exact 1.000000000
+
+$ python3 codeB/fem.py disc P2 c up
+{"shape": "disc", "law": "P2", "level": "c", "dir": "up", "Phi": 0.1, "eta": 0.9901656236720466, "eta_nodal": 0.9901656236721057, "res": 8.791095213139426e-12, "iters": 2, "converged": true, "aux": false, "nodes": 8390, "hmax": 0.1282577669924112, "umin": 0.9901476417732089, "ndead": 0, "t": 0.07}
+{"shape": "disc", "law": "P2", "level": "c", "dir": "up", "Phi": 0.2, "eta": 0.9624841447469336, "eta_nodal": 0.9624841448298816, "res": 1.3340866618994067e-11, "iters": 2, "converged": true, "aux": false, "nodes": 8390, "hmax": 0.1282577669924112, "umin": 0.9622407092417947, "ndead": 0, "t": 0.16}
+{"shape": "disc", "law": "P2", "level": "c", "dir": "up", "Phi": 0.3, "eta": 0.921530064804479, "eta_nodal": 0.9215300667238355, "res": 6.899055953925944e-10, "iters": 2, "converged": true, "aux": false, "nodes": 8390, "hmax": 0.1282577669924112, "umin": 0.9204742254562018, "ndead": 0, "t": 0.25}
+{"shape": "disc", "law": "P2", "level": "c", "dir": "up", "Phi": 0.5, "eta": 0.8208027165174302, "eta_nodal": 0.820802716517445, "res": 8.109107178118203e-12, "iters": 3, "converged": true, "aux": false, "nodes": 8390, "hmax": 0.1282577669924112, "umin": 0.815268897453807, "ndead": 0, "t": 0.36}
+{"shape": "disc", "law": "P2", "level": "c", "dir": "up", "Phi": 0.7, "eta": 0.7196601754403169, "eta_nodal": 0.7196601754405775, "res": 8.63667738149087e-12, "iters": 3, "converged": true, "aux": false, "nodes": 8390, "hmax": 0.1282577669924112, "umin": 0.7060452951446723, "ndead": 0, "t": 0.47}
+{"shape": "disc", "law": "P2", "level": "c", "dir": "up", "Phi": 1.0, "eta": 0.5924490688030601, "eta_nodal": 0.5924490688517321, "res": 2.355002815412369e-10, "iters": 3, "converged": true, "aux": false, "nodes": 8390, "hmax": 0.1282577669924112, "umin": 0.5638060915252515, "ndead": 0, "t": 0.59}
+{"shape": "disc", "law": "P2", "level": "c", "dir": "up", "Phi": 1.2, "eta": 0.5254923365520386, "eta_nodal": 0.5254923365543676, "res": 1.6391989642846827e-11, "iters": 3, "converged": true, "aux": false, "nodes": 8390, "hmax": 0.1282577669924112, "umin": 0.4871009607670373, "ndead": 0, "t": 0.7}
+{"shape": "disc", "law": "P2", "level": "c", "dir": "up", "Phi": 1.4, "eta": 0.47041128590284736, "eta_nodal": 0.47041128590515296, "res": 2.226471114637283e-11, "iters": 3, "converged": true, "aux": false, "nodes": 8390, "hmax": 0.1282577669924112, "umin": 0.42336883030822847, "ndead": 0, "t": 0.82}
+{"shape": "disc", "law": "P2", "level": "c", "dir": "up", "Phi": 1.7, "eta": 0.4049723797745851, "eta_nodal": 0.40497237982521694, "res": 7.248279585473119e-10, "iters": 3, "converged": true, "aux": false, "nodes": 8390, "hmax": 0.1282577669924112, "umin": 0.34742706411975893, "ndead": 0, "t": 0.95}
+{"shape": "disc", "law": "P2", "level": "c", "dir": "up", "Phi": 2.0, "eta": 0.3546392642874954, "eta_nodal": 0.3546392643186683, "res": 6.121494070258316e-10, "iters": 3, "converged": true, "aux": false, "nodes": 8390, "hmax": 0.1282577669924112, "umin": 0.28939040511094394, "ndead": 0, "t": 1.1}
+{"shape": "disc", "law": "P2", "level": "c", "dir": "up", "Phi": 2.5, "eta": 0.29303285464283807, "eta_nodal": 0.2930328546428381, "res": 8.7503689846777e-12, "iters": 4, "converged": true, "aux": false, "nodes": 8390, "hmax": 0.1282577669924112, "umin": 0.21981319097240273, "ndead": 0, "t": 1.23}
+{"shape": "disc", "law": "P2", "level": "c", "dir": "up", "Phi": 3.0, "eta": 0.24929064104466098, "eta_nodal": 0.249290641044661, "res": 8.767042993838049e-12, "iters": 4, "converged": true, "aux": false, "nodes": 8390, "hmax": 0.1282577669924112, "umin": 0.17226470450183048, "ndead": 0, "t": 1.37}
+{"shape": "disc", "law": "P2", "level": "c", "dir": "up", "Phi": 4.0, "eta": 0.191676783766506, "eta_nodal": 0.19167678376651298, "res": 7.964845837856287e-12, "iters": 4, "converged": true, "aux": false, "nodes": 8390, "hmax": 0.1282577669924112, "umin": 0.11368084639389842, "ndead": 0, "t": 1.55}
+{"shape": "disc", "law": "P2", "level": "c", "dir": "up", "Phi": 5.0, "eta": 0.15558601304581246, "eta_nodal": 0.15558601304581304, "res": 7.610816956837375e-12, "iters": 4, "converged": true, "aux": false, "nodes": 8390, "hmax": 0.1282577669924112, "umin": 0.0804880090550966, "ndead": 0, "t": 1.7}
+{"shape": "disc", "law": "P2", "level": "c", "dir": "up", "Phi": 7.0, "eta": 0.11298888031376159, "eta_nodal": 0.11298888031468243, "res": 2.646266102207977e-10, "iters": 4, "converged": true, "aux": false, "nodes": 8390, "hmax": 0.1282577669924112, "umin": 0.04633965743832401, "ndead": 0, "t": 1.86}
+{"shape": "disc", "law": "P2", "level": "c", "dir": "up", "Phi": 10.0, "eta": 0.08013283519377502, "eta_nodal": 0.08013283519377505, "res": 8.279990710448266e-12, "iters": 5, "converged": true, "aux": false, "nodes": 8390, "hmax": 0.1282577669924112, "umin": 0.024968030472219786, "ndead": 0, "t": 2.05}
+ALLDONE
+
+$ python3 codeB/fem.py disc P2 f up
+{"shape": "disc", "law": "P2", "level": "f", "dir": "up", "Phi": 0.1, "eta": 0.9901640136883598, "eta_nodal": 0.9901640136882496, "res": 4.362362226981437e-11, "iters": 2, "converged": true, "aux": false, "nodes": 31296, "hmax": 0.06641367130029362, "umin": 0.9901472438894586, "ndead": 0, "t": 0.59}
+{"shape": "disc", "law": "P2", "level": "f", "dir": "up", "Phi": 0.2, "eta": 0.962477149709355, "eta_nodal": 0.9624771497921937, "res": 4.089971473469884e-11, "iters": 2, "converged": true, "aux": false, "nodes": 31296, "hmax": 0.06641367130029362, "umin": 0.9622385944685563, "ndead": 0, "t": 1.05}
+{"shape": "disc", "law": "P2", "level": "f", "dir": "up", "Phi": 0.3, "eta": 0.9215128849403825, "eta_nodal": 0.9215128868565292, "res": 6.891726166108596e-10, "iters": 2, "converged": true, "aux": false, "nodes": 31296, "hmax": 0.06641367130029362, "umin": 0.9204680241352454, "ndead": 0, "t": 1.47}
+{"shape": "disc", "law": "P2", "level": "f", "dir": "up", "Phi": 0.5, "eta": 0.8207501967938075, "eta_nodal": 0.8207501967938149, "res": 4.314697042677054e-11, "iters": 3, "converged": true, "aux": false, "nodes": 31296, "hmax": 0.06641367130029362, "umin": 0.8152455591340709, "ndead": 0, "t": 2.05}
+{"shape": "disc", "law": "P2", "level": "f", "dir": "up", "Phi": 0.7, "eta": 0.7195594197757944, "eta_nodal": 0.7195594197760553, "res": 3.52643649251436e-11, "iters": 3, "converged": true, "aux": false, "nodes": 31296, "hmax": 0.06641367130029362, "umin": 0.7059962857148745, "ndead": 0, "t": 2.71}
+{"shape": "disc", "law": "P2", "level": "f", "dir": "up", "Phi": 1.0, "eta": 0.5922737606579486, "eta_nodal": 0.5922737607065751, "res": 2.356219485840795e-10, "iters": 3, "converged": true, "aux": false, "nodes": 31296, "hmax": 0.06641367130029362, "umin": 0.5637166785113338, "ndead": 0, "t": 3.38}
+{"shape": "disc", "law": "P2", "level": "f", "dir": "up", "Phi": 1.2, "eta": 0.5252738414398712, "eta_nodal": 0.5252738414422025, "res": 3.631948987280463e-11, "iters": 3, "converged": true, "aux": false, "nodes": 31296, "hmax": 0.06641367130029362, "umin": 0.4869888105296211, "ndead": 0, "t": 4.01}
+{"shape": "disc", "law": "P2", "level": "f", "dir": "up", "Phi": 1.4, "eta": 0.4701566615341045, "eta_nodal": 0.470156661536411, "res": 3.666087729022157e-11, "iters": 3, "converged": true, "aux": false, "nodes": 31296, "hmax": 0.06641367130029362, "umin": 0.42323855473979477, "ndead": 0, "t": 4.7}
+{"shape": "disc", "law": "P2", "level": "f", "dir": "up", "Phi": 1.7, "eta": 0.4046760323842835, "eta_nodal": 0.4046760324349806, "res": 7.265669132449158e-10, "iters": 3, "converged": true, "aux": false, "nodes": 31296, "hmax": 0.06641367130029362, "umin": 0.34727762382389715, "ndead": 0, "t": 5.36}
+{"shape": "disc", "law": "P2", "level": "f", "dir": "up", "Phi": 2.0, "eta": 0.354313503859262, "eta_nodal": 0.3543135038904975, "res": 6.142483040375006e-10, "iters": 3, "converged": true, "aux": false, "nodes": 31296, "hmax": 0.06641367130029362, "umin": 0.28922949689732835, "ndead": 0, "t": 6.0}
+{"shape": "disc", "law": "P2", "level": "f", "dir": "up", "Phi": 2.5, "eta": 0.29267727893201995, "eta_nodal": 0.2926772789320202, "res": 3.9760259683620724e-11, "iters": 4, "converged": true, "aux": false, "nodes": 31296, "hmax": 0.06641367130029362, "umin": 0.21964462500856982, "ndead": 0, "t": 6.9}
+{"shape": "disc", "law": "P2", "level": "f", "dir": "up", "Phi": 3.0, "eta": 0.2489202833508977, "eta_nodal": 0.2489202833508973, "res": 4.213916686010772e-11, "iters": 4, "converged": true, "aux": false, "nodes": 31296, "hmax": 0.06641367130029362, "umin": 0.1720968950280847, "ndead": 0, "t": 7.7}
+{"shape": "disc", "law": "P2", "level": "f", "dir": "up", "Phi": 4.0, "eta": 0.19129822017339665, "eta_nodal": 0.19129822017340356, "res": 3.898842926290831e-11, "iters": 4, "converged": true, "aux": false, "nodes": 31296, "hmax": 0.06641367130029362, "umin": 0.11352516844883637, "ndead": 0, "t": 8.7}
+{"shape": "disc", "law": "P2", "level": "f", "dir": "up", "Phi": 5.0, "eta": 0.15520959089440906, "eta_nodal": 0.15520959089440944, "res": 4.2826539368802083e-11, "iters": 4, "converged": true, "aux": false, "nodes": 31296, "hmax": 0.06641367130029362, "umin": 0.08034831670538174, "ndead": 0, "t": 9.62}
+{"shape": "disc", "law": "P2", "level": "f", "dir": "up", "Phi": 7.0, "eta": 0.11261939820698709, "eta_nodal": 0.1126193982079271, "res": 2.702252742831093e-10, "iters": 4, "converged": true, "aux": false, "nodes": 31296, "hmax": 0.06641367130029362, "umin": 0.046229134191879094, "ndead": 0, "t": 10.44}
+{"shape": "disc", "law": "P2", "level": "f", "dir": "up", "Phi": 10.0, "eta": 0.0797625349289771, "eta_nodal": 0.07976253492897709, "res": 3.6894895695813755e-11, "iters": 5, "converged": true, "aux": false, "nodes": 31296, "hmax": 0.06641367130029362, "umin": 0.024888365008667028, "ndead": 0, "t": 11.53}
+ALLDONE
+
+== 3. Compare the recomputed values with the stored data ==
+$ python3 -I compare.py
+code A slab LH10  16 moduli, max |new - stored| = 0.00e+00
+code A slab P2    16 moduli, max |new - stored| = 0.00e+00
+code A slab Z     16 moduli, max |new - stored| = 0.00e+00
+code A disc_LH10_0.04.jsonl    32 values, max |new - stored| = 0.00e+00
+code A disc_P2_0.02.jsonl      16 values, max |new - stored| = 0.00e+00
+code A disc_P2_0.04.jsonl      16 values, max |new - stored| = 0.00e+00
+code B slab_LH10_00_04.jsonl    4 values, max |new - stored| = 3.79e-11
+code B slab_LH10_04_08.jsonl    4 values, max |new - stored| = 3.97e-11
+code B slab_P2_00_08.jsonl      8 values, max |new - stored| = 4.18e-11
+code B slab_P2_08_16.jsonl      8 values, max |new - stored| = 4.76e-11
+code B disc_P2_c_up.jsonl      16 values, max |new - stored| = 4.83e-10
+code B disc_P2_f_up.jsonl      16 values, max |new - stored| = 4.66e-10
+LH10 disc (code A, h = 0.04) Phi = 0.1  eta_disc = 1.004136  eta_slab = 1.002745  disc - slab = +0.001390
+LH10 disc (code A, h = 0.04) Phi = 0.2  eta_disc = 1.017116  eta_slab = 1.011203  disc - slab = +0.005913
+LH10 disc (code A, h = 0.04) Phi = 0.3  eta_disc = 1.040959  eta_slab = 1.026101  disc - slab = +0.014857
+LH10 disc (code A, h = 0.04) Phi = 0.5  eta_disc = 1.147771  eta_slab = 1.082343  disc - slab = +0.065427
+LH10 disc (code A, h = 0.04) Phi = 0.7  eta_disc = 1.751992  eta_slab = 1.210884  disc - slab = +0.541108
+LH10 disc (code A, h = 0.04) Phi = 1.0  eta_disc = 1.481460  eta_slab = 1.896498  disc - slab = -0.415038
+compared 168 values; largest difference 4.83e-10
+REPRODUCED

@@ -1,0 +1,16 @@
+{"shape": "hex", "law": "P05", "h": 0.02, "Phi": 0.1, "sweep": "up", "eta": 0.9973478561714257, "converged": true, "resid": 8.19462590319342e-13, "n": 34640}
+{"shape": "hex", "law": "P05", "h": 0.02, "Phi": 0.2, "sweep": "up", "eta": 0.9894485884770545, "converged": true, "resid": 2.9110724417663887e-16, "n": 34640}
+{"shape": "hex", "law": "P05", "h": 0.02, "Phi": 0.3, "sweep": "up", "eta": 0.9764736022974058, "converged": true, "resid": 3.179861835003999e-16, "n": 34640}
+{"shape": "hex", "law": "P05", "h": 0.02, "Phi": 0.5, "sweep": "up", "eta": 0.9365491662405316, "converged": true, "resid": 2.661690312599774e-15, "n": 34640}
+{"shape": "hex", "law": "P05", "h": 0.02, "Phi": 0.7, "sweep": "up", "eta": 0.8811692878998336, "converged": true, "resid": 2.966009099972422e-16, "n": 34640}
+{"shape": "hex", "law": "P05", "h": 0.02, "Phi": 1.0, "sweep": "up", "eta": 0.7805997799299265, "converged": true, "resid": 3.977929097231936e-15, "n": 34640}
+{"shape": "hex", "law": "P05", "h": 0.02, "Phi": 1.2, "sweep": "up", "eta": 0.7106456221351172, "converged": true, "resid": 2.7015145676045905e-14, "n": 34640}
+{"shape": "hex", "law": "P05", "h": 0.02, "Phi": 1.4, "sweep": "up", "eta": 0.6445519520825937, "converged": true, "resid": 2.6877487830522197e-16, "n": 34640}
+{"shape": "hex", "law": "P05", "h": 0.02, "Phi": 1.7, "sweep": "up", "eta": 0.5590203104112067, "converged": true, "resid": 2.5130936574169565e-16, "n": 34640}
+{"shape": "hex", "law": "P05", "h": 0.02, "Phi": 2.0, "sweep": "up", "eta": 0.4908882950138868, "converged": true, "resid": 9.844804025455353e-13, "n": 34640}
+{"shape": "hex", "law": "P05", "h": 0.02, "Phi": 2.5, "sweep": "up", "eta": 0.4066601862259445, "converged": true, "resid": 9.761526089171194e-13, "n": 34640}
+{"shape": "hex", "law": "P05", "h": 0.02, "Phi": 3.0, "sweep": "up", "eta": 0.3465858646581204, "converged": true, "resid": 7.028882210138139e-13, "n": 34640}
+{"shape": "hex", "law": "P05", "h": 0.02, "Phi": 4.0, "sweep": "up", "eta": 0.2671665538843766, "converged": true, "resid": 6.247378863840147e-13, "n": 34640}
+{"shape": "hex", "law": "P05", "h": 0.02, "Phi": 5.0, "sweep": "up", "eta": 0.21721991878593722, "converged": true, "resid": 9.710896202915965e-13, "n": 34640}
+{"shape": "hex", "law": "P05", "h": 0.02, "Phi": 7.0, "sweep": "up", "eta": 0.15804084688641473, "converged": true, "resid": 9.569490042375828e-13, "n": 34640}
+{"shape": "hex", "law": "P05", "h": 0.02, "Phi": 10.0, "sweep": "up", "eta": 0.11220551316425613, "converged": true, "resid": 9.763638802385565e-13, "n": 34640}
