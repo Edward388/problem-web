@@ -1,0 +1,44 @@
+PASS sphere: R = radius, h = 2 (paper: h = 2)
+PASS cube (edge 1): R = 1/2, h = 2
+PASS infinite cylinder: R = radius, h = 1 (paper: h = 1)
+PASS infinite slab: R = half-thickness, h = 0 (paper: h = 0)
+PASS tetrahedron vertices: all six edges have length 1
+PASS V = 1/(6 sqrt 2) = 0.117851, F = sqrt 3 = 1.732051
+PASS exact minimal width (facet-vertex and edge-edge pairs) = 0.707107 = 1/sqrt 2
+PASS sampled minimal width over 200000 directions = 0.708491 >= 1/sqrt 2
+PASS the segment joining midpoints of opposite edges lies in K, has length 1/sqrt 2 = width along it: R = 1/(2 sqrt 2) is attained
+PASS tetrahedron: h >= 3 sqrt 3 - 1 = 4.196152 > 2 for every choice of R allowed by the rule (Lemma A)
+PASS tetrahedron: 3V/F = inradius = 0.204124 < R_min = 0.353553 (h <= 2 would need R <= 3V/F)
+     H      h (axis in frame)   minimal width   h lower bound (any frame, Lemma A)
+PASS cone H = 0.05: sampled minimal width 0.056324 >= exact formula 0.050000
+    0.05   2.001874            0.050000        2.001874
+PASS cone H = 0.05: h = 2.001874 > 2 with the axis as one of the three directions
+PASS cone H = 0.05 <= 1: minimal width = H, so h > 2 under every reading of R
+PASS cone H = 0.2: sampled minimal width 0.206321 >= exact formula 0.200000
+    0.20   2.029706            0.200000        2.029706
+PASS cone H = 0.2: h = 2.029706 > 2 with the axis as one of the three directions
+PASS cone H = 0.2 <= 1: minimal width = H, so h > 2 under every reading of R
+PASS cone H = 0.5: sampled minimal width 0.506315 >= exact formula 0.500000
+    0.50   2.177051            0.500000        2.177051
+PASS cone H = 0.5: h = 2.177051 > 2 with the axis as one of the three directions
+PASS cone H = 0.5 <= 1: minimal width = H, so h > 2 under every reading of R
+PASS cone H = 1: sampled minimal width 1.006305 >= exact formula 1.000000
+    1.00   2.621320            1.000000        2.621320
+PASS cone H = 1: h = 2.621320 > 2 with the axis as one of the three directions
+PASS cone H = 1 <= 1: minimal width = H, so h > 2 under every reading of R
+PASS cone H = 1.5: sampled minimal width 1.506295 >= exact formula 1.500000
+    1.50   3.204163            1.500000        3.204163
+PASS cone H = 1.5: h = 3.204163 > 2 with the axis as one of the three directions
+PASS cone H = 2: sampled minimal width 1.788863 >= exact formula 1.788858
+    2.00   3.854102            1.788858        3.341648
+PASS cone H = 2: h = 3.854102 > 2 with the axis as one of the three directions
+PASS cone H = 5: sampled minimal width 1.961167 >= exact formula 1.961162
+    5.00   2.659412            1.961162        2.588349
+PASS cone H = 5: h = 2.659412 > 2 with the axis as one of the three directions
+PASS cone H = 20: sampled minimal width 1.997507 >= exact formula 1.997505
+   20.00   2.153748            1.997505        2.149814
+PASS cone H = 20: h = 2.153748 > 2 with the axis as one of the three directions
+PASS cone H = 1: h = 1/2 + (3/2) sqrt 2 = 2.621320
+PASS closed form h = 1/2 + (3/2) sqrt(1 + H^2) > 2 on (0, 2]; -> 2 as H -> 0
+PASS closed form h = 3 (1 + sqrt(1 + H^2))/H - 1 > 2 for H >= 2; -> 2 as H -> infinity
+ALL PASS
