@@ -2165,6 +2165,8 @@ Round 41 closed. Four results were added (local problems on two-ended groups, fo
 
 2027-01-01: Result R74 added (partly known): in age-structured fishery models satisfying the stated selectivity-maturity ordering and concavity of log spawners-per-recruit, the spawning stock at maximum sustainable yield is at most half the unfished level; there is no positive lower bound, and 1/2 is sharp. Checked independently by two AI agents; not peer reviewed. It came from the round-86 science attempt on the fishery design rule S_MSY <= S_0/2, which was settled by short arguments.
 
+2027-01-01: H-SHE-STEPS added to Wildcards (final score 14: two fresh scorers 13 and 14; the split cell C7 decided by a third scorer). First cases by exact certificates: single-phase N = 2..9 solvable, N = 10..14 not (two independent codes), three-phase N = 2..20 solvable. The openness step across the roots of D(s) is written by one agent only.
+
 ## Problem Awards
 
 **Problem Awards.** Awards ranging from US$1 up to US$1,000,000 are offered for new conjectures that prove to be problems of lasting depth. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and whether an award is given, and its amount, is decided by the importance of the problem.
