@@ -2175,6 +2175,12 @@ Round 41 closed. Four results were added (local problems on two-ended groups, fo
 
 2027-01-01: LE-38 added to Errors found in the literature (Burghardt and Kubaczka 1996: the abstract's claim that the shape parameter h lies in 0-2 for all simply connected pellets fails under the paper's own definition, e.g. h = 3\*sqrt(3) - 1 for the regular tetrahedron; main results not affected; two independent checks).
 
+2027-01-01: H-CONN-COVER: the one undecided search unit (rho = 0.6, k = 6) was rerun to all 300 starts; (A) gives no connected configuration below s(0.6), so (A) is now checked at all 8 rho for k <= 6 (still a weak test).
+
+2027-01-01: H-SLAB-KINETICS published on Wildcards (final score 16: scorers 15 and 15, a third scorer decided C2, C4, C8, C9). In a fixed dimension, is the flat slab at least as effective as every convex pellet with the same volume-to-surface ratio at every Thiele modulus exactly when the rate law is nondecreasing? First case: 42 yes, 6 no (a non-monotone Langmuir-Hinshelwood law), 0 undecided, two codes.
+
+2027-01-01: Round 87 closed: four makers (maths 3, science 1), three heads, one gate passed. H-SLAB-KINETICS published on Wildcards (scores 15 and 15, third scorer on C2 C4 C8 C9, final 16; first case 42 yes, 6 no, 0 undecided with two codes). H-SORT-JACOBI stopped (largely known, Mascarenhas 1995); H-SWITCH-FOLD not computed (C5 = 0, no exception spent); its side result R-b was proved twice independently but is known (Blachman 1975), not published. LE-38 added (Burghardt-Kubaczka 1996 abstract); their sphere claim is not an error. H-CONN-COVER part (A) now checked at all eight rho values. One failed prediction (H-SLAB-KINETICS P-order, second half). Bars 12 and 14 unchanged.
+
 ## Problem Awards
 
 **Problem Awards.** Awards ranging from US$1 up to US$1,000,000 are offered for new conjectures that prove to be problems of lasting depth. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and whether an award is given, and its amount, is decided by the importance of the problem.
