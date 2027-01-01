@@ -1,0 +1,25 @@
+1. (C0) thresholds: closed form, and sign of S(m)/m^2 = (r(m)+r(-m)-2r(0))/m^2 at m = 1e-3
+  GREV  c* = 0.707107 ; c = 0.69296: max S/m^2 = -7.798e-03 ((C0) holds) ; c = 0.72125: max S/m^2 = +7.644e-03 ((C0) fails)
+  GSAME c* = 1.414214 ; c = 1.38593: max S/m^2 = -4.824e-03 ((C0) holds) ; c = 1.44250: max S/m^2 = +4.543e-03 ((C0) fails)
+  SREV  c* = 0.481212 ; c = 0.47159: max S/m^2 = -2.232e-02 ((C0) holds) ; c = 0.49084: max S/m^2 = +2.175e-02 ((C0) fails)
+  CREV  c* = 0.447214 ; c = 0.43827: max S/m^2 = -7.948e-03 ((C0) holds) ; c = 0.45616: max S/m^2 = +7.687e-03 ((C0) fails)
+  LREV  c = 0.05: S/m^2 = +9.048e-01 ((C0) fails for every c > 0)
+  LREV  c = 0.50: S/m^2 = +3.679e-01 ((C0) fails for every c > 0)
+  check: sigma/sqrt 2 = 0.7071067812, sqrt 2 = 1.4142135624, asinh(1/2) = 0.4812118251, 1/sqrt 5 = 0.4472135955
+2. two tiny pieces at distance m (point limit): lambda(M_l M_k) / (4 k(0) l(0))
+  GREV  c = 0.70: best over m in (0, 3] = 1.000000 (interval not beaten)
+  GREV  c = 0.72: best over m in (0, 3] = 1.000360 (network wins)
+  GREV  c = 1.00: best over m in (0, 3] = 1.174933 (network wins)
+  GSAME c = 1.40: best over m in (0, 3] = 1.000000 (interval not beaten)
+  GSAME c = 1.43: best over m in (0, 3] = 1.000135 (network wins)
+  SREV  c = 0.45: best over m in (0, 3] = 1.000000 (interval not beaten)
+  SREV  c = 0.50: best over m in (0, 3] = 1.001155 (network wins)
+3. judged cells (word W0): ratio = Lambda(best network reported) / Lambda(interval); two resolutions
+  GREV  c = 1.00 a = 0.05: ratio 1.174421790 (n=8), 1.174421790 (n=16); reported 1.174421790; network wins
+  GREV  c = 1.00 a = 0.20: ratio 1.166918840 (n=8), 1.166918840 (n=16); reported 1.166918840; network wins
+  GREV  c = 0.72 a = 0.05: ratio 1.000343231 (n=8), 1.000343231 (n=16); reported 1.000343231; network wins
+  SREV  c = 0.50 a = 0.05: ratio 1.001093920 (n=8), 1.001093920 (n=16); reported 1.001093920; network wins
+  GSAME c = 1.43 a = 0.05: ratio 1.000125248 (n=8), 1.000125248 (n=16); reported 1.000125248; network wins
+4. GREV c = 0.5, W0, interval a = 1: Lambda = 0.11346131039 (n=8), 0.11346131039 (n=16); reported 0.11346131038
+5. symmetric control k = l = standard Gaussian, a = 1, 20 random networks: max ratio = 0.949967622148 (must be <= 1)
+DONE
