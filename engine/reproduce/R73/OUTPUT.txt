@@ -1,0 +1,12 @@
+Run 2027-01-01 (python3 -I r73_check.py, about 8 s):
+
+Part 1: lattice analogue of Claim 1, h=0.25, m=10 cells, sets inside a window of 24 cells, 30 random sets plus 9 one-gap sets per kernel
+  asymmetric Laplace, c=0.7, rates 1 and 3      rho(interval)=0.1704137474  max rel. excess of a set over the interval: traces -3.30e-02, rho -1.86e-02  OK
+  Gaussian, drift c=1.5, sigma=1                rho(interval)=0.2261308714  max rel. excess of a set over the interval: traces -3.40e-02, rho -1.96e-02  OK
+  Gamma(2, 0.8) starting at c=-1 (one-sided)    rho(interval)=0.6589567359  max rel. excess of a set over the interval: traces -4.17e-02, rho -1.94e-02  OK
+  Gumbel, c=0.4, b=1.2 (skewed)                 rho(interval)=0.4992960080  max rel. excess of a set over the interval: traces -3.45e-02, rho -1.95e-02  OK
+  logistic, drift c=-2, s=0.6                   rho(interval)=0.1235236160  max rel. excess of a set over the interval: traces -2.19e-02, rho -1.22e-02  OK
+Part 2: converse (Claim 2) for a continuous density that is not log-concave
+  g = (N(-1.5, 0.3^2) + N(1.5, 0.3^2))/2; midpoint failure at v=0, d=1.5: g(v)^2=2.456e-11 < g(v-d) g(v+d)=4.421e-01
+  drift c=-v=0, total length a=0.2 (Nystrom step 0.01): interval [0, a]: rho=2.3441e-06; [0, 0.1] U [1.5, 1.6]: rho=6.5889e-02  two pieces win
+ALL PASS
