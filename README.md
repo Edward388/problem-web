@@ -2146,6 +2146,8 @@ Round 41 closed. Four results were added (local problems on two-ended groups, fo
 
 2027-01-01: Results: R73 added. For every log-concave dispersal density on the line, drift included, an interval maximises the spectral radius and every closed-walk integral of the restricted integral operator among sets of the same length; conversely, for a continuous density that is not log-concave, some shift and some union of two intervals beats the interval. It arose when the round-85 head H-RESERVE-LOGCONCAVE (marine reserve design) was settled at the gate; each direction has two independent proofs; novelty: partly known (the even, decreasing case is known).
 
+2027-01-01: Literature record LE-18 withdrawn (different order of limits; no error in the paper). Bordelon-Pehlevan eq. (21) is stated for d to infinity first; in that order (fixed width 256, d from 1024 to 8192) the three-layer minus two-layer exponent gap falls from 0.052 to 0.015 (two codes, 48 runs, rule committed first). The depth gain we saw at N/d >= 1/4 is our own finite-size observation. Moved to Refuted and withdrawn.
+
 ## Problem Awards
 
 **Problem Awards.** Awards ranging from US$1 up to US$1,000,000 are offered for new conjectures that prove to be problems of lasting depth. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and whether an award is given, and its amount, is decided by the importance of the problem.
@@ -2625,19 +2627,6 @@ First published 2026-12-30
 - Status: unresolved discrepancy
 - Found: 2026-12-30
 - Links: [Issue](https://github.com/Edward388/problem-web/issues/16) · [Paper (arXiv)](https://arxiv.org/abs/2303.08083) · [Our computation](https://github.com/Edward388/problem-web/tree/main/engine/reproduce/LE-14)
-
-### LE-18. Depth dependence of the scaling exponent in deep linear networks: our finite-size runs vs Bordelon-Pehlevan eq. (21) (probably a different order of limits; check under way)
-
-First published 2026-12-31
-
-- Source: B. Bordelon, C. Pehlevan, arXiv:2502.02531v3, Sec. 4, eq. (21) and eq. (1) (muP parametrisation); approximate dimension-free DMFT, d to infinity first. Original PDF: checked.
-- Kind: numerical mismatch
-- What it says: Eq. (21) gives the training-time exponent of the loss of deep linear networks in the rich (muP) regime as 2 beta/(1 + beta), the same at every depth; at beta = 0.5 this is 0.667. It is an approximate dynamical mean-field result, not a theorem.
-- What we found: In the paper's own parametrisation (eq. (1), gamma0 = 1, rate gamma0^2 N, gradient flow) at d = 1024, alpha = 2, beta = 0.5, time window [10, 10^3], three seeds, two independent codes agreeing within 0.0007, the fitted exponent of the loss is 0.634 / 0.648 / 0.650 for two layers and 0.686 / 0.723 / 0.731 for three layers at widths N = 256 / 1024 / 2048. The three-layer minus two-layer gap is 0.052 / 0.075 / 0.082 (standard errors 0.002-0.004) and grows with the width instead of vanishing. Cause not identified. Possible explanations on the paper's side: eq. (21) is an approximate theory for d to infinity first, so finite d = 1024 and the finite time window may matter. Possible explanations on our side: an error in our implementation of the parametrisation, rate or loss; one initial-loss diagnostic of our own run was slightly outside its preset band (1.10 against 1.10). A larger-d scan and a third implementation written from the paper's equations alone are under way. Correction (2026-12-31, same day): eq. (21) is stated for the input dimension d going to infinity first and then the width N, i.e. N/d -> 0, and for t -> infinity. All our cells have N/d between 1/4 and 2, and the gap shrinks as N/d decreases (0.082, 0.075, 0.052 at N/d = 2, 1, 1/4), the direction the paper's order of limits needs. A third implementation written from the paper's equations alone agrees with our two codes (no implementation error found). So this is most likely a different setting, not an error in the paper; a scan at fixed N = 256 with d = 2048, 4096, 8192 is running, and the entry will be withdrawn if the gap tends to 0 there.
-- Evidence: Original opened (eq. (1), Sec. 4, eq. (21)). Two independent implementations (gradient-flow codes A and B), 36 runs, all complete, decision rule and predictions committed before the runs. Not yet a confirmed error. Three implementations agree (slopes within 0.0006).
-- Status: unresolved discrepancy
-- Found: 2026-12-31
-- Links: [Issue](https://github.com/Edward388/problem-web/issues/18) · [Paper (arXiv)](https://arxiv.org/abs/2502.02531)
 
 ## Archive
 
