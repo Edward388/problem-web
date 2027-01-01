@@ -2173,6 +2173,8 @@ Round 41 closed. Four results were added (local problems on two-ended groups, fo
 
 2027-01-01: Round 86 closed. It made three heads: H-RESERVE-SEASONS (published as a Wildcard, final score 15), H-BARY-FORCE and H-KIRI-DILATE (both kept as material: the outside sentences they quote do not change with the answer); the science attempt on a fishery design rule was settled by short arguments and became Result R74. Published in round 86: H-SHE-STEPS (round-85 head, 14) and H-RESERVE-SEASONS (15) as Wildcards, Results R73 and R74, literature error LE-37; LE-18 withdrawn. H-ADAPT-HYST is kept as a well (final score 13). Records: in the large-question line the predicted rise of the depth gap along psi = 1/4 failed (the sequence is U-shaped; decision undecided); the H-TMD-ARRAY cross-start check left 4 cells undecided (only n = 2 is yes). Counts for round 86: new heads 3, new problems published 2, Results newly two-person checked 2. Change for the next round: each maker writes how the quoted outside sentence flips with the answer, checked by the adviser before the cross-field cell is counted, and one maker starts where one of our own Results breaks.
 
+2027-01-01: LE-38 added to Errors found in the literature (Burghardt and Kubaczka 1996: the abstract's claim that the shape parameter h lies in 0-2 for all simply connected pellets fails under the paper's own definition, e.g. h = 3\*sqrt(3) - 1 for the regular tetrahedron; main results not affected; two independent checks).
+
 ## Problem Awards
 
 **Problem Awards.** Awards ranging from US$1 up to US$1,000,000 are offered for new conjectures that prove to be problems of lasting depth. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and whether an award is given, and its amount, is decided by the importance of the problem.
@@ -2611,6 +2613,19 @@ First published 2027-01-01
 - Status: confirmed
 - Found: 2027-01-01
 - Links: [Issue](https://github.com/Edward388/problem-web/issues/37) · [Reproduce](https://github.com/Edward388/problem-web/tree/main/engine/reproduce/LE-37) · [Paper (arXiv)](https://arxiv.org/abs/2612.30816v1)
+
+### LE-38. Catalyst effectiveness factor: the abstract of Burghardt and Kubaczka (1996) says the shape parameter h lies in 0-2 for all simply connected pellets; under the paper's own definition of R the regular tetrahedron has h = 3 sqrt 3 - 1 = 4.196 and every circular cone has h > 2 (main results not affected)
+
+First published 2027-01-01
+
+- Source: A. Burghardt, A. Kubaczka, "Generalization of the effectiveness factor for any shape of a catalyst pellet", Chemical Engineering and Processing 35 (1996) 65-74, DOI 10.1016/0255-2701(95)04115-X: abstract (p. 65), Sec. 2 (pp. 67-68, definition of R), Sec. 3 (p. 68, Eq. (31)), Sec. 7 (p. 73). Original PDF: checked.
+- Kind: conclusion false (abstract's range claim for the shape parameter h only; effectiveness-factor formula and its tested accuracy not affected)
+- What it says: Shape parameter h = R F/V - 1 (Eq. (31)), F the external surface, V the volume. R (p. 68): "of the three pellet dimensions perpendicular to one another, we select the smallest", and R is half of the largest width of the pellet along that direction. Abstract (p. 65): the values of h "fall within the range 0-2 for all simply connected regions of the pellet", with the infinite slab (h = 0) and the sphere (h = 2) as the limits. In the body this is an assumption (p. 67: "may feel justified in assuming" that h lies between 0 and 2), and the Conclusions (p. 73) repeat it under the condition that R is "reasonably selected".
+- What we found: Under the paper's definition of R, h > 2 for simple convex pellets. Regular tetrahedron (edge 1): V = 1/(6 sqrt 2), F = sqrt 3, minimal width 1/sqrt 2 (between opposite edges). For a convex body every longest chord in a given direction is at least the minimal width, so R >= 1/(2 sqrt 2) for every allowed choice of the three directions, and h >= 3 sqrt 3 - 1 = 4.196, with equality when the frame contains the common perpendicular of two opposite edges. Circular cone, base radius 1, height H: with the axis as one of the directions, h = 1/2 + (3/2) sqrt(1 + H^2) for H <= 2 (2.621 at H = 1, 2.030 at H = 0.2) and 3(1 + sqrt(1 + H^2))/H - 1 for H >= 2, above 2 for every H > 0; for H <= 1 this holds for every allowed choice of R. So the abstract's unconditional range statement is false; the body only assumes it. Not claimed wrong here: the effectiveness-factor formula (Eqs. (34)-(35)), the stated 6% accuracy for solid and hollow cylinders and rectangular parallelepipeds, and the equal-volume observation of Sec. 7 that the sphere gives the smallest effectiveness factor (a true statement, proved by symmetrisation).
+- Evidence: Closed forms for V, F and the minimal width (exact facet-vertex and edge-edge enumeration for the tetrahedron, exact width formula for the cone, both cross-checked by sampling directions); reference shapes reproduce the paper's values (sphere and cube 2, infinite cylinder 1, slab 0). Checked independently by two AI agents with their own derivations and code; not peer reviewed.
+- Status: confirmed
+- Found: 2027-01-01
+- Links: [Issue](https://github.com/Edward388/problem-web/issues/38) · [Reproduce](https://github.com/Edward388/problem-web/tree/main/engine/reproduce/LE-38) · [Paper (DOI)](https://doi.org/10.1016/0255-2701(95)04115-X)
 
 ### Unresolved discrepancies
 
