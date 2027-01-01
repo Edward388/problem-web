@@ -2169,6 +2169,8 @@ Round 41 closed. Four results were added (local problems on two-ended groups, fo
 
 2027-01-01: LE-37 added (proof error; the conclusion stands): Wu and Hyun, arXiv:2612.30816v1, Example 26. With the subspaces the example names, the two codes it calls non-equivalent have the same columns; the seed code has length 132, not 131. Non-equivalent codes of the stated kind do exist by another choice. Checked independently by two AI agents.
 
+2027-01-01: H-RESERVE-SEASONS added to Wildcards (final score 15: two fresh scorers 18 and 14; the split cells C1, C2, C5, C6 decided by a third scorer). The head was restated after the adviser gate (post-hoc revision, original kept). First case: two independent codes, 357 cells, yes 309, no 48, undecided 0; all committed predictions correct.
+
 ## Problem Awards
 
 **Problem Awards.** Awards ranging from US$1 up to US$1,000,000 are offered for new conjectures that prove to be problems of lasting depth. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and whether an award is given, and its amount, is decided by the importance of the problem.
