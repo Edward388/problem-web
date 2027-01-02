@@ -1,0 +1,14 @@
+c = sqrt 2, alpha = 2.0 ; window k in [-30, 170]; 110 steps; mode at k = 107
+relative residual of w_{k-1} = w_k H_w(k) on the bulk (w_k > 1e-10 max): 2.09e-15
+shape around the mode: ['0.4192', '0.6753', '0.8955', '1.0000', '0.9613', '0.8128', '0.6167']
+C1 check: strictly log-concave on the bulk: True
+C2 check: 2^(k-mode) w_k at k - mode = 0, 5, 10, 20, 40: ['0.14729914', '1.29913450', '2.36017725', '2.75734973', '2.77257369']
+C2 check: 2^k w_k increasing on [mode-10, mode+40]: True
+C3 check: sum w_k c^(1.5 k) over k < 60 (mode shifted to 0; terms decay like 0.84^k) = 7.309034
+C4 check: |Gamma(alpha - 2 pi i/ln c)| / Gamma(alpha) = exp(-23.211): nonzero, so P is not constant (amplitude tiny)
+C5 check: t =   0.3  P(|Y1-Y2|>t) = 0.801115700  P(cX>t) = 0.801115700
+C5 check: t =   1.0  P(|Y1-Y2|>t) = 0.537616481  P(cX>t) = 0.537616481
+C5 check: t =   3.0  P(|Y1-Y2|>t) = 0.252993522  P(cX>t) = 0.252993522
+C5 check: t =  10.0  P(|Y1-Y2|>t) = 0.064606343  P(cX>t) = 0.064606343
+C5 Monte Carlo (100000 pairs, seed 1): P(|Y1-Y2|>1) = 0.5381; exact P(cX>1) = 0.5376
+ALL DONE
