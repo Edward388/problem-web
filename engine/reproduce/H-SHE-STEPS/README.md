@@ -32,8 +32,9 @@ Requirements: Python 3 (standard library only). The last line is ALL CHECKS PASS
 
 - Openness across the roots of D(s): the set of s with a strict solution is open (the map theta -> (P_1, P_3, ...,
   P_(2N-1)) of odd power sums of cos theta_k has a Vandermonde-type Jacobian, nonsingular at distinct nodes in (0, 1)),
-  and D has finitely many roots, so a solvable s cannot hide at a root of D. This step is a short written argument by
-  one agent; it has not had a second independent reading.
+  and D has finitely many roots, so a solvable s cannot hide at a root of D. This step is a short written argument; it
+  has been proved a second time, independently, in a fresh session that saw only the statement (which also proves that
+  D is a nonzero polynomial of degree N(N-1)/2 for every N >= 2).
 - The Bezoutian congruence (a strict solution makes Bz(s) positive definite) is textbook-level; it is not re-proved here.
 - Python integer and Fraction arithmetic and the floating-point library used only for searching are trusted.
 
