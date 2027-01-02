@@ -1,0 +1,12 @@
+PRED inside_constraint_set = True
+PRED two_cycle_gain = 9/4
+N1(z)^2 = 2/7 + 0*sqrt2  N1(w)^2 = 2/7 + 0*sqrt2
+PRED collision_exact = True
+t+s = 4 + 0*sqrt2  (ts)^2 = 4 + 0*sqrt2
+PRED det_at_(1,1) = 7/16  PRED det_at_(2,2) = -7/9
+PRED variant_inside_constraint_set = True
+PRED det_variant_(1,1) = 70801/161604  PRED det_variant_(2,2) = -57109/73964
+PRED standard_gdn_edge_weight = 1
+true [0.5, 0.5] -> y [0.47036, 0.47036] -> Balle iterate after 5000 steps [0.5, 0.5] residual 0.0
+true [3.0, 3.0] -> y [0.566643, 0.566643] -> Balle iterate after 5000 steps [0.637401, 0.637401] residual 0.0
+ALL CHECKS PASS
