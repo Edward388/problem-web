@@ -1,0 +1,18 @@
+patterns: 8192
+lambda > 0 for no real A (P has non-negative coefficients, P(0) > 0): 8188
+remaining patterns: 4
+  f=1 d=0 contains X channel: False  P(t) = -1 t^2 + 1 t + 2  (c, e) = (1, 2)  c^2 + 4e = 9
+    window (ln t*, infinity), t* = (c + sqrt(9))/2 = 2
+  f=1 d=1 contains X channel: False  P(t) = -1 t^2 + 3 t + 4  (c, e) = (3, 4)  c^2 + 4e = 25
+    window (ln t*, infinity), t* = (c + sqrt(25))/2 = 4
+  f=2 d=0 contains X channel: False  P(t) = -1 t^2 + 2 t + 4  (c, e) = (2, 4)  c^2 + 4e = 20
+    window (ln t*, infinity), t* = (c + sqrt(20))/2 = 1 + sqrt 5
+  f=2 d=1 contains X channel: False  P(t) = -1 t^2 + 4 t + 8  (c, e) = (4, 8)  c^2 + 4e = 48
+    window (ln t*, infinity), t* = (c + sqrt(48))/2 = 2 + 2 sqrt 3
+all four windows contain (ln(2 + 2 sqrt 3), infinity): True
+consistent with the statement (8188 never, 4 with the listed polynomials): True
+q(0.1) = (2p - p^2) p^3 (1 - p)^11 = 5.962e-05
+q(0.25) = (2p - p^2) p^3 (1 - p)^11 = 2.887e-04
+q(0.3) = (2p - p^2) p^3 (1 - p)^11 = 2.723e-04
+q(0.4) = (2p - p^2) p^3 (1 - p)^11 = 1.486e-04
+q(0.5) = (2p - p^2) p^3 (1 - p)^11 = 4.578e-05
