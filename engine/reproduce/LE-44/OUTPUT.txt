@@ -1,0 +1,28 @@
+(a) identity check
+  M=[[1,1],[1,1]]: min row sum = 2 , M singular (det 0) so (||M^-1||)^-1 = 0
+  M=[[1,2],[2,1]]: min row sum = 3 , (||M^-1||_inf)^-1 = 1
+(b) Theorem 3 read with the stated identity; N=2, edges 1->2 and 2->1, w12=w21=1, DST root N=2, child 1, n_l=1
+  D = A - w12 B K1 = [['0', '-2'], ['-1', '-3']]
+  row sums of D - lambda I: |lambda|+2 and 1+|lambda+3|; RHS of (22) = ||-w21 B K2||_inf = 3/2
+  => region {min row sum <= 3/2} = closed disk |lambda+3| <= 1/2, contained in Re lambda <= -5/2
+  grid min over Re>=0 (|re|,|im|<=30) of min row sum = 2.0 > 3/2
+  closed loop protocol (4) sign, u_2 = K2 w21 (x1-x2) : [['0', '-7/2'], ['-1', '-9/2']] charpoly ['1', '9/2', '-7/2'] det = -7/2 (det<0 => a real eigenvalue > 0); Hurwitz: False eig: [ 0.676175+0.j -5.176175+0.j]
+  closed loop sign printed in (20), u_2 = K2 w21 (x2-x1) : [['0', '-1/2'], ['-1', '-3/2']] charpoly ['1', '3/2', '-1/2'] det = -1/2 (det<0 => a real eigenvalue > 0); Hurwitz: False eig: [ 0.280776+0.j -1.780776+0.j]
+  true induced norm: A-BK1 has eigenvalue 0.5615528128088303 >0, so (||(D-lambda I)^-1||)^-1 = 0 <= RHS at lambda = 0.5615528128088303 (condition (22) fails, as it should)
+(b2) same, N=3: DST edges (3,2),(2,1) (k1=2,k2=3), root 3 hears node 1 (w31=1), path (3,2),(2,1): n1=2, n2=1, l=2; all weights 1
+  node 1, condition (23): rows of D1-lambda I = |1+lambda|+1 and 2+|lambda| >= 2 on Re>=0 ; RHS ||B K2|| = 3/2
+  node 2, condition (22): rows of D2-lambda I = |lambda|+1/2 and 1+|lambda+3/2| >= 1/2 on Re>=0 ; RHS 2||B K3|| = 2/5
+  => with the stated identity both regions lie in Re lambda < 0 (node 1 region = disk |lambda+1| <= 1/2; node 2 region empty)
+  closed loop protocol (4) sign : charpoly ['1', '27/10', '33/10', '21/10', '-11/10'] ; Hurwitz (exact Routh): False ; eig: [-1.708485+0.j       -0.654898+1.262538j -0.654898-1.262538j
+  0.31828 +0.j      ]
+  closed loop sign printed in (20) : charpoly ['1', '23/10', '27/10', '29/10', '-9/10'] ; Hurwitz (exact Routh): False ; eig: [-1.835372+0.j       -0.353747+1.376199j -0.353747-1.376199j
+  0.242867+0.j      ]
+(c) Example 2 with the printed gains
+  block 1: at lambda=0 true (||D^-1||_inf)^-1 = 5/9 ; stated min-row-sum = 5 ; RHS ||BK5|| = 2 ; true-norm condition FAILS (0 in region) ; stated-identity value > RHS
+  block 2: at lambda=0 true (||D^-1||_inf)^-1 = 13/25 ; stated min-row-sum = 13/4 ; RHS ||BK5|| = 2 ; true-norm condition FAILS (0 in region) ; stated-identity value > RHS
+  block 3: at lambda=0 true (||D^-1||_inf)^-1 = 1/2 ; stated min-row-sum = 3 ; RHS ||BK4|| = 3 ; true-norm condition FAILS (0 in region) ; stated-identity value <= RHS
+  block 4: at lambda=0 true (||D^-1||_inf)^-1 = 1/2 ; stated min-row-sum = 3 ; RHS 2||BK6|| = 2 ; true-norm condition FAILS (0 in region) ; stated-identity value > RHS
+  block 5: at lambda=0 true (||D^-1||_inf)^-1 = 1/2 ; stated min-row-sum = 3 ; RHS ||BK6|| = 1 ; true-norm condition FAILS (0 in region) ; stated-identity value > RHS
+  Example 2 closed loop (matrix as printed), K6 = [1, 0] : exact Routh-Hurwitz -> True ; max Re eig (numpy) = -1.182259
+  Example 2 closed loop (matrix as printed), K6 = [0, 0] : exact Routh-Hurwitz -> True ; max Re eig (numpy) = -1.0
+ALL DONE
