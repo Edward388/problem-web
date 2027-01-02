@@ -1,0 +1,56 @@
+== 1. Smallest counterexample: phenalenyl (13 sites, three hexagons around one site) minus its central site
+PASS phenalenyl has 13 sites and one site common to its three hexagons
+PASS the 12 remaining sites induce a 12-cycle (all degrees 2)
+PASS control, phenalenyl: N = 13, N_db = 6, N - 2 N_db = 1, zeta = 1 (equality holds)
+PASS one-vacancy cluster: N = 12, N_db = 6, N - 2 N_db = 0, zeta = 2 (exact rank over Q): Eq. (2) fails
+== 2. Exhaustive: all connected induced honeycomb clusters (fixed site animals) with n <= NMAX sites
+     n = 1: fixed site animals 1, failures 0
+PASS n = 1: animal count 1 agrees with the two independent enumerations
+     n = 2: fixed site animals 3, failures 0
+PASS n = 2: animal count 3 agrees with the two independent enumerations
+     n = 3: fixed site animals 6, failures 0
+PASS n = 3: animal count 6 agrees with the two independent enumerations
+     n = 4: fixed site animals 14, failures 0
+PASS n = 4: animal count 14 agrees with the two independent enumerations
+     n = 5: fixed site animals 36, failures 0
+PASS n = 5: animal count 36 agrees with the two independent enumerations
+     n = 6: fixed site animals 94, failures 0
+PASS n = 6: animal count 94 agrees with the two independent enumerations
+     n = 7: fixed site animals 250, failures 0
+PASS n = 7: animal count 250 agrees with the two independent enumerations
+     n = 8: fixed site animals 675, failures 0
+PASS n = 8: animal count 675 agrees with the two independent enumerations
+     n = 9: fixed site animals 1838, failures 0
+PASS n = 9: animal count 1838 agrees with the two independent enumerations
+     n = 10: fixed site animals 5053, failures 0
+PASS n = 10: animal count 5053 agrees with the two independent enumerations
+     n = 11: fixed site animals 14016, failures 0
+PASS n = 11: animal count 14016 agrees with the two independent enumerations
+     n = 12: fixed site animals 39169, failures 2 (all are 12-cycles)
+PASS n = 12: animal count 39169 agrees with the two independent enumerations
+     n = 13: fixed site animals 110194, failures 0
+PASS n = 13: animal count 110194 agrees with the two independent enumerations
+PASS smallest failing cluster size is 12; the only failures there are the two orientations of the 12-cycle
+== 3. Pristine honeycomb tori, m x m unit cells (A_ij ~ B_ij, B_{i-1,j}, B_{i,j-1}), exact rank over Q
+PASS torus 2x2: N = 8, N - 2 N_db = 0, zeta = 0
+PASS torus 3x3: N = 18, N - 2 N_db = 0, zeta = 4 : Eq. (2) fails
+PASS torus 4x4: N = 32, N - 2 N_db = 0, zeta = 0
+PASS torus 5x5: N = 50, N - 2 N_db = 0, zeta = 0
+PASS torus 6x6: N = 72, N - 2 N_db = 0, zeta = 4 : Eq. (2) fails
+PASS torus 7x7: N = 98, N - 2 N_db = 0, zeta = 0
+PASS torus 8x8: N = 128, N - 2 N_db = 0, zeta = 0
+PASS torus 9x9: N = 162, N - 2 N_db = 0, zeta = 4 : Eq. (2) fails
+== 4. Tori with balanced vacancies (two per sublattice), 3 not dividing m, exact rank over Q
+PASS torus 4x4, vacancies A [(0, 0), (0, 2)], B [(1, 2), (3, 1)]: N = 28, N_db = 14, N - 2 N_db = 0, zeta = 2: Eq. (2) fails
+PASS torus 4x4, vacancies A [(0, 0), (3, 3)], B [(2, 1), (2, 2)]: N = 28, N_db = 14, N - 2 N_db = 0, zeta = 2: Eq. (2) fails
+PASS torus 5x5, vacancies A [(3, 2), (3, 3)], B [(0, 3), (2, 4)]: N = 46, N_db = 23, N - 2 N_db = 0, zeta = 2: Eq. (2) fails
+PASS torus 7x7, vacancies A [(4, 2), (6, 3)], B [(0, 6), (2, 6)]: N = 94, N_db = 47, N - 2 N_db = 0, zeta = 2: Eq. (2) fails
+== 5. Sanity: benzenoids (hole-free unions of hexagons) up to 7 hexagons (edge set = union of the hexagons), where the cited theorem applies
+PASS h = 1: 1 fixed benzenoids, zeta = N - 2 N_db for all of them
+PASS h = 2: 3 fixed benzenoids, zeta = N - 2 N_db for all of them
+PASS h = 3: 11 fixed benzenoids, zeta = N - 2 N_db for all of them
+PASS h = 4: 44 fixed benzenoids, zeta = N - 2 N_db for all of them
+PASS h = 5: 186 fixed benzenoids, zeta = N - 2 N_db for all of them
+PASS h = 6: 813 fixed benzenoids, zeta = N - 2 N_db for all of them
+PASS h = 7: 3640 fixed benzenoids, zeta = N - 2 N_db for all of them
+ALL PASS
