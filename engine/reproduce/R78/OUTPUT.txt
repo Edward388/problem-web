@@ -1,0 +1,19 @@
+d 2 upper (uniform-order routing, certified by assignment potentials): 1 all channels equal: True
+  c0 (0, 1) pi* [1, 0, 2, 3]
+  potentials u ['1/2', '0', '0', '0']
+  potentials v ['0', '1/2', '0', '0']
+d 2 dual witness: orbit size 8 lambda 1/8 lower bound LB = 1
+d 2 RESULT gamma_min(2,2) = 1
+d 3 upper (uniform-order routing, certified by assignment potentials): 4/3 all channels equal: True
+  c0 (0, 1) pi* [1, 0, 5, 2, 3, 4, 6, 7]
+  potentials u ['2/3', '0', '1/6', '0', '1/6', '0', '0', '0']
+  potentials v ['0', '1/3', '0', '0', '0', '0', '0', '0']
+d 3 dual witness: orbit size 24 lambda 1/24 lower bound LB = 4/3
+d 3 RESULT gamma_min(2,3) = 4/3
+d 4 upper (uniform-order routing, certified by assignment potentials): 3/2 all channels equal: True
+  c0 (0, 1) pi* [1, 0, 5, 2, 3, 4, 9, 6, 7, 8, 10, 11, 12, 13, 14, 15]
+  potentials u ['7/12', '0', '1/12', '0', '1/12', '0', '0', '0', '1/12', '0', '0', '0', '0', '0', '0', '0']
+  potentials v ['0', '5/12', '0', '1/12', '0', '1/12', '0', '0', '0', '1/12', '0', '0', '0', '0', '0', '0']
+d 4 dual witness: orbit size 192 lambda 1/192 lower bound LB = 3/2
+d 4 RESULT gamma_min(2,4) = 3/2
+CHECK DONE
