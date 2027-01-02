@@ -1,0 +1,11 @@
+N = 12: alpha = [1, 0, -1, 0, 1, 0, -1, 0, 1, 0, -1, 0]
+L alpha == 2 alpha: True
+zero entries: 6  claimed at most l = 4 ; |I_alpha| = 6  claimed min = 8
+N = 12: L alpha == 2 alpha: True, zeros = 6, claimed at most l = 4
+N = 24: L alpha == 2 alpha: True, zeros = 12, claimed at most l = 8
+N = 36: L alpha == 2 alpha: True, zeros = 18, claimed at most l = 12
+N = 48: L alpha == 2 alpha: True, zeros = 24, claimed at most l = 16
+N = 60: L alpha == 2 alpha: True, zeros = 30, claimed at most l = 20
+N divisible by 3, N <= 60, where the maximal number of zeros exceeds l = N/3: (N, max zeros, l)
+[(12, 6, 4), (24, 12, 8), (36, 18, 12), (48, 24, 16), (60, 30, 20)]
+ALL PASS

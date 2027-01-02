@@ -1,0 +1,19 @@
+rank H = 2: True
+all pairs independent (so span{h_i : i in I_alpha} = R^2 for every eigenvector alpha): True
+eigenvalue 0: alpha = c*1, I_alpha = V, span = R^2
+L*1 = [0, 0, 0]  rows of L-3I all equal (rank 1): True
+c = [-1, -1, 1]
+b = [(0, -1), (1, 0), (-1, 1)]
+sum_i b_i = (0, 0)
+(L kron I)b == 3b : True
+Htilde b == 0 : True
+Theorem 1(i) conclusion fails: x(t) = x* + cos(3t) b with b != 0 is a solution of the flow (5).
+eps = 1/10  |(p,q)|^2 after 5 steps = 15386239549/10000000000  == (1+9eps^2)^5 : True
+eps = 1/1000  |(p,q)|^2 after 5 steps = 1000045000810007290032805059049/1000000000000000000000000000000  == (1+9eps^2)^5 : True
+eps = 1/1000000  |(p,q)|^2 after 5 steps = 1000000000045000000000810000000007290000000032805000000059049/1000000000000000000000000000000000000000000000000000000000000  == (1+9eps^2)^5 : True
+so for every eps > 0 the discrete iteration from xhat(0)=b, vhat(0)=0 diverges (ratio > 1 per step),
+while eps* of Theorem 3 is a minimum over eigenvalues with nonzero real part and is positive.
+M beta == 3i beta (integer entries, exact): True
+eps = 1/10  full iteration: |u_20|^2/|u_0|^2 == (1+9eps^2)^20 : True
+eps = 1/1000  full iteration: |u_20|^2/|u_0|^2 == (1+9eps^2)^20 : True
+ALL PASS
