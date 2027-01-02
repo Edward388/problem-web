@@ -1,0 +1,7 @@
+law   convex window of Q (h-range, grid points)
+W1    [0.93, 2.07], 233 points
+u^2   none (concave on the grid)
+LH10  none (concave on the grid)
+W1 thin-body Jensen: E[H] = 1.4895, E Q(H) = 0.609145, Q(E H) = 0.595857, excess = +2.230%
+reported 2-D margin (H-SLAB-KINETICS counterexample folder): +1.4259% at Aris modulus 1.4051
+CHECK DONE
