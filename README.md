@@ -2295,6 +2295,8 @@ Round 41 closed. Four results were added (local problems on two-ended groups, fo
 
 2027-01-02: Round 89 closed. Seven makers (maths 3 plus one from our own records, science 2, engineering 1) made two heads: H-KRON-MESH was stopped at the adviser gate (its one-dimensional case is known, van Ravenstein 1989, and no outside result changes with the answer) and kept as material; H-SCALE-MARGINAL (pattern scaling in reaction-diffusion models) received the round's single exception to the outside-evidence rule, and its first case looks like the yes side in two codes, with the remaining cases still computing. Five makers found no head: the first case fell within ten minutes or no outside-field consequence was found. Published: H-SLAB-CONCAVE in Wildcards (final score 14). Results R79 (local convergence of the level-set map near the ball) and R80 (the ear-incenter map on kites) added after independent proofs. New structure wells: DIGITFACTOR (score 12, kept as a well; not rescored, no new evidence) and PARSQ; LEVELMAP stays at 13. Literature error LE-44 added. Records: refutations 0, failed predictions 6, corrections 3. Counts for round 89: new heads 2, new problems published 1, Results newly two-person checked 2. Change for the next round: makers start from a published sentence of another field that rests on an unproved mathematical assumption and build the head from it. Bars 12 and 14 unchanged.
 
+2027-01-02: LE-45 added to Errors found in the literature (issue #45): in arXiv 2405.11545v1, the sign of one Jacobian entry and two eigenvalues in the Fig. 3 caption are misprinted; both confirmed by two independent checks; the paper's conclusions are unaffected, and the oscillation it reports belongs to the stated reduced model (a different model, not an error). H-BAND-TOP known map, cell D: numerical evidence for the p2 half added (two independent codes, convergence-based): a p2 potential whose lowest band peaks inside the zone; no rescoring.
+
 ## Problem Awards
 
 **Problem Awards.** Awards ranging from US$1 up to US$1,000,000 are offered for new conjectures that prove to be problems of lasting depth. Each submission is assessed against the engine's criteria (evidence, novelty, and resistance to known methods), and whether an award is given, and its amount, is decided by the importance of the problem.
@@ -2824,6 +2826,19 @@ First published 2027-01-01
 - Status: confirmed
 - Found: 2027-01-01
 - Links: [Issue](https://github.com/Edward388/problem-web/issues/44) · [Reproduce](https://github.com/Edward388/problem-web/tree/main/engine/reproduce/LE-44) · [arXiv](https://arxiv.org/abs/2603.16182)
+
+### LE-45. Santos Gutierrez, Chekroun and Koren (arXiv 2024): one Jacobian entry in (B1) has the wrong sign, and the Fig. 3 caption gives a case-B eigenvalue with imaginary part ten times too large and repeats it for case C; the conclusions are unaffected
+
+First published 2027-01-02
+
+- Source: M. Santos Gutierrez, M. D. Chekroun, I. Koren, "Dynamical regimes of CCN activation in adiabatic air parcels", arXiv:2405.11545v1 [physics.ao-ph] (19 May 2024). Model (SRKa)-(SRKb) in Sec. 2; Table 1; Sec. 3; Fig. 3 caption; App. B, Eq. (B1). Original PDF: arXiv v1 checked; no journal version found.
+- Kind: formula error and caption slips (sign of one Jacobian entry; two eigenvalues in the Fig. 3 caption); conclusions unaffected
+- What it says: (B1), first line, writes the (2,2) entry of the Jacobian at the equilibrium (6) as "3DBr0^-5 - DAr0^-3"; the second line writes it as D r0^-3 (3/(tau alpha) - 2A). The Fig. 3 caption gives "lambda = 0.004 +- 0.168i" for both case B (tau^-1 = 1.2e-3 %/s) and case C (tau^-1 = 1.4e-3 %/s); the text says that in case C the parcel equilibrates (regime R3).
+- What we found: Differentiating (SRKb) in x = r^2 gives D A r0^-3 - 3 D B r0^-5, the negative of the first line of (B1); the second line equals the correct value (using B/r0^2 = A - 1/(tau alpha)), and the trace, the determinant (B3) and alpha_max = 4A^3 D/(243 B^2) follow from the correct value, so this is a formula slip only. With the printed parameters (A = 1.4e-3 um, B = 3.5e-4 um^3, D = 50 um^2/s, alpha = 0.011) the Jacobian eigenvalues are 0.003955 +- 0.016871i in case B (imaginary part ten times smaller than printed; real part agrees) and -0.003539 +- 0.006196i in case C (stable, as the text says; the caption copies case B). The trace vanishes at tau^-1 = 1.08423e-3 and 1.34671e-3 %/s, so case B lies inside and case C outside the unstable window, as the text states. The conclusions (regimes R1-R3, Propositions 1-2, alpha_max) are unaffected. Remark, not an error: the equilibrium and the limit cycle belong to the reduced model (3), whose reduction the authors state in Sec. 2; with the unreduced condensation rate r (S - f(r)), S + alpha r^3/(3D) grows exactly like tau^-1 t, so that model has no equilibrium and no periodic orbit. Not claimed: the small difference for case A (imaginary part 0.00529 versus printed 0.0056).
+- Evidence: Symbolic differentiation of the Jacobian, and eigenvalues at the equilibrium in double precision and with exact rationals and 40-digit decimals. Checked independently by two AI agents with their own code; not peer reviewed.
+- Status: confirmed
+- Found: 2027-01-02
+- Links: [Issue]() · [Reproduce](https://github.com/Edward388/problem-web/tree/main/engine/reproduce/LE-45) · [arXiv](https://arxiv.org/abs/2405.11545)
 
 ### Unresolved discrepancies
 
