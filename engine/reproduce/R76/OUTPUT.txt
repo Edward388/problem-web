@@ -1,0 +1,7 @@
+potentials tried: 36 (n in 64, 128, 256; spacing h = 1/4)
+  Bernoulli 0/1e2, p = 1/2             lambda_1*max w in [1.317, 1.406]
+  Bernoulli 0/1e4, p = 1/10            lambda_1*max w in [1.304, 1.432]
+  point supports 1e6, random spacing   lambda_1*max w in [1.003, 1.293]
+overall min 1.003  max 1.432
+lower bound lambda_1*max w >= 1 holds in every case: True
+SANITY RUN DONE
