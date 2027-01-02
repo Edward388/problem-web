@@ -1,5 +1,10 @@
 # H-SLAB-KINETICS: reproduce
 
+**Status: refuted and withdrawn (2027-01-01).** The "if" side fails in n = 2: the increasing rate law W1 puts a thin convex
+trapezoid above the slab at equal Aris modulus (+1.43%), by three independent codes. See counterexample/ (README.md, one script,
+OUTPUT.txt). The material below is the first-case evidence as published on 2027-01-01; it stays as it was. Its shapes were not
+thin, which is why it did not see the failure.
+
 Head: fix n >= 2. For a rate law f on [0,1] (f(0) = 0, f > 0 on (0,1], f(1) = 1, continuous, locally Lipschitz on (0,1];
 zero order admitted through its obstacle form), is the flat slab, at equal Aris length L = V/S, at least as effective as
 every convex body in R^n at every Aris modulus Phi if and only if f is nondecreasing? Effectiveness eta = mean of f(u) over

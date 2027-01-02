@@ -1,0 +1,7 @@
+100x16_P6_a0.9 Nz=100 Ne=16 P=6 alpha=0.9 Phi=L=1.405096 eta_trap=0.4177433134 eta_slab=0.4118342706 gain=+1.434811% newton_it=7 residual=4.1e-12
+200x24_P6_a0.9 Nz=200 Ne=24 P=6 alpha=0.9 Phi=L=1.405096 eta_trap=0.4177080521 eta_slab=0.4118342706 gain=+1.426249% newton_it=7 residual=3.3e-11
+400x32_P6_a0.9 Nz=400 Ne=32 P=6 alpha=0.9 Phi=L=1.405096 eta_trap=0.4177065054 eta_slab=0.4118342706 gain=+1.425873% newton_it=7 residual=8.8e-11
+800x40_P6_a0.9 Nz=800 Ne=40 P=6 alpha=0.9 Phi=L=1.405096 eta_trap=0.4177067202 eta_slab=0.4118342706 gain=+1.425925% newton_it=7 residual=3.3e-10
+1200x48_P6_a0.9 Nz=1200 Ne=48 P=6 alpha=0.9 Phi=L=1.405096 eta_trap=0.4177067217 eta_slab=0.4118342706 gain=+1.425926% newton_it=7 residual=6.7e-10
+800x40_P8_a0.7 Nz=800 Ne=40 P=8 alpha=0.7 Phi=L=1.405096 eta_trap=0.4177067198 eta_slab=0.4118342706 gain=+1.425925% newton_it=7 residual=2.0e-10
+1600x40_P4_a0.9 Nz=1600 Ne=40 P=4 alpha=0.9 Phi=L=1.405096 eta_trap=0.4177067202 eta_slab=0.4118342706 gain=+1.425925% newton_it=7 residual=3.6e-10

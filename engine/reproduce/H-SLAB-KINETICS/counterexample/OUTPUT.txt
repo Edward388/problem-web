@@ -1,0 +1,37 @@
+Output of the commands in README.md, each run separately with a 30 s time limit (pieces of 0.1 to 11 s).
+
+$ python3 counterexample.py validate
+validate slab f = u, h = 1, phi = 1: eta = 0.761594155955765, exact 0.761594155955765, error 1.1e-16
+validate slab f = u, h = 2.5, phi = 3: eta = 0.133333251759406, exact 0.133333251759406, error 2.5e-16
+
+$ python3 counterexample.py run 100x16 6
+100x16_P6_a0.9 Nz=100 Ne=16 P=6 alpha=0.9 Phi=L=1.405096 eta_trap=0.4177433134 eta_slab=0.4118342706 gain=+1.434811% newton_it=7 residual=4.1e-12
+
+$ python3 counterexample.py run 200x24 6
+200x24_P6_a0.9 Nz=200 Ne=24 P=6 alpha=0.9 Phi=L=1.405096 eta_trap=0.4177080521 eta_slab=0.4118342706 gain=+1.426249% newton_it=7 residual=3.3e-11
+
+$ python3 counterexample.py run 400x32 6
+400x32_P6_a0.9 Nz=400 Ne=32 P=6 alpha=0.9 Phi=L=1.405096 eta_trap=0.4177065054 eta_slab=0.4118342706 gain=+1.425873% newton_it=7 residual=8.8e-11
+
+$ python3 counterexample.py run 800x40 6
+800x40_P6_a0.9 Nz=800 Ne=40 P=6 alpha=0.9 Phi=L=1.405096 eta_trap=0.4177067202 eta_slab=0.4118342706 gain=+1.425925% newton_it=7 residual=3.3e-10
+
+$ python3 counterexample.py run 1200x48 6
+1200x48_P6_a0.9 Nz=1200 Ne=48 P=6 alpha=0.9 Phi=L=1.405096 eta_trap=0.4177067217 eta_slab=0.4118342706 gain=+1.425926% newton_it=7 residual=6.7e-10
+
+$ python3 counterexample.py run 800x40 8 0.7
+800x40_P8_a0.7 Nz=800 Ne=40 P=8 alpha=0.7 Phi=L=1.405096 eta_trap=0.4177067198 eta_slab=0.4118342706 gain=+1.425925% newton_it=7 residual=2.0e-10
+
+$ python3 counterexample.py run 1600x40 4
+1600x40_P4_a0.9 Nz=1600 Ne=40 P=4 alpha=0.9 Phi=L=1.405096 eta_trap=0.4177067202 eta_slab=0.4118342706 gain=+1.425925% newton_it=7 residual=3.6e-10
+
+$ python3 counterexample.py table
+W = 60, h1 = 0.45, h2 = 2.5, phi = 1, law W1
+Nz x Ne, P, alpha    eta_trapezoid  eta_slab       gain       
+100x16, P6, alpha 0.9 0.4177433134   0.4118342706   +1.434811% 
+200x24, P6, alpha 0.9 0.4177080521   0.4118342706   +1.426249% 
+400x32, P6, alpha 0.9 0.4177065054   0.4118342706   +1.425873% 
+800x40, P6, alpha 0.9 0.4177067202   0.4118342706   +1.425925% 
+1200x48, P6, alpha 0.9 0.4177067217   0.4118342706   +1.425926% 
+800x40, P8, alpha 0.7 0.4177067198   0.4118342706   +1.425925% 
+1600x40, P4, alpha 0.9 0.4177067202   0.4118342706   +1.425925%
